@@ -144,7 +144,15 @@ export const SETTINGS_SECTIONS: SettingsSection[] = [
     icon: ShieldCheck,
     tone: "success",
     items: [
-      // Two-factor authentication has no backend yet (WEB-20): no row until it does.
+      // Each sign-in then asks for a code sent to the account's email (WEB-20).
+      {
+        kind: "toggle",
+        field: "enableTwoFactorAuth",
+        label: "settings.twoFactor",
+        description: "settings.twoFactorDescription",
+        icon: KeyRound,
+        available: true,
+      },
       {
         kind: "toggle",
         field: "enableLoginAlerts",

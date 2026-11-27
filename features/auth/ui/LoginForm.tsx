@@ -7,13 +7,46 @@ import { DEFAULT_LANGUAGE, type SupportedLanguage } from "@/constants/settings";
 import { useTranslation } from "@/i18n/context";
 import { ArrowRight, Lock, Mail } from "lucide-react";
 import { useLogin } from "../hooks/useLogin";
+import { LoginCodeForm } from "./LoginCodeForm";
 import { isMinLength, isValidEmail } from "@/utils/inputValidations";
 
 export function LoginForm() {
   const { t } = useTranslation("auth");
   const params = useParams<{ lang?: SupportedLanguage }>();
   const lang = params.lang ?? DEFAULT_LANGUAGE;
-  const { handleSubmit, email, setEmail, password, setPassword, loading } = useLogin();
+  const {
+    handleSubmit,
+    email,
+    setEmail,
+    password,
+    setPassword,
+    loading,
+    step,
+    code,
+    setCode,
+    notice,
+    resendIn,
+    resending,
+    handleVerify,
+    handleResend,
+    backToPassword,
+  } = useLogin();
+
+  if (step === "code") {
+    return (
+      <LoginCodeForm
+        code={code}
+        onCodeChange={setCode}
+        onSubmit={handleVerify}
+        onResend={handleResend}
+        onBack={backToPassword}
+        notice={notice}
+        loading={loading}
+        resending={resending}
+        resendIn={resendIn}
+      />
+    );
+  }
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-5">

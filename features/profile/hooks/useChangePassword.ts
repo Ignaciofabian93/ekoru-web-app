@@ -39,10 +39,12 @@ export function useChangePassword() {
       await mutate({ variables: { currentPassword, newPassword } });
       // A changed password signs every session out, this one included, so
       // anyone else who was in is out (USR-17). Sign in again with the new
-      // password to keep this device in.
+      // password to keep this device in. The open session lets this skip
+      // two-step verification (WEB-20); if the gateway asks for a code
+      // anyway, this device isn't signed in.
       const signedIn = email
         ? await Login({ email, password: newPassword }).then(
-            () => true,
+            (result) => !result.twoFactorRequired,
             () => false,
           )
         : false;

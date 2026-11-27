@@ -62,6 +62,16 @@
     "missingTokenTitle": "Ce lien est incomplet",
     "missingToken": "Ouvrez le lien du courriel tel qu'il a été envoyé, ou demandez-en un nouveau."
   },
+  "twoFactor": {
+    "title": "Validation en deux étapes",
+    "intro": "Nous vous avons envoyé un code à 6 chiffres par e-mail.",
+    "expiry": "Il expire dans 10 minutes.",
+    "codeLabel": "Code de vérification",
+    "verify": "Vérifier",
+    "back": "Retour",
+    "resend": "Envoyer un autre code",
+    "resendIn": "Envoyer un autre code dans {{seconds}} s"
+  },
   "accountTypes": {
     "person": "Particulier",
     "startup": "Startup",

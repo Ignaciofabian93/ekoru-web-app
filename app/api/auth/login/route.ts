@@ -1,35 +1,7 @@
-import { NextResponse } from "next/server";
-import { forwardSetCookies } from "@/lib/api/forwardCookies";
-import { gatewayFetch, gatewayHeaders } from "@/lib/api/gateway";
-import { refuseLargeBody } from "@/lib/api/requestLimits";
+import { proxySessionPost } from "@/lib/api/sessionProxy";
 
-// Forwards the login request to the gateway and re-emits its Set-Cookie
-// headers to the browser so the HttpOnly `token` / `refreshToken` cookies
-// land on the Next.js origin. The raw JWT in the JSON body is stripped —
-// the browser never needs it because every authenticated request carries
-// the cookie automatically.
-export async function POST(req: Request) {
-  const tooLarge = refuseLargeBody(req);
-  if (tooLarge) return tooLarge;
-
-  const body = await req.text();
-  const acceptLanguage = req.headers.get("accept-language") ?? "";
-
-  const gatewayRes = await gatewayFetch("/session/auth", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "Accept-Language": acceptLanguage,
-      ...gatewayHeaders(req),
-    },
-    body,
-  });
-
-  const data = (await gatewayRes.json().catch(() => ({}))) as Record<string, unknown>;
-  delete data.token;
-  delete data.refreshToken;
-
-  const res = NextResponse.json(data, { status: gatewayRes.status });
-  forwardSetCookies(gatewayRes, res);
-  return res;
+// Email and password. When the seller turned two-step verification on, the
+// answer is a challenge instead of cookies (WEB-20); see ../verify.
+export function POST(req: Request) {
+  return proxySessionPost(req, "/session/auth");
 }
