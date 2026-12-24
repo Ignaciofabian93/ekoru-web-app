@@ -1,0 +1,176 @@
+{
+  "cart": {
+    "title": "Your cart",
+    "itemCount": "{{count}} item",
+    "itemCountPlural": "{{count}} items",
+    "sellerCount": "{{count}} seller",
+    "sellerCountPlural": "{{count}} sellers",
+    "splitNotice": "Your cart has items from {{count}} sellers. Each seller is paid separately, with its own checkout button.",
+    "empty": {
+      "title": "Your cart is empty",
+      "subtitle": "Browse the marketplace and add products to get started.",
+      "cta": "Go to marketplace"
+    },
+    "item": {
+      "remove": "Remove",
+      "quantity": "Quantity",
+      "unitPrice": "Unit price",
+      "increase": "Increase quantity",
+      "decrease": "Decrease quantity",
+      "singleUnit": "Single item",
+      "each": "{{price}} each",
+      "maxStock": "Maximum available"
+    },
+    "actions": {
+      "clear": "Clear cart",
+      "proceed": "Proceed to checkout",
+      "continueShopping": "Continue shopping"
+    },
+    "toast": {
+      "added": "Added to cart",
+      "loginRequired": "Please log in to add items to your cart",
+      "alreadyInCart": "This item is already in your cart",
+      "outOfStock": "This product is out of stock"
+    },
+    "inCart": "In cart"
+  },
+  "group": {
+    "store": "Store",
+    "marketplace": "Marketplace",
+    "checkout": "Checkout",
+    "checkoutSeller": "Checkout · {{seller}}",
+    "viewStore": "View store",
+    "viewSeller": "View seller"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Confirm your shipping and choose how to pay.",
+    "sellerSubtitle": "Paying {{seller}}. Confirm shipping and choose how to pay.",
+    "back": "Back to cart",
+    "steps": {
+      "shipping": "Shipping",
+      "payment": "Payment",
+      "review": "Review"
+    },
+    "shipping": {
+      "sectionTitle": "Shipping details",
+      "methodTitle": "Shipping method",
+      "addressTitle": "Delivery address",
+      "methods": {
+        "DELIVERED_TO_HOME": "Home delivery",
+        "DELIVERED_TO_HOME_desc": "Receive your order at your address.",
+        "IN_HOUSE_PICKUP": "In-store pickup",
+        "IN_HOUSE_PICKUP_desc": "Pick up for free at the seller's address.",
+        "IN_MID_POINT_PICKUP": "Mid-point pickup",
+        "IN_MID_POINT_PICKUP_desc": "Agree on a meeting point with the seller.",
+        "CARRIER": "Carrier (Chilexpress / Starken)",
+        "CARRIER_desc": "Carrier quote based on your address.",
+        "carrierUnavailable": "Carrier quotes are not available yet."
+      },
+      "form": {
+        "country": "Country",
+        "region": "Province",
+        "city": "City",
+        "county": "Municipality",
+        "address": "Address",
+        "addressPlaceholder": "Street and number, apt/house",
+        "addressReference": "Reference (optional)",
+        "addressReferencePlaceholder": "Apt, floor, delivery instructions",
+        "zipCode": "Postal code",
+        "phone": "Contact phone",
+        "phonePlaceholder": "+1 ...",
+        "recipientName": "Recipient name"
+      },
+      "midPoint": {
+        "note": "With mid-point pickup you'll coordinate the meeting details directly with the seller. Online payment is skipped until the meet-up is confirmed.",
+        "cta": "Message the seller"
+      },
+      "estimatedCost": "Estimated cost",
+      "free": "Free",
+      "calculating": "Calculating..."
+    },
+    "payment": {
+      "sectionTitle": "Payment method",
+      "providerLabel": "Choose a provider",
+      "providers": {
+        "WEBPAY": "Webpay Plus",
+        "WEBPAY_desc": "Credit, debit and prepaid cards. Processed by Transbank.",
+        "KHIPU": "Khipu",
+        "KHIPU_desc": "Bank transfer from your Chilean bank.",
+        "MERCADOPAGO": "MercadoPago",
+        "MERCADOPAGO_desc": "Cards and digital wallet."
+      },
+      "redirectNotice": "You'll be redirected to {{provider}} to complete the payment securely. Your card details never pass through Ekoru.",
+      "secureBadge": "Secure payment",
+      "currency": "Currency"
+    },
+    "summary": {
+      "title": "Order summary",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "shippingAtCheckout": "Chosen at checkout",
+      "tax": "Taxes",
+      "total": "Total",
+      "item": "1 item in your order",
+      "items": "{{count}} items in your order"
+    },
+    "actions": {
+      "pay": "Pay {{amount}}",
+      "paying": "Processing...",
+      "continue": "Continue",
+      "previous": "Previous step"
+    },
+    "errors": {
+      "missingAddress": "Please complete the address before continuing.",
+      "missingShipping": "Select a shipping method.",
+      "missingPayment": "Select a payment method.",
+      "createOrderFailed": "We couldn't create your order. Please try again.",
+      "createPaymentFailed": "We couldn't start the payment. Please try again.",
+      "midPointUnavailable": "Mid-point pickup is coordinated by message, not by online payment."
+    }
+  },
+  "confirmation": {
+    "title": "Payment confirmation",
+    "checking": {
+      "title": "Confirming your payment",
+      "subtitle": "We are verifying the response from {{provider}}. This may take a few seconds."
+    },
+    "success": {
+      "title": "Payment confirmed!",
+      "subtitle": "Your order #{{orderId}} was confirmed. You'll receive an email with the details.",
+      "viewOrder": "View my order",
+      "continueShopping": "Continue shopping"
+    },
+    "pending": {
+      "title": "Payment pending",
+      "subtitle": "We're still waiting for {{provider}} to confirm. We'll email you as soon as it clears.",
+      "viewOrder": "View my order"
+    },
+    "failed": {
+      "title": "Payment didn't go through",
+      "subtitle": "{{provider}} declined the transaction or it was cancelled. You can try another method.",
+      "retry": "Try again",
+      "backToCart": "Back to cart"
+    },
+    "quotation": {
+      "success": "You paid quote #{{quotationId}}. We let the provider know and emailed you the details.",
+      "viewQuotes": "View my quotes",
+      "retry": "Back to my quotes"
+    },
+    "membership": {
+      "success": "Your plan is active. Your subscription shows when it ends.",
+      "viewPlan": "View my subscription",
+      "retry": "Back to the plans"
+    },
+    "missingPayment": "We couldn't find the payment information. If you believe this is a mistake, contact us.",
+    "supportLink": "I need help"
+  },
+  "a11y": {
+    "cartSection": "Items in cart",
+    "summarySection": "Order summary",
+    "sellerSummary": "Order summary for {{seller}}",
+    "checkoutForm": "Checkout form",
+    "checkoutSteps": "Checkout steps",
+    "loading": "Loading, please wait"
+  }
+}

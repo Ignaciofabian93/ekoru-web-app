@@ -1,0 +1,55 @@
+{
+  "condition": {
+    "NEW": "Novo",
+    "LIKE_NEW": "Como novo",
+    "OPEN_BOX": "Caixa aberta",
+    "REFURBISHED": "Recondicionado",
+    "GOOD": "Bom",
+    "FAIR": "Aceitável",
+    "POOR": "Ruim",
+    "FOR_PARTS": "Para peças"
+  },
+  "badges": {
+    "acceptsExchange": "Aceita troca",
+    "discount": "-{{value}}%",
+    "soldOut": "Esgotado"
+  },
+  "meta": {
+    "noDescription": "Este anúncio ainda não tem descrição."
+  },
+  "price": {
+    "from": "A partir de"
+  },
+  "stock": {
+    "lowStock": "Restam apenas {{value}}"
+  },
+  "rating": {
+    "label": "{{value}} de 5",
+    "reviews": "({{value}})"
+  },
+  "actions": {
+    "like": "Adicionar aos favoritos",
+    "showImpact": "Ver impacto ambiental",
+    "showDetails": "Ver detalhes",
+    "flipBack": "Voltar ao produto"
+  },
+  "cta": {
+    "BROWSE": "Ver detalhes"
+  },
+  "impact": {
+    "saved": "Impacto economizado",
+    "viewImpact": "Ver impacto",
+    "composition": "Composição",
+    "co2": "CO₂ economizado",
+    "water": "Água economizada",
+    "co2Short": "CO₂",
+    "waterShort": "Água",
+    "co2Unit": "kg",
+    "waterUnit": "L",
+    "noMaterials": "Sem materiais declarados"
+  },
+  "scroller": {
+    "previous": "Ver anteriores",
+    "next": "Ver mais"
+  }
+}

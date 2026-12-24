@@ -1,0 +1,50 @@
+{
+  "page": {
+    "title": "Serviços",
+    "subtitle": "Encontre prestadores de confiança para tudo o que você precisa, de forma sustentável",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Descubra serviços em {{name}}"
+  },
+  "breadcrumbs": {
+    "services": "Serviços"
+  },
+  "sections": {
+    "categories": "Categorias",
+    "allCategories": "Todas as categorias",
+    "services": "Todos os serviços",
+    "servicesIn": "Serviços em {{name}}",
+    "providers": "Prestadores",
+    "providersIn": "Prestadores em {{name}}",
+    "unnamedProvider": "Prestador",
+    "serviceCount": "{{count}} serviço",
+    "serviceCountPlural": "{{count}} serviços"
+  },
+  "scroll": {
+    "previous": "Rolar para a esquerda",
+    "next": "Rolar para a direita"
+  },
+  "category": {
+    "explore": "Explorar",
+    "subcategories": "Subcategorias"
+  },
+  "detail": {
+    "backToList": "Serviços",
+    "subcategoriesTitle": "Subcategorias",
+    "noSubcategories": "Ainda não há subcategorias nesta categoria",
+    "servicesTitle": "Serviços",
+    "noServices": "Ainda não há serviços",
+    "noServicesHint": "Volte em breve: novos prestadores entram o tempo todo",
+    "notFound": "Não encontrado",
+    "notFoundHint": "Esta página pode ter sido movida ou excluída"
+  },
+  "card": {
+    "bookNow": "Agendar",
+    "verified": "Verificado",
+    "priceFrom": "A partir de",
+    "reviews": "avaliações"
+  },
+  "results": {
+    "empty": "Ainda não há categorias disponíveis",
+    "emptyHint": "Volte em breve para descobrir novos serviços"
+  }
+}

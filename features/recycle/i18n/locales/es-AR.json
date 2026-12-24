@@ -1,0 +1,51 @@
+{
+  "header": {
+    "title": "Puntos de reciclaje",
+    "subtitle": "Encontrá puntos de reciclaje cerca de vos"
+  },
+  "map": {
+    "locating": "Obteniendo ubicación…",
+    "loadingPoints": "Cargando puntos…",
+    "loadingSlow": "Cargando los puntos de tu zona… la primera vez puede tardar hasta un minuto.",
+    "count": "{{count}} punto en {{radius}}",
+    "countPlural": "{{count}} puntos en {{radius}}",
+    "centerOnMe": "Centrar en mi ubicación",
+    "youAreHere": "Estás acá"
+  },
+  "radius": {
+    "label": "Distancia",
+    "option": "{{km}} km"
+  },
+  "permission": {
+    "title": "Permiso de ubicación requerido",
+    "hint": "Permití el acceso a tu ubicación en el navegador para encontrar puntos de reciclaje cercanos.",
+    "retry": "Intentar de nuevo"
+  },
+  "error": {
+    "title": "No se pudo cargar el mapa",
+    "hint": "Revisá tu conexión e intentá de nuevo.",
+    "retry": "Reintentar",
+    "pointsTitle": "No pudimos cargar los puntos",
+    "pointsHint": "El servicio de puntos de reciclaje no respondió. Suele ser momentáneo: intentá de nuevo en unos minutos."
+  },
+  "point": {
+    "fallbackName": "Punto de reciclaje",
+    "noMaterials": "Materiales aceptados no especificados",
+    "close": "Cerrar"
+  },
+  "materials": {
+    "glass": "Vidrio",
+    "paper": "Papel",
+    "cardboard": "Cartón",
+    "plastic": "Plástico",
+    "plastic_bottles": "Botellas",
+    "cans": "Latas",
+    "aluminium": "Aluminio",
+    "metal": "Metales",
+    "clothes": "Ropa",
+    "batteries": "Pilas y baterías",
+    "electronics": "Electrónica",
+    "organic": "Orgánico",
+    "wood": "Madera"
+  }
+}

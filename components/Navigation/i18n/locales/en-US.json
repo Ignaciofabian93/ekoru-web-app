@@ -1,0 +1,73 @@
+{
+  "brand": "EKORU",
+  "sections": {
+    "marketplace": "Marketplace",
+    "stores": "Stores",
+    "services": "Services",
+    "community": "Community",
+    "blog": "Blog"
+  },
+  "soon": "Soon",
+  "search": {
+    "placeholder": "Search in EKORU",
+    "submit": "Search"
+  },
+  "location": {
+    "exploring": "Exploring in:",
+    "locating": "Locating…",
+    "useMyLocation": "Use my location",
+    "update": "Update with my current location",
+    "status": {
+      "locating": "Finding your location…",
+      "detected": "We placed you in {{county}}.",
+      "denied": "We don't have permission to see your location. Allow it for this site in your browser and try again.",
+      "unavailable": "Your device isn't providing your location. Check that location is turned on in your system settings and try again.",
+      "unsupported": "Your browser can't share your location.",
+      "error": "We couldn't work out your district. Please try again."
+    }
+  },
+  "banner": {
+    "beta": "Beta version — some features are still being built."
+  },
+  "languageSwitcher": {
+    "heading": "Language"
+  },
+  "megaMenu": {
+    "seeAll": "See all in {{section}}",
+    "empty": "Nothing here yet.",
+    "loading": "Loading categories…"
+  },
+  "dropdown": {
+    "account": "Account",
+    "comingSoon": "Coming soon",
+    "myProfile": "My Profile",
+    "deals": "My deals",
+    "recycle": "Recycle",
+    "publish": "Publish",
+    "cart": "My cart",
+    "notifications": "Notifications",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "support": "Support",
+    "contact": "Contact",
+    "termsAndConditions": "Terms and Conditions",
+    "aboutEkoru": "About EKORU",
+    "messages": "Messages"
+  },
+  "a11y": {
+    "headerLabel": "Site header",
+    "skipToContent": "Skip to main content",
+    "primaryNav": "Main navigation",
+    "sectionsNav": "Site sections",
+    "homeLink": "EKORU, go to the home page",
+    "searchLabel": "Search in EKORU",
+    "cart": "My cart, empty",
+    "cartWithOneItem": "My cart, 1 item",
+    "cartWithItems": "My cart, {{count}} items",
+    "openMenu": "Open menu",
+    "accountMenu": "Account menu",
+    "languageTrigger": "Change language",
+    "languageSelect": "Select your language"
+  }
+}

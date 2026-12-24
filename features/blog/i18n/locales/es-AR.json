@@ -1,0 +1,46 @@
+{
+  "page": {
+    "title": "Blog",
+    "subtitle": "Ideas, guías e historias para vivir y consumir de forma más consciente",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Artículos e ideas sobre {{name}}"
+  },
+  "breadcrumbs": {
+    "blog": "Blog"
+  },
+  "sections": {
+    "categories": "Categorías",
+    "allCategories": "Todas las categorías",
+    "latestPosts": "Últimos artículos",
+    "postsIn": "Artículos de {{name}}",
+    "browse": "Explorá por categoría",
+    "postCount": "{{count}} artículo",
+    "postCountPlural": "{{count}} artículos",
+    "postCountNone": "Sin artículos"
+  },
+  "scroll": {
+    "previous": "Desplazar a la izquierda",
+    "next": "Desplazar a la derecha"
+  },
+  "category": {
+    "explore": "Leer artículos"
+  },
+  "detail": {
+    "backToList": "Blog",
+    "postsTitle": "Artículos",
+    "noPosts": "Todavía no hay artículos",
+    "noPostsHint": "Estamos preparando contenido nuevo para esta categoría",
+    "notFound": "Categoría no encontrada",
+    "notFoundHint": "Es posible que esta categoría se haya movido o eliminado",
+    "postNotFound": "Artículo no encontrado",
+    "postNotFoundHint": "Es posible que este artículo se haya movido o eliminado"
+  },
+  "results": {
+    "empty": "Todavía no hay categorías disponibles",
+    "emptyHint": "Volvé pronto para descubrir nuevos contenidos",
+    "loading": "Cargando categorías..."
+  },
+  "feedback": {
+    "loadError": "No se pudo cargar el blog"
+  }
+}

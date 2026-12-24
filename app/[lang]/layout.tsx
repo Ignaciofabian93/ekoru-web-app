@@ -3,13 +3,7 @@ import { notFound } from "next/navigation";
 import { Cabin } from "next/font/google";
 
 import { hasLocale, SUPPORTED_LANGUAGES } from "@/constants/settings";
-import {
-  SITE_URL,
-  SITE_NAME,
-  OG_LOCALE,
-  HREFLANG,
-  buildLanguageAlternates,
-} from "@/config/site";
+import { SITE_URL, SITE_NAME, ogLocale, buildLanguageAlternates } from "@/config/site";
 import { getDictionary } from "@/i18n/dictionaries";
 import { DictionaryProvider } from "@/i18n/context";
 import { ApolloWrapper } from "@/lib/apollo/ApolloWrapper";
@@ -122,10 +116,8 @@ export async function generateMetadata({
       title: dict.metadata.title,
       description: dict.metadata.description,
       url: `/${lang}`,
-      locale: OG_LOCALE[lang] ?? OG_LOCALE.es,
-      alternateLocale: SUPPORTED_LANGUAGES.filter((l) => l !== lang).map(
-        (l) => OG_LOCALE[l],
-      ),
+      locale: ogLocale(lang),
+      alternateLocale: SUPPORTED_LANGUAGES.filter((l) => l !== lang).map(ogLocale),
       images: [
         {
           url: "/brand/logo.webp",
@@ -182,10 +174,7 @@ export default async function RootLayout({
   ]);
 
   return (
-    <html
-      lang={HREFLANG[lang] ?? lang}
-      className={`${cabin.variable} h-full antialiased`}
-    >
+    <html lang={lang} className={`${cabin.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-background text-foreground overflow-x-hidden">
         <ApolloWrapper>
           <DictionaryProvider dictionary={dict}>

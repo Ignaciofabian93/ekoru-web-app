@@ -3,13 +3,13 @@ import { useParams } from "next/navigation";
 import { useMemo } from "react";
 
 import { Select, type Option } from "@/components/Primitives/Select";
-import { DEFAULT_LANGUAGE, type SupportedLanguage } from "@/constants/settings";
+import { type SupportedLanguage } from "@/constants/settings";
 import { useTranslation } from "@/i18n/context";
 
 import { useCommunityCatalog } from "../hooks/useCommunityCatalog";
 import type { EventDraft } from "../hooks/useCommunityEvents";
 import { NAMESPACE } from "../i18n";
-import type { Language } from "../types";
+import { apiLanguage } from "@/i18n/locale";
 
 type Props = {
   draft: EventDraft;
@@ -23,7 +23,7 @@ type Props = {
 export function EventCategoryFields({ draft, onChange }: Props) {
   const { t } = useTranslation(NAMESPACE);
   const params = useParams<{ lang?: SupportedLanguage }>();
-  const language = (params.lang ?? DEFAULT_LANGUAGE).toUpperCase() as Language;
+  const language = apiLanguage(params.lang);
   const { categories } = useCommunityCatalog(language);
 
   // A preset subcategory (subcategory page) implies its category.

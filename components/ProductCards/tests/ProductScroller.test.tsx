@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
-import es from "../i18n/locales/es.json";
+import es from "../i18n/locales/es-CL.json";
 import { NAMESPACE } from "../i18n";
 import ProductScroller from "../ProductScroller";
 

@@ -7,7 +7,7 @@ import { ENVIRONMENT } from "@/config/environment";
  * robots.txt — generated for every environment.
  *
  * Private areas are disallowed across all languages via a per-language
- * wildcard (e.g. `/es/profile`, `/en/cart`). Non-production deployments
+ * wildcard (e.g. `/es-CL/profile`, `/en-US/cart`). Non-production deployments
  * (staging/preview) block all crawling so only app.ekoru.cl gets indexed.
  */
 export default function robots(): MetadataRoute.Robots {

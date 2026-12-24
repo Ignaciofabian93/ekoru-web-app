@@ -30,6 +30,7 @@ import {
   APPLICATION_MESSAGE_MIN,
   useRegister,
 } from "../hooks/useRegister";
+import { DEFAULT_LANGUAGE } from "@/constants/settings";
 
 const TOTAL_STEPS = 3;
 
@@ -149,7 +150,7 @@ export function RegisterForm() {
           </Text>
         </div>
         <LinkButton
-          href={`/${params.lang ?? "es"}`}
+          href={`/${params.lang ?? DEFAULT_LANGUAGE}`}
           icon={Home}
           label={t("register.applicationSentAction")}
           variant="primary"
@@ -422,7 +423,7 @@ export function RegisterForm() {
                   <Text variant="p" size="sm" color="secondary">
                     {t("actions.termsAcceptLabel")}{" "}
                     <a
-                      href={`/${params.lang ?? "es"}/terms-and-conditions`}
+                      href={`/${params.lang ?? DEFAULT_LANGUAGE}/terms-and-conditions`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="font-semibold text-primary underline-offset-2 hover:underline"

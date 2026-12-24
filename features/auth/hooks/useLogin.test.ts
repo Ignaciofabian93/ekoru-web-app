@@ -17,7 +17,7 @@ const state = vi.hoisted(() => ({
 }));
 
 vi.mock("next/navigation", () => ({
-  useParams: () => ({ lang: "es" }),
+  useParams: () => ({ lang: "es-CL" }),
   useSearchParams: () => new URLSearchParams(),
 }));
 vi.mock("@/hooks/useNavigation", () => ({
@@ -94,7 +94,7 @@ describe("useLogin: two-step verification (WEB-20)", () => {
     });
     expect(result.current.step).toBe("password");
     expect(state.setSeller).toHaveBeenCalledWith({ id: "seller-1" });
-    expect(state.replace).toHaveBeenCalledWith({ route: "/es/profile" });
+    expect(state.replace).toHaveBeenCalledWith({ route: "/es-CL/profile" });
   });
 
   it("asks for the code instead of signing in when the gateway sends a challenge", async () => {
@@ -123,7 +123,7 @@ describe("useLogin: two-step verification (WEB-20)", () => {
     });
 
     expect(state.verify).toHaveBeenCalledWith({ challengeToken: "challenge-1", code: "123456" });
-    expect(state.replace).toHaveBeenCalledWith({ route: "/es/profile" });
+    expect(state.replace).toHaveBeenCalledWith({ route: "/es-CL/profile" });
   });
 
   it("stays on the code step after a wrong code, with the gateway's words", async () => {

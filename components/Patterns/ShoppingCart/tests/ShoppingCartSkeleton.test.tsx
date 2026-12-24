@@ -6,7 +6,7 @@ import { axe } from "@/test/axe";
 import { ShoppingCartButton } from "../ShoppingCart";
 import { ShoppingCartSkeleton } from "../ShoppingCartSkeleton";
 
-vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es" }) }));
+vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es-CL" }) }));
 vi.mock("@/store/useCartStore", () => ({
   default: (select: (s: { isHydrated: boolean }) => unknown) =>
     select({ isHydrated: true }),

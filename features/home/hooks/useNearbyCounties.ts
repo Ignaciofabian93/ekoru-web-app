@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import type { SupportedLanguage } from "@/constants/settings";
 import { GET_COUNTIES_NEAR } from "@/graphql/location/queries";
 import type { ExploreLocation } from "@/hooks/useExploreLocation";
+import { apiLanguage } from "@/i18n/locale";
 
 export type NearbyCounty = {
   id: number;
@@ -43,7 +44,7 @@ export function useNearbyCounties({
       countyId: location?.countyId,
       latitude: hasPoint ? location.latitude : undefined,
       longitude: hasPoint ? location.longitude : undefined,
-      language: language.toUpperCase(),
+      language: apiLanguage(language),
     },
     skip: !hasOrigin,
   });

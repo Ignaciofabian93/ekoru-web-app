@@ -1,0 +1,133 @@
+{
+  "page": {
+    "tagline": "O marketplace para um futuro sustentável",
+    "headline": "A sustentabilidade começa aqui",
+    "loginCta": "Entre para continuar",
+    "loginSubtitle": "Entre na sua conta",
+    "registerCta": "Crie sua conta grátis",
+    "registerSubtitle": "Crie sua conta",
+    "forgotSubtitle": "Recupere sua conta",
+    "resetSubtitle": "Escolha uma nova senha",
+    "reapplySubtitle": "Candidate seu negócio novamente"
+  },
+  "form": {
+    "email": "E-mail",
+    "emailPlaceholder": "Digite seu e-mail",
+    "password": "Senha",
+    "passwordPlaceholder": "Digite sua senha",
+    "newPassword": "Nova senha",
+    "confirmPassword": "Confirmar senha",
+    "confirmPasswordPlaceholder": "Confirme sua senha",
+    "firstName": "Nome",
+    "firstNamePlaceholder": "Digite seu nome",
+    "lastName": "Sobrenome(s)",
+    "lastNamePlaceholder": "Digite seu(s) sobrenome(s)",
+    "displayName": "Nome de exibição",
+    "displayNamePlaceholder": "Digite o nome que você quer exibir",
+    "businessName": "Nome da empresa",
+    "businessNamePlaceholder": "Digite o nome da sua empresa",
+    "accountType": "Tipo de conta",
+    "businessType": "Tipo de negócio",
+    "applicationMessage": "Mensagem para a EKORU",
+    "applicationMessagePlaceholder": "Ex.: Fabricamos embalagens reutilizáveis de cera de abelha com algodão orgânico e cera de apicultores locais...",
+    "applicationMessageHint": "Analisamos cada negócio antes de ativar a conta. Conte para nós o que você faz, quais produtos ou serviços oferece e de quais materiais eles são feitos.",
+    "applicationMessageCount": "{{count}} / mín. {{min}}"
+  },
+  "actions": {
+    "login": "Entrar",
+    "register": "Cadastrar-se",
+    "continue": "Continuar",
+    "back": "Voltar",
+    "signIn": "Entre",
+    "signUp": "Cadastre-se",
+    "or": "ou",
+    "noAccount": "Não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "goBackHome": "Voltar ao início",
+    "forgotPassword": "Esqueceu sua senha?",
+    "sendResetLink": "Enviar link de recuperação",
+    "updatePassword": "Atualizar senha",
+    "termsAcceptLabel": "Li e aceito os",
+    "termsAcceptLink": "Termos e Políticas",
+    "reapply": "Enviar nova solicitação",
+    "reapplyLink": "Seu negócio não foi aprovado? Candidate-se novamente"
+  },
+  "forgotPassword": {
+    "intro": "Digite o e-mail com o qual você se cadastrou e enviaremos um link para escolher uma nova senha.",
+    "sentTitle": "Confira seu e-mail",
+    "sentBody": "Se esse endereço tiver uma conta na Ekoru, o link de recuperação está a caminho. Ele expira em 30 minutos e só pode ser usado uma vez."
+  },
+  "resetPassword": {
+    "intro": "Escolha uma nova senha. Encerraremos sua sessão em todos os dispositivos e você poderá entrar de novo com a nova senha.",
+    "missingTokenTitle": "Este link está incompleto",
+    "missingToken": "Abra o link do e-mail exatamente como ele chegou ou solicite um novo."
+  },
+  "twoFactor": {
+    "title": "Verificação em duas etapas",
+    "intro": "Enviamos um código de 6 dígitos para o seu e-mail.",
+    "expiry": "Expira em 10 minutos.",
+    "codeLabel": "Código de verificação",
+    "verify": "Verificar",
+    "back": "Voltar",
+    "resend": "Enviar outro código",
+    "resendIn": "Enviar outro código em {{seconds}} s"
+  },
+  "accountTypes": {
+    "person": "Pessoa",
+    "startup": "Startup",
+    "company": "Empresa"
+  },
+  "register": {
+    "step": "Etapa {{current}} de {{total}}",
+    "accountTypeTitle": "Que tipo de conta você quer criar?",
+    "accountTypeSubtitle": "Escolha a opção que melhor descreve você",
+    "detailsTitle": "Seus dados",
+    "detailsSubtitle": "Informe seus dados de contato",
+    "securityTitle": "Crie sua senha",
+    "securitySubtitle": "Proteja sua conta com uma senha segura",
+    "personDesc": "Uma conta pessoal",
+    "startupDesc": "Para negócios em crescimento",
+    "companyDesc": "Para empresas estabelecidas",
+    "applicationSentTitle": "Recebemos sua solicitação!",
+    "applicationSentBody": "Vamos analisar as informações do seu negócio e escreveremos para {{email}} quando sua conta for aprovada. Até lá, você não poderá entrar.",
+    "applicationSentAction": "Voltar ao início"
+  },
+  "businessTypes": {
+    "retail": "Varejo",
+    "services": "Serviços",
+    "mixed": "Misto"
+  },
+  "a11y": {
+    "brandingSection": "Marca",
+    "authSection": "Formulário de autenticação",
+    "pageNav": "Navegação da página",
+    "logoAlt": "Logo da Ekoru",
+    "required": "Obrigatório",
+    "loading": "Carregando, aguarde",
+    "formError": "O formulário contém erros"
+  },
+  "feedback": {
+    "errorTitle": "Erro",
+    "successTitle": "Sucesso",
+    "emailError": "Digite um endereço de e-mail válido",
+    "passwordError": "A senha deve ter pelo menos 8 caracteres",
+    "confirmPasswordError": "As senhas não coincidem",
+    "passwordMismatch": "As senhas não coincidem",
+    "fieldsRequired": "Digite seu e-mail e sua senha",
+    "registerFieldsRequired": "Preencha todos os campos obrigatórios",
+    "invalidCredentials": "E-mail ou senha incorretos",
+    "userNotFound": "Usuário não encontrado. Tente novamente.",
+    "networkError": "Erro de rede. Verifique sua conexão e tente novamente.",
+    "registerSuccess": "Conta criada com sucesso. Entre para continuar.",
+    "resetSuccess": "Senha atualizada. Entre com sua nova senha.",
+    "termsRequired": "Você precisa aceitar os Termos e Políticas para continuar",
+    "applicationMessageTooShort": "Conte um pouco mais sobre o seu negócio (mínimo de {{min}} caracteres)"
+  },
+  "reapply": {
+    "intro": "Se analisamos seu negócio e não o aprovamos, você pode nos enviar uma nova solicitação. Digite o e-mail e a senha com que se cadastrou e conte o que mudou.",
+    "messagePlaceholder": "Ex.: Agora todos os nossos produtos usam algodão orgânico certificado e anexamos a composição de cada um...",
+    "messageHint": "Explique como você resolveu o motivo da recusa e quais produtos ou serviços oferece.",
+    "sentTitle": "Recebemos sua nova solicitação!",
+    "sentBody": "Vamos analisar seu negócio novamente e escreveremos para {{email}}. Até lá, você não poderá entrar."
+  }
+}

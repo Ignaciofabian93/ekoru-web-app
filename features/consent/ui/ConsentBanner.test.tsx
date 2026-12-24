@@ -2,13 +2,13 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
-import es from "@/i18n/locales/es.json";
+import es from "@/i18n/locales/es-CL.json";
 import { axe } from "@/test/axe";
 import { CONSENT_COOKIE, CONSENT_VERSION, parseConsent } from "../consent";
 import { useConsentStore } from "../hooks/useConsent";
 import { ConsentBanner, CookiePreferencesButton } from "./ConsentBanner";
 
-vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es" }) }));
+vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es-CL" }) }));
 
 const ANALYTICS = ["analytics"] as const;
 
@@ -47,7 +47,7 @@ describe("ConsentBanner", () => {
     expect(screen.getByRole("heading", { name: "Tu privacidad" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Más información" })).toHaveAttribute(
       "href",
-      "/es/terms-and-conditions#clause-6",
+      "/es-CL/terms-and-conditions#clause-6",
     );
   });
 

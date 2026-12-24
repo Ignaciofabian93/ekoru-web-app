@@ -16,6 +16,7 @@ import { safeRedirectPath } from "@/utils/safeRedirect";
 import { useMutation, useQuery } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useState } from "react";
+import { apiLanguage } from "@/i18n/locale";
 
 /** Bounds of the message a business writes for EKORU's review (mirrors ekoru-users). */
 export const APPLICATION_MESSAGE_MIN = 50;
@@ -97,7 +98,7 @@ export function useRegister() {
               password: normalizedPassword,
               acceptedTermsVersion,
             },
-            language: storedLanguage?.toUpperCase() || "ES",
+            language: apiLanguage(storedLanguage),
           },
         });
       } else {
@@ -114,7 +115,7 @@ export function useRegister() {
               password: normalizedPassword,
               acceptedTermsVersion,
             },
-            language: storedLanguage?.toUpperCase() || "ES",
+            language: apiLanguage(storedLanguage),
           },
         });
 

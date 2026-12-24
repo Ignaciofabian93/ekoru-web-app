@@ -3,8 +3,8 @@ import { safeRedirectPath } from "./safeRedirect";
 
 describe("safeRedirectPath (GW-7)", () => {
   it("keeps a path inside the site, with its query", () => {
-    expect(safeRedirectPath("/es/profile")).toBe("/es/profile");
-    expect(safeRedirectPath("/es/cart/checkout?g=2")).toBe("/es/cart/checkout?g=2");
+    expect(safeRedirectPath("/es-CL/profile")).toBe("/es-CL/profile");
+    expect(safeRedirectPath("/es-CL/cart/checkout?g=2")).toBe("/es-CL/cart/checkout?g=2");
   });
 
   it.each([

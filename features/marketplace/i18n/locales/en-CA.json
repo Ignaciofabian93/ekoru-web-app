@@ -1,0 +1,89 @@
+{
+  "page": {
+    "title": "Marketplace",
+    "subtitle": "Buy and sell pre-loved items for a circular economy",
+    "departmentTitle": "{{name}}",
+    "departmentSubtitle": "Browse all categories within {{name}}",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Discover items in {{name}}"
+  },
+  "sections": {
+    "departments": "Departments",
+    "categories": "Categories",
+    "productCategories": "Product types",
+    "products": "Products",
+    "allDepartments": "All departments",
+    "allCategories": "All categories"
+  },
+  "filters": {
+    "title": "Filters",
+    "search": "Search",
+    "sortBy": "Sort by",
+    "minPrice": "Min price",
+    "maxPrice": "Max price",
+    "priceRange": "Price range",
+    "condition": "Condition",
+    "anyCondition": "Any condition",
+    "exchangeableOnly": "Exchangeable only",
+    "exchangeableHint": "Only show items open to trades",
+    "filtersActive": "{{count}} active",
+    "apply": "Apply",
+    "clear": "Clear",
+    "open": "Open filters",
+    "close": "Close",
+    "perPage": "Per page"
+  },
+  "sort": {
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "popular": "Most viewed"
+  },
+  "product": {
+    "addToCart": "Add to cart",
+    "favorite": "Save to favourites",
+    "added": "Added!",
+    "exchangeable": "Exchangeable",
+    "noImage": "No image",
+    "noBrand": "No brand"
+  },
+  "card": {
+    "flipToDetails": "Show details",
+    "flipToFront": "Back to product",
+    "environmentalImpact": "Environmental impact",
+    "water": "Water",
+    "materials": "Materials",
+    "viewFullImpact": "Full impact",
+    "seller": "Seller",
+    "noExtraInfo": "No additional info available."
+  },
+  "sellerTypes": {
+    "PERSON": "Person",
+    "STARTUP": "Startup",
+    "COMPANY": "Company"
+  },
+  "results": {
+    "count": "{{count}} product",
+    "countPlural": "{{count}} products",
+    "showing": "Showing {{from}}–{{to}} of {{total}}",
+    "empty": "No products found",
+    "emptyHint": "Try adjusting your filters",
+    "loading": "Loading products..."
+  },
+  "breadcrumbs": {
+    "marketplace": "Marketplace"
+  },
+  "feedback": {
+    "loadError": "Could not load the marketplace",
+    "notFound": "We could not find that page"
+  },
+  "actions": {
+    "viewAll": "View all",
+    "goBack": "Go back"
+  },
+  "scroll": {
+    "previous": "Scroll left",
+    "next": "Scroll right"
+  }
+}

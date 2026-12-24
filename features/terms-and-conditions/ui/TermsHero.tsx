@@ -9,6 +9,7 @@ import { CalendarClock, Globe, Scale } from "lucide-react";
 import { useParams } from "next/navigation";
 import type { TermsDocument } from "../api/getCurrentTerms";
 import { NAMESPACE } from "../i18n";
+import { DEFAULT_LANGUAGE } from "@/constants/settings";
 
 /**
  * The about page's header without its brand mark: the cover band pinned to the
@@ -50,7 +51,7 @@ export function TermsHero({ terms }: { terms: TermsDocument | null }) {
                 icon={CalendarClock}
                 label={t("page.badges.updated", {
                   version: String(terms.version),
-                  date: new Intl.DateTimeFormat(params?.lang ?? "es", {
+                  date: new Intl.DateTimeFormat(params?.lang ?? DEFAULT_LANGUAGE, {
                     dateStyle: "long",
                     timeZone: "America/Santiago",
                   }).format(new Date(terms.publishedAt)),

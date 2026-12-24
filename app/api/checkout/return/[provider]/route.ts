@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 
 import { gatewayFetch, gatewayHeaders } from "@/lib/api/gateway";
-import { DEFAULT_LANGUAGE, LANGUAGE_COOKIE } from "@/constants/settings";
+import { COUNTRY_COOKIE, DEFAULT_LANGUAGE, LANGUAGE_COOKIE } from "@/constants/settings";
+import { resolveLocale } from "@/i18n/locale";
 
 /**
  * Payment-provider return endpoint.
@@ -26,7 +27,12 @@ async function forward(
 ) {
   const { provider } = await params;
   const cookieStore = await cookies();
-  const lang = cookieStore.get(LANGUAGE_COOKIE)?.value || DEFAULT_LANGUAGE;
+  // Read leniently: a cookie from before locales carried a region holds `es`.
+  const lang =
+    resolveLocale(
+      cookieStore.get(LANGUAGE_COOKIE)?.value ?? "",
+      cookieStore.get(COUNTRY_COOKIE)?.value,
+    ) ?? DEFAULT_LANGUAGE;
 
   const url = new URL(req.url);
   const target = `/payments/return/${encodeURIComponent(provider)}${url.search}`;

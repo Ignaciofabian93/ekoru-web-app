@@ -6,13 +6,13 @@ import { useCardScroller } from "@/hooks/useCardScroller";
 import { useNearViewport } from "@/hooks/useNearViewport";
 import { useBlogCatalog } from "@/features/blog/hooks/useBlogCatalog";
 import { resolveCategoryIcon } from "@/features/blog/constants/icons";
-import type { Language } from "@/features/blog/types";
 import { NAMESPACE } from "../i18n";
 import { Section } from "@/components/Layout";
 import { SectionHeader } from "@/components/Patterns/SectionHeader";
 import { CardScroller } from "@/components/Patterns/CardScroller";
 import { BlogTopicCard } from "./BlogTopicCard";
 import { Text } from "@/components/Primitives/Text";
+import { apiLanguage } from "@/i18n/locale";
 
 const SKELETON_COUNT = 4;
 
@@ -20,7 +20,7 @@ export function BlogHighlight({ lang }: { lang: SupportedLanguage }) {
   const { t } = useTranslation(NAMESPACE);
   // Last on the page: nothing is fetched until the visitor scrolls toward it.
   const [sectionRef, near] = useNearViewport<HTMLElement>();
-  const { categories: topics, loading } = useBlogCatalog(lang.toUpperCase() as Language, {
+  const { categories: topics, loading } = useBlogCatalog(apiLanguage(lang), {
     skip: !near,
   });
   const { scrollRef, canScrollLeft, canScrollRight, handleScroll } = useCardScroller(

@@ -18,16 +18,10 @@ import { Text } from "@/components/Primitives";
 import { Container } from "@/components/Layout";
 import { CoverBanner } from "@/components/Patterns";
 
-const LOCALE_MAP: Record<SupportedLanguage, string> = {
-  es: "es-CL",
-  en: "en-US",
-  fr: "fr-FR",
-};
-
 function formatJoinDate(value: string | undefined, lang: SupportedLanguage) {
   if (!value) return "";
   try {
-    return new Intl.DateTimeFormat(LOCALE_MAP[lang], {
+    return new Intl.DateTimeFormat(lang, {
       month: "long",
       year: "numeric",
     }).format(new Date(value));

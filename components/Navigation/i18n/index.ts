@@ -1,9 +1,12 @@
 import type { SupportedLanguage } from "@/constants/settings";
 
 const loaders = {
-  en: () => import("./locales/en.json").then((m) => m.default),
-  es: () => import("./locales/es.json").then((m) => m.default),
-  fr: () => import("./locales/fr.json").then((m) => m.default),
+  "es-CL": () => import("./locales/es-CL.json").then((m) => m.default),
+  "es-AR": () => import("./locales/es-AR.json").then((m) => m.default),
+  "en-US": () => import("./locales/en-US.json").then((m) => m.default),
+  "en-CA": () => import("./locales/en-CA.json").then((m) => m.default),
+  "fr-CA": () => import("./locales/fr-CA.json").then((m) => m.default),
+  "pt-BR": () => import("./locales/pt-BR.json").then((m) => m.default),
 } satisfies Record<SupportedLanguage, () => Promise<unknown>>;
 
 export const NAMESPACE = "navigation";

@@ -1,0 +1,73 @@
+{
+  "brand": "EKORU",
+  "sections": {
+    "marketplace": "Marketplace",
+    "stores": "Tiendas",
+    "services": "Servicios",
+    "community": "Comunidad",
+    "blog": "Blog"
+  },
+  "soon": "Pronto",
+  "search": {
+    "placeholder": "Buscar en EKORU",
+    "submit": "Buscar"
+  },
+  "location": {
+    "exploring": "Explorando en:",
+    "locating": "Ubicando…",
+    "useMyLocation": "Usar mi ubicación",
+    "update": "Actualizar con mi ubicación actual",
+    "status": {
+      "locating": "Buscando tu ubicación…",
+      "detected": "Te ubicamos en {{county}}.",
+      "denied": "No tenemos permiso para ver tu ubicación. Activalo para este sitio en tu navegador y volvé a intentarlo.",
+      "unavailable": "Tu dispositivo no está entregando tu ubicación. Revisá que la ubicación esté activada en la configuración del sistema y volvé a intentarlo.",
+      "unsupported": "Tu navegador no puede compartir tu ubicación.",
+      "error": "No pudimos identificar tu localidad. Intentalo de nuevo."
+    }
+  },
+  "banner": {
+    "beta": "Versión beta: algunas funciones todavía están en desarrollo."
+  },
+  "languageSwitcher": {
+    "heading": "Idioma"
+  },
+  "megaMenu": {
+    "seeAll": "Ver todo en {{section}}",
+    "empty": "Todavía no hay nada acá.",
+    "loading": "Cargando categorías…"
+  },
+  "dropdown": {
+    "account": "Cuenta",
+    "comingSoon": "Próximamente",
+    "myProfile": "Mi Perfil",
+    "deals": "Mis tratos",
+    "recycle": "Reciclar",
+    "publish": "Publicar",
+    "cart": "Mi carrito",
+    "notifications": "Notificaciones",
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "signOut": "Cerrar Sesión",
+    "support": "Soporte",
+    "contact": "Contacto",
+    "termsAndConditions": "Términos y Condiciones",
+    "aboutEkoru": "Sobre EKORU",
+    "messages": "Mensajes"
+  },
+  "a11y": {
+    "headerLabel": "Encabezado del sitio",
+    "skipToContent": "Saltar al contenido principal",
+    "primaryNav": "Navegación principal",
+    "sectionsNav": "Secciones del sitio",
+    "homeLink": "EKORU, ir a la página de inicio",
+    "searchLabel": "Buscar en EKORU",
+    "cart": "Mi carrito, vacío",
+    "cartWithOneItem": "Mi carrito, 1 producto",
+    "cartWithItems": "Mi carrito, {{count}} productos",
+    "openMenu": "Abrir el menú",
+    "accountMenu": "Menú de la cuenta",
+    "languageTrigger": "Cambiar idioma",
+    "languageSelect": "Seleccioná tu idioma"
+  }
+}

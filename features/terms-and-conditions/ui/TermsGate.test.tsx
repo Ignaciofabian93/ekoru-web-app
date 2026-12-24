@@ -3,13 +3,13 @@ import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
 import { axe } from "@/test/axe";
-import es from "../i18n/locales/es.json";
+import es from "../i18n/locales/es-CL.json";
 import { NAMESPACE } from "../i18n";
 import { TermsGate } from "./TermsGate";
 
 const state = vi.hoisted(() => ({
   seller: { id: "s1" } as { id: string } | null,
-  pathname: "/es/marketplace",
+  pathname: "/es-CL/marketplace",
   status: null as null | {
     currentVersion: number | null;
     acceptedVersion: number | null;
@@ -22,7 +22,7 @@ const state = vi.hoisted(() => ({
 }));
 
 vi.mock("next/navigation", () => ({
-  useParams: () => ({ lang: "es" }),
+  useParams: () => ({ lang: "es-CL" }),
   usePathname: () => state.pathname,
 }));
 vi.mock("@/store/useAuthStore", () => ({
@@ -54,7 +54,7 @@ function renderGate() {
 describe("TermsGate (LEG-1)", () => {
   beforeEach(() => {
     state.seller = { id: "s1" };
-    state.pathname = "/es/marketplace";
+    state.pathname = "/es-CL/marketplace";
     state.status = {
       currentVersion: 2,
       acceptedVersion: 1,
@@ -76,7 +76,7 @@ describe("TermsGate (LEG-1)", () => {
     expect(screen.getByText("Nueva cláusula 14 sobre envíos.")).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: /Leer los Términos y Políticas/ }),
-    ).toHaveAttribute("href", "/es/terms-and-conditions");
+    ).toHaveAttribute("href", "/es-CL/terms-and-conditions");
     // No close button: only accepting or signing out.
     expect(screen.getAllByRole("button").map((b) => b.textContent)).toEqual([
       "Cerrar sesión",
@@ -121,7 +121,7 @@ describe("TermsGate (LEG-1)", () => {
     second.unmount();
 
     state.status = { currentVersion: 2, acceptedVersion: 1, mustAccept: true, summary: null };
-    state.pathname = "/es/terms-and-conditions";
+    state.pathname = "/es-CL/terms-and-conditions";
     renderGate();
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });

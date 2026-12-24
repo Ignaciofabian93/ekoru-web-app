@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { gatewayFetch, gatewayHeaders } from "@/lib/api/gateway";
 import { CURRENT_TERMS_DOCUMENT } from "@/graphql/legal/terms";
 import type { SupportedLanguage } from "@/constants/settings";
+import { apiLanguage } from "@/i18n/locale";
 
 export type TermsBlockKind = "HEADING" | "SUBHEADING" | "PARAGRAPH" | "LIST_ITEM";
 
@@ -28,7 +29,7 @@ export async function getCurrentTerms(lang: SupportedLanguage): Promise<TermsDoc
       headers: { "content-type": "application/json", ...visitor },
       body: JSON.stringify({
         query: CURRENT_TERMS_DOCUMENT,
-        variables: { language: lang.toUpperCase() },
+        variables: { language: apiLanguage(lang) },
       }),
       cache: "no-store",
     });

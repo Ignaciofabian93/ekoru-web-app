@@ -1,0 +1,835 @@
+{
+  "header": {
+    "sellerType": {
+      "person": "Personal Account",
+      "startup": "Startup Account",
+      "company": "Business Account"
+    },
+    "upload": {
+      "changeAvatar": "Change profile photo",
+      "changeCover": "Change cover photo",
+      "success": "Image updated",
+      "error": "Could not upload the image"
+    },
+    "points": "{{count}} pts"
+  },
+  "details": {
+    "title": "Details",
+    "subtitle": "Location and contact",
+    "phone": "Phone",
+    "address": "Address",
+    "county": "County",
+    "city": "City",
+    "region": "State",
+    "country": "Country"
+  },
+  "dashboard": {
+    "impact": {
+      "title": "Your impact",
+      "subtitle": "A quick look at what you've saved",
+      "co2": "CO₂ saved",
+      "water": "Water saved",
+      "products": "Products reused",
+      "viewFull": "See full impact",
+      "businessPending": "We measure the savings of second-hand items changing hands. Measurement for stores and services is on its way."
+    },
+    "listings": {
+      "title": "My listings",
+      "subtitle": "Everything you've published in one place",
+      "publish": "Publish new",
+      "kinds": {
+        "products": "Products",
+        "services": "Services"
+      },
+      "status": {
+        "active": "Active",
+        "sold": "Sold",
+        "drafts": "Drafts"
+      },
+      "soldVia": {
+        "sale": "Sold",
+        "exchange": "Exchanged"
+      },
+      "empty": {
+        "title": "Nothing here yet",
+        "description": "Start publishing to see all your products here."
+      },
+      "emptyDrafts": {
+        "title": "No draft products",
+        "description": "Products you save without publishing will show up here."
+      },
+      "emptyService": {
+        "title": "No services yet",
+        "description": "Start publishing to see your services here."
+      },
+      "emptyServiceDrafts": {
+        "title": "No draft services",
+        "description": "Services you save without publishing will show up here."
+      },
+      "actions": {
+        "menu": "Product actions",
+        "menuEdit": "Edit or manage listing",
+        "edit": "Quick edit",
+        "activate": "Publish",
+        "deactivate": "Move to drafts",
+        "delete": "Delete",
+        "view": "View product"
+      },
+      "edit": {
+        "title": "Edit product",
+        "subtitle": "Update every detail of your listing, including photos.",
+        "name": "Name",
+        "brand": "Brand",
+        "price": "Price",
+        "stock": "Stock",
+        "duration": "Duration (min)",
+        "description": "Description",
+        "save": "Save changes",
+        "saving": "Saving",
+        "cancel": "Cancel",
+        "success": "Product updated",
+        "error": "Could not update product",
+        "color": "Color",
+        "conditionDescription": "Condition details",
+        "required": "This field is required",
+        "descriptionMin": "At least {{min}} characters",
+        "images": "Photos",
+        "imagesHint": "The first photo is the cover shown on the card.",
+        "addPhoto": "Add photo",
+        "removePhoto": "Remove photo",
+        "cover": "Cover",
+        "makeCover": "Move up",
+        "imagesRequired": "Add at least one photo",
+        "hasOffer": "On offer",
+        "offerPrice": "Offer price",
+        "offerPriceInvalid": "The offer must be lower than the price"
+      },
+      "delete": {
+        "title": "Delete this product?",
+        "description": "This will remove \"{{name}}\" from your listings. This action cannot be undone.",
+        "confirm": "Delete product",
+        "cancel": "Keep it",
+        "deleting": "Deleting",
+        "success": "Product deleted",
+        "error": "Could not delete product"
+      },
+      "toggle": {
+        "activated": "Product published",
+        "deactivated": "Moved to drafts",
+        "error": "Could not change product status"
+      }
+    }
+  },
+  "account": {
+    "title": "My Account",
+    "subtitle": "Manage your account and preferences",
+    "editProfile": "Edit Profile",
+    "changePassword": "Change Password",
+    "orderHistory": "My purchases",
+    "sales": "My sales",
+    "servicesProvided": "Services provided",
+    "quotesReceived": "Quotes received",
+    "exchanges": "Exchanges",
+    "favorites": "Favorites",
+    "environmentalImpact": "Environmental Impact",
+    "subscription": "Subscription",
+    "settings": "Settings",
+    "comingSoon": "Coming soon",
+    "bookings": "My bookings",
+    "quotes": "My quotes",
+    "messages": "Messages",
+    "payouts": "Payouts"
+  },
+  "editProfile": {
+    "screenTitle": "Edit Profile",
+    "screenSubtitle": "Keep your information up to date",
+    "personal": {
+      "title": "Personal Information",
+      "subtitle": "How you appear across the platform",
+      "firstName": "First Name(s)",
+      "firstNamePlaceholder": "Your first name(s)",
+      "lastName": "Last Name(s)",
+      "lastNamePlaceholder": "Your last name(s)",
+      "displayName": "Display Name",
+      "displayNamePlaceholder": "How you want to be shown",
+      "businessName": "Business Name",
+      "businessNamePlaceholder": "Your business name",
+      "bio": "Bio",
+      "bioPlaceholder": "Tell the community a little about yourself",
+      "description": "Description",
+      "descriptionPlaceholder": "What your business is about"
+    },
+    "tags": {
+      "title": "Business tags",
+      "subtitle": "Pick up to 3 tags that describe your business",
+      "options": {
+        "womanLed": "Woman-led",
+        "zeroWaste": "Zero waste",
+        "recycledMaterials": "100% recycled materials",
+        "plasticFree": "Plastic-free",
+        "locallyMade": "Locally made",
+        "handmade": "Handmade",
+        "vegan": "Vegan",
+        "crueltyFree": "Cruelty-free",
+        "organic": "Organic",
+        "fairTrade": "Fair trade",
+        "carbonNeutral": "Carbon neutral",
+        "upcycled": "Upcycled",
+        "refillable": "Refillable",
+        "biodegradable": "Biodegradable"
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Where buyers can reach you",
+      "phone": "Phone",
+      "phonePlaceholder": "(555) 123-4567",
+      "areaCode": "Area code",
+      "website": "Website",
+      "websitePlaceholder": "https://",
+      "socials": {
+        "title": "Social profiles",
+        "hint": "Paste the full link or just your username.",
+        "facebook": "Facebook",
+        "facebookPlaceholder": "your-page or full link",
+        "instagram": "Instagram",
+        "instagramPlaceholder": "@username or full link",
+        "tiktok": "TikTok",
+        "tiktokPlaceholder": "@username or full link",
+        "linkedin": "LinkedIn",
+        "linkedinPlaceholder": "your-profile or full link"
+      }
+    },
+    "locations": {
+      "title": "Business locations",
+      "subtitle": "Add all your branches, warehouses or offices",
+      "add": "Add location",
+      "empty": "You haven't added any locations yet",
+      "label": "Label",
+      "labelPlaceholder": "e.g. Headquarters, Warehouse",
+      "reference": "Reference",
+      "referencePlaceholder": "Nearby landmark (optional)",
+      "zipCode": "ZIP code",
+      "zipCodePlaceholder": "Optional",
+      "phone": "Phone",
+      "phonePlaceholder": "Phone for this location (optional)",
+      "primary": "Primary",
+      "setPrimary": "Make primary",
+      "makePrimary": "Set as primary location",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save location",
+      "cancel": "Cancel",
+      "savedSuccess": "Location saved",
+      "deletedSuccess": "Location deleted",
+      "error": "Could not save the location"
+    },
+    "location": {
+      "title": "Location",
+      "subtitle": "Helps us match you with nearby buyers",
+      "country": "Country",
+      "countryPlaceholder": "Select a country",
+      "region": "State",
+      "regionPlaceholder": "Select a state",
+      "city": "City",
+      "cityPlaceholder": "Select a city",
+      "county": "County",
+      "countyPlaceholder": "Select a county",
+      "address": "Address",
+      "addressPlaceholder": "Street, number"
+    },
+    "actions": {
+      "save": "Save changes",
+      "saving": "Saving",
+      "cancel": "Cancel"
+    },
+    "feedback": {
+      "success": "Profile updated",
+      "error": "Could not update profile",
+      "required": "This field is required"
+    }
+  },
+  "changePassword": {
+    "screenTitle": "Change Password",
+    "screenSubtitle": "Use a strong password to keep your account safe",
+    "currentPassword": "Current password",
+    "currentPasswordPlaceholder": "••••••••",
+    "newPassword": "New password",
+    "newPasswordPlaceholder": "At least 8 characters",
+    "confirmPassword": "Confirm new password",
+    "confirmPasswordPlaceholder": "Re-enter your new password",
+    "tips": {
+      "title": "Password tips",
+      "subtitle": "Simple habits that keep your account safe",
+      "length": "Use at least 8 characters",
+      "mix": "Mix letters, numbers and symbols",
+      "unique": "Avoid passwords you reuse on other sites"
+    },
+    "actions": {
+      "save": "Update password",
+      "saving": "Updating"
+    },
+    "feedback": {
+      "success": "Password updated",
+      "error": "Could not update password",
+      "required": "This field is required",
+      "tooShort": "Password must be at least 8 characters",
+      "mismatch": "Passwords do not match",
+      "sameAsCurrent": "Your new password is the same as the current one"
+    }
+  },
+  "orders": {
+    "screenTitle": "Order History",
+    "screenSubtitle": "Track every purchase you've made",
+    "filter": {
+      "all": "All",
+      "preparing": "Preparing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "returned": "Returned",
+      "canceled": "Canceled",
+      "pending": "Awaiting payment"
+    },
+    "status": {
+      "PREPARING": "Preparing",
+      "SHIPPED": "Shipped",
+      "DELIVERED": "Delivered",
+      "RETURNED": "Returned",
+      "CANCELED": "Canceled",
+      "PENDING_PAYMENT": "Awaiting payment"
+    },
+    "card": {
+      "order": "Order",
+      "placedOn": "Placed on",
+      "items": "{{count}} items",
+      "total": "Total",
+      "viewDetails": "View details",
+      "hideDetails": "Hide details",
+      "rate": "Rate purchase",
+      "unavailableItem": "Item no longer available",
+      "pay": "Pay {{amount}}",
+      "payHint": "You pay with Mercado Pago. Orders left unpaid for an hour are canceled."
+    },
+    "empty": {
+      "title": "No orders yet",
+      "description": "When you buy something, your orders will show up here.",
+      "action": "Explore the marketplace"
+    },
+    "error": {
+      "title": "We couldn't load your orders",
+      "description": "Something went wrong on our side. Try again in a moment.",
+      "action": "Try again"
+    },
+    "pagination": {
+      "label": "Order history pages",
+      "previous": "Previous",
+      "next": "Next",
+      "position": "Page {{current}} of {{total}}"
+    },
+    "details": {
+      "method": "Delivery",
+      "tracking": "Tracking",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping"
+    },
+    "method": {
+      "DELIVERED_TO_HOME": "Home delivery",
+      "IN_HOUSE_PICKUP": "Store pickup",
+      "IN_MID_POINT_PICKUP": "Meet-up pickup",
+      "CARRIER": "Courier"
+    }
+  },
+  "sales": {
+    "title": "My sales",
+    "subtitle": "Orders you received. Mark them shipped or delivered so the buyer knows where they are.",
+    "stats": {
+      "label": "This month",
+      "revenue": "Sales this month",
+      "paidOrders": "Payments received",
+      "average": "Average sale",
+      "toShip": "To ship"
+    },
+    "filter": {
+      "label": "Filter sales",
+      "all": "All",
+      "toShip": "To ship",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "pending": "Awaiting payment",
+      "canceled": "Canceled"
+    },
+    "card": {
+      "receivedOn": "Received on"
+    },
+    "details": {
+      "buyer": "Buyer",
+      "email": "Email",
+      "phone": "Phone",
+      "recipient": "Recipient",
+      "address": "Address",
+      "reference": "Reference",
+      "zipCode": "ZIP code"
+    },
+    "actions": {
+      "ship": "Mark as shipped",
+      "deliver": "Mark as delivered"
+    },
+    "ship": {
+      "title": "Mark as shipped",
+      "description": "The buyer will be notified. If you sent it by courier, add the company and tracking number.",
+      "trackingLabel": "Tracking (optional)",
+      "trackingPlaceholder": "e.g. UPS 1Z999AA10123456784",
+      "confirm": "Confirm shipment",
+      "cancel": "Cancel"
+    },
+    "deliver": {
+      "title": "Was the order delivered?",
+      "description": "Only confirm once the buyer has it. This closes the sale and notifies them.",
+      "confirm": "Yes, it was delivered"
+    },
+    "empty": {
+      "title": "No sales yet",
+      "filteredTitle": "No sales in this state",
+      "description": "When someone buys one of your products, the order will show up here."
+    },
+    "error": {
+      "title": "We couldn't load your sales",
+      "description": "Something went wrong on our side. Please try again in a moment."
+    },
+    "pagination": "Sales pages"
+  },
+  "favorites": {
+    "screenTitle": "Favorites",
+    "screenSubtitle": "Items you've saved for later",
+    "tabs": {
+      "products": "Products",
+      "stores": "Stores",
+      "services": "Services"
+    },
+    "card": {
+      "remove": "Remove",
+      "view": "View"
+    },
+    "serviceCard": {
+      "bookNow": "Book",
+      "verified": "Verified",
+      "priceFrom": "From",
+      "reviews": "reviews"
+    },
+    "empty": {
+      "title": "No favorites yet",
+      "description": "Tap the heart on any product, store or service to save it here.",
+      "action": "Browse marketplace"
+    }
+  },
+  "environmentalImpact": {
+    "screenTitle": "Your Environmental Impact",
+    "screenSubtitle": "The difference you've made by buying second hand",
+    "stats": {
+      "co2": "CO₂ saved",
+      "water": "Water saved",
+      "products": "Products reused",
+      "waste": "Waste avoided"
+    },
+    "equivalences": {
+      "title": "What that means",
+      "subtitle": "Real-world equivalences for your impact",
+      "carDistance": "kilometers not driven",
+      "showers": "showers of water",
+      "treeMonths": "months of a tree absorbing CO₂",
+      "phoneCharges": "phone charges"
+    },
+    "breakdown": {
+      "title": "By material",
+      "subtitle": "Where your savings come from",
+      "weight": "Weight",
+      "co2": "CO₂",
+      "water": "Water"
+    },
+    "level": {
+      "title": "Your eco level",
+      "subtitle": "Each level unlocks new community perks",
+      "next": "Next level",
+      "pointsToNext": "{{points}} pts to {{level}}"
+    },
+    "empty": {
+      "title": "Your impact starts soon",
+      "description": "Buy or exchange your first product to start counting your contribution.",
+      "action": "Discover the marketplace"
+    }
+  },
+  "impact": {
+    "title": "Your environmental impact",
+    "subtitle": "What you avoided by buying and selling second-hand.",
+    "loading": "Loading…",
+    "empty": {
+      "title": "No impact recorded yet",
+      "description": "Once you complete your first purchase or exchange, you'll see how much CO₂ and water you helped save."
+    },
+    "hero": {
+      "co2": "CO₂ avoided",
+      "water": "Water saved",
+      "co2Unit": "kg",
+      "waterUnit": "L"
+    },
+    "stats": {
+      "items": "Items",
+      "sales": "Purchases & sales",
+      "exchanges": "Exchanges"
+    },
+    "categories": {
+      "title": "By category",
+      "subtitle": "CO₂ avoided, highest first",
+      "unknown": "Uncategorised",
+      "itemsOne": "1 item",
+      "itemsMany": "{{count}} items"
+    },
+    "topItems": {
+      "title": "Your biggest savings",
+      "unknownProduct": "Product",
+      "roleBuyer": "Received",
+      "roleSeller": "Passed on",
+      "kindSale": "Purchase/sale",
+      "kindExchange": "Exchange"
+    },
+    "yearPicker": {
+      "label": "Year"
+    },
+    "footnote": "These figures are calculated when each deal completes and don't change afterwards."
+  },
+  "subscription": {
+    "screenTitle": "Subscription",
+    "screenSubtitle": "Pick the plan that grows with you",
+    "current": {
+      "label": "Current plan",
+      "renews": "Renews on {{date}}",
+      "free": "You're on the free plan",
+      "until": "Active until {{date}}",
+      "oneOff": "One-off term — it does not renew by itself."
+    },
+    "plans": {
+      "title": "Available plans",
+      "subtitle": "You pay one term at a time. It doesn't renew by itself: when it ends, you choose whether to continue.",
+      "month": "1 month",
+      "year": "per year",
+      "select": "Choose plan",
+      "active": "Current",
+      "popular": "Most popular",
+      "unavailable": "Not available in your country yet",
+      "perMonths": "{{count}} months",
+      "termLabel": "Length",
+      "perMonthEquivalent": "That's {{price}} a month",
+      "saving": "You save {{percent}}%",
+      "extend": "Add {{months}}",
+      "extendHint": "Added after {{date}}.",
+      "upgrade": "Upgrade to this plan",
+      "upgradeHint": "Starts today, and what's left of your current plan is added as days.",
+      "lowerHint": "Available when your current plan ends.",
+      "noRefunds": "You pay the whole term up front, and it isn't refunded. You can extend it or upgrade whenever you like.",
+      "termsLink": "Read the terms"
+    },
+    "person": {
+      "FREEMIUM": {
+        "name": "Freemium",
+        "tagline": "Get a feel for Ekoru",
+        "feature1": "Up to 5 listings",
+        "feature2": "Community access",
+        "feature3": "Basic impact tracking"
+      },
+      "BASIC": {
+        "name": "Basic",
+        "tagline": "For everyday sellers",
+        "feature1": "Up to 25 listings",
+        "feature2": "Featured spot every month",
+        "feature3": "Detailed impact reports"
+      },
+      "ADVANCED": {
+        "name": "Advanced",
+        "tagline": "Power users & resellers",
+        "feature1": "Unlimited listings",
+        "feature2": "Priority placement",
+        "feature3": "Full analytics dashboard",
+        "feature4": "Priority support"
+      }
+    },
+    "business": {
+      "FREEMIUM": {
+        "name": "Freemium",
+        "tagline": "Try Ekoru for business",
+        "feature1": "Up to 10 listings",
+        "feature2": "Business profile",
+        "feature3": "Basic analytics"
+      },
+      "STARTUP": {
+        "name": "Startup",
+        "tagline": "Validate and grow",
+        "feature1": "Up to 50 listings",
+        "feature2": "Custom storefront",
+        "feature3": "Customer messaging"
+      },
+      "BASIC": {
+        "name": "Basic",
+        "tagline": "Establish your shop",
+        "feature1": "Up to 200 listings",
+        "feature2": "Promotions & coupons",
+        "feature3": "Order management tools"
+      },
+      "ADVANCED": {
+        "name": "Advanced",
+        "tagline": "Scale your operation",
+        "feature1": "Unlimited listings",
+        "feature2": "Advanced analytics",
+        "feature3": "Multi-user access"
+      },
+      "EXPERT": {
+        "name": "Expert",
+        "tagline": "All the firepower",
+        "feature1": "Everything in Advanced",
+        "feature2": "Dedicated account manager",
+        "feature3": "API access",
+        "feature4": "Custom integrations"
+      }
+    },
+    "feedback": {
+      "changed": "Subscription updated",
+      "error": "Could not update subscription"
+    }
+  },
+  "settings": {
+    "comingSoon": "Coming soon",
+    "save": "Save changes",
+    "saving": "Saving...",
+    "savedSuccess": "Preferences saved",
+    "saveError": "Couldn't save your preferences",
+    "showMySocials": "Show my social links",
+    "showMySocialsDescription": "Let others see your social links",
+    "showMyAddress": "Show my address",
+    "showMyAddressDescription": "Display your location on your public profile",
+    "twoFactorAuth": "Two-factor authentication",
+    "twoFactorAuthDescription": "Add a second step when you sign in",
+    "deactivateConfirm": "Are you sure you want to deactivate your account? You can reactivate it later.",
+    "deactivatedSuccess": "Your account has been deactivated",
+    "deleteConfirm": "Permanently delete your account? Your data will be erased and your listings will be removed. This cannot be undone.",
+    "deleting": "Deleting...",
+    "deletedSuccess": "Your account has been deleted",
+    "deleteError": "Could not delete the account",
+    "screenTitle": "Settings",
+    "screenSubtitle": "Configure how Ekoru works for you",
+    "preferences": "Preferences",
+    "preferencesSubtitle": "Set how content is shown to you",
+    "language": "Language",
+    "currency": "Currency",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "notifications": "Notifications",
+    "notificationsSubtitle": "Choose what we send your way",
+    "emailNotifications": "Email notifications",
+    "emailNotificationsDescription": "News and tips from Ekoru by email. Notices about your purchases, sales, bookings and quotations are always sent.",
+    "pushNotifications": "Push notifications",
+    "pushNotificationsDescription": "Real-time alerts on your device",
+    "marketingEmails": "Promotions & newsletters",
+    "marketingEmailsDescription": "News, tips and product picks",
+    "weeklySummary": "Weekly summary",
+    "weeklySummaryDescription": "A recap of your week on Ekoru",
+    "privacy": "Privacy",
+    "privacySubtitle": "Control what other users can see",
+    "publicProfile": "Public profile",
+    "publicProfileDescription": "Let anyone view your seller profile",
+    "showInSearch": "Show me in search",
+    "showInSearchDescription": "Appear in seller and store searches",
+    "allowExchanges": "Allow exchanges",
+    "allowExchangesDescription": "Let buyers propose item exchanges",
+    "security": "Security",
+    "securitySubtitle": "Extra layers for your account",
+    "twoFactor": "Two-step verification",
+    "twoFactorDescription": "When you sign in, we ask for a code we email you",
+    "loginAlerts": "Sign-in alerts",
+    "loginAlertsDescription": "Notify me of new device sign-ins",
+    "dangerZone": "Danger Zone",
+    "dangerZoneSubtitle": "Irreversible account actions",
+    "deactivateAccount": "Deactivate account",
+    "deactivateAccountDescription": "Temporarily hide your profile and listings",
+    "deactivate": "Deactivate",
+    "deleteAccount": "Delete Account",
+    "deleteAccountDescription": "Permanently delete your account and all associated data. This action cannot be undone."
+  },
+  "exchanges": {
+    "title": "Exchange proposals",
+    "subtitle": "Offers to swap items with other members.",
+    "tabs": {
+      "received": "Received",
+      "sent": "Sent"
+    },
+    "empty": {
+      "received": "No incoming proposals yet.",
+      "sent": "You haven't sent any proposals yet."
+    },
+    "loading": "Loading…"
+  },
+  "logout": "Log Out",
+  "back": "Back",
+  "bookings": {
+    "screenTitle": "My bookings",
+    "status": {
+      "PENDING": "Awaiting confirmation",
+      "CONFIRMED": "Confirmed",
+      "IN_PROGRESS": "In progress",
+      "COMPLETED": "Completed",
+      "NO_SHOW": "No-show",
+      "CANCELLED": "Canceled"
+    },
+    "card": {
+      "scheduledFor": "Scheduled for",
+      "agreedPrice": "Agreed price",
+      "cancel": "Cancel booking",
+      "cancelReason": "Reason",
+      "unknownService": "Service unavailable",
+      "payOnSite": "Paid on site, directly to the provider",
+      "client": "Client",
+      "clientNotes": "Client's notes"
+    },
+    "cancelDialog": {
+      "title": "Cancel this booking?",
+      "description": "The provider will be notified. You can book again later.",
+      "confirm": "Cancel booking",
+      "cancel": "Keep it",
+      "defaultReason": "Canceled by the client"
+    },
+    "empty": {
+      "title": "No bookings yet",
+      "description": "Services you book will show up here with their status."
+    },
+    "error": {
+      "title": "We couldn't load your bookings",
+      "description": "Something went wrong on our side. Try again in a moment."
+    },
+    "tabs": {
+      "label": "Booking type",
+      "made": "My bookings",
+      "received": "Received"
+    },
+    "received": {
+      "emptyTitle": "No bookings received yet",
+      "emptyDescription": "When someone books one of your services, it shows up here for you to confirm.",
+      "defaultCancelReason": "Canceled by the provider",
+      "actions": {
+        "CONFIRMED": "Confirm",
+        "IN_PROGRESS": "Start",
+        "COMPLETED": "Complete",
+        "NO_SHOW": "No-show",
+        "CANCEL": "Cancel"
+      },
+      "confirm": {
+        "COMPLETED": {
+          "title": "Mark the service as completed?",
+          "description": "This closes the booking and asks the client for a review. Do it once the service is done and paid.",
+          "confirm": "Yes, completed"
+        },
+        "NO_SHOW": {
+          "title": "The client didn't show up?",
+          "description": "This closes the booking without completing it. It can't be undone.",
+          "confirm": "Mark as no-show"
+        },
+        "CANCEL": {
+          "title": "Cancel this booking?",
+          "description": "We'll let the client know.",
+          "confirm": "Cancel booking"
+        }
+      }
+    }
+  },
+  "quotes": {
+    "screenTitle": "My quotes",
+    "tabs": {
+      "sent": "Requested",
+      "received": "To answer"
+    },
+    "status": {
+      "PENDING": "Pending",
+      "ACCEPTED": "Accepted",
+      "DECLINED": "Declined",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Canceled",
+      "EXPIRED": "Expired"
+    },
+    "card": {
+      "quotedPrice": "Quoted price",
+      "providerNotes": "Provider notes",
+      "accept": "Accept",
+      "decline": "Decline",
+      "awaitingProvider": "Waiting for the provider to send a price.",
+      "pay": "Pay {{amount}}",
+      "payHint": "You pay with Mercado Pago. The provider is notified once the payment is confirmed.",
+      "paid": "Paid",
+      "paidOn": "Paid on {{date}}"
+    },
+    "respond": {
+      "price": "Price (USD)",
+      "duration": "Duration (minutes)",
+      "notes": "Terms and notes",
+      "notesPlaceholder": "What the price includes, availability, conditions…",
+      "submit": "Send quote"
+    },
+    "empty": {
+      "sent": {
+        "title": "No quote requests",
+        "description": "Ask a provider for a price and it will appear here."
+      },
+      "received": {
+        "title": "Nothing to answer",
+        "description": "Requests for your services will show up here."
+      }
+    },
+    "error": {
+      "title": "We couldn't load your quotes",
+      "description": "Something went wrong on our side. Try again in a moment."
+    }
+  },
+  "payouts": {
+    "title": "Payouts",
+    "subtitle": "The Mercado Pago account where you receive the money from your sales on EKORU.",
+    "businessOnly": "Payouts are for business accounts. Sales between people are paid in cash when you meet.",
+    "account": "Mercado Pago account no. {{id}}",
+    "finishing": "Finishing the connection with Mercado Pago…",
+    "status": {
+      "connected": "Connected",
+      "reconnect": "Reconnect needed",
+      "disconnected": "Not connected"
+    },
+    "explain": {
+      "connected": "Buyers can now pay for your products and services. The money goes straight to this account.",
+      "reconnect": "The Mercado Pago authorization expired or was revoked. Until you renew it, nobody can pay you on EKORU.",
+      "disconnected": "Connect your Mercado Pago account to start selling. It's free. Until you do, your products and services cannot be paid for on EKORU."
+    },
+    "fields": {
+      "environment": "Mode",
+      "connectedAt": "Connected on",
+      "renewsBefore": "Renews before"
+    },
+    "environments": {
+      "SANDBOX": "Test",
+      "PRODUCTION": "Live"
+    },
+    "actions": {
+      "connect": "Connect Mercado Pago",
+      "reconnect": "Reconnect",
+      "disconnect": "Disconnect"
+    },
+    "disconnectConfirm": "Disconnect this account? Buyers won't be able to pay you until you connect one again. Refunds of past sales keep working.",
+    "how": {
+      "title": "How it works",
+      "direct": "Buyers pay straight into your Mercado Pago account. EKORU never receives or holds the money from your sales.",
+      "commission": "EKORU's commission ({{percent}} of each sale) is deducted automatically by Mercado Pago when the buyer pays.",
+      "providerFee": "Mercado Pago also deducts its own fee, according to your account's terms.",
+      "refunds": "If a sale is refunded, Mercado Pago returns the buyer's money and EKORU's commission is returned in the same proportion."
+    },
+    "feedback": {
+      "connected": "Mercado Pago account connected",
+      "disconnected": "Account disconnected",
+      "declined": "The Mercado Pago authorization was not completed",
+      "error": "The action could not be completed"
+    }
+  }
+}

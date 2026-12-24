@@ -4,6 +4,7 @@ import { DictionaryProvider } from "@/i18n/context";
 import { getBlogDictionary, NAMESPACE } from "../i18n";
 import { BlogPostContent } from "../ui/BlogPostContent";
 import { PageLayout } from "@/components/Layout";
+import { apiLanguage } from "@/i18n/locale";
 
 export async function BlogPost({
   lang,
@@ -15,7 +16,7 @@ export async function BlogPost({
   slug: string;
 }) {
   const dict = await getBlogDictionary(lang);
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   return (
     <DictionaryProvider dictionary={{ [NAMESPACE]: dict }}>

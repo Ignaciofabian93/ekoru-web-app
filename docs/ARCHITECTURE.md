@@ -50,7 +50,7 @@ features/<name>/
   ui/           # presentational / client building blocks used by screens
   hooks/        # use* hooks (camelCase)
   constants/    # static config, links, options (only if needed)
-  i18n/         # index.ts + locales/{en,es,fr}.json
+  i18n/         # index.ts + locales/<locale>.json, one per supported locale
 ```
 
 `screens` and `i18n` are the backbone; `hooks`, `ui`, and `constants` are added
@@ -91,5 +91,35 @@ the shape from [`features/auth/i18n/index.ts`](../features/auth/i18n/index.ts).
 | `**/hooks/*` | **camelCase**, `use*` | `features/auth/hooks/useLogin.ts` |
 | `app/**/` (folders) | route-group / dynamic-segment casing | `(auth)`, `[lang]`, `[department]` |
 
-*Enforced:* all rows above are lint errors when violated. i18n locale JSON and
-`i18n/index.ts` keep their lowercase names.
+*Enforced:* all rows above are lint errors when violated. `i18n/index.ts` keeps
+its lowercase name; locale JSON is named after its BCP 47 tag (`es-CL.json`).
+
+## 6. Locales
+
+The site is translated per country, not just per language: `es-CL` and `es-AR`
+share Spanish but differ in vocabulary (comuna/localidad, carro/carrito, tú/vos),
+and `en-US`/`en-CA` differ in spelling. The supported locales are
+`SUPPORTED_LANGUAGES` in [`constants/settings.ts`](../constants/settings.ts):
+`es-CL` (default), `es-AR`, `en-US`, `en-CA`, `fr-CA`, `pt-BR`.
+
+- **URLs** carry the full tag: `/es-CL/stores`, `/pt-BR/marketplace`.
+- **Choosing a locale** ([`proxy.ts`](../proxy.ts), [`i18n/locale.ts`](../i18n/locale.ts)):
+  a saved `NEXT_LOCALE` cookie wins, then the browser's `Accept-Language`. The
+  language comes from the browser, and the visitor's country (`CF-IPCountry`)
+  only picks the variant, so `es` from Argentina is `es-AR` and `es` from
+  anywhere else is `es-CL`. With no usable header, the country's own language
+  is used, else `es-CL`. Old prefixes (`/es/...`, `/es-cl/...`, `/es-MX/...`)
+  redirect to the matching supported locale.
+- **Every locale file is complete.** Each `locales/` folder has exactly one JSON
+  per supported locale, with the same keys and `{{placeholders}}` as `es-CL`;
+  [`i18n/locales.test.ts`](../i18n/locales.test.ts) fails otherwise, and each
+  loader's `satisfies Record<SupportedLanguage, ...>` fails the type-check.
+- **The API speaks languages, not locales.** Pass `apiLanguage(lang)` (`"es-AR"`
+  → `"ES"`) to GraphQL `language` arguments, never `lang.toUpperCase()`.
+- **Formatting** uses the locale tag directly: `Intl.DateTimeFormat(lang, …)`.
+
+To add a locale: add it to `SUPPORTED_LANGUAGES` and `LOCALE_NAMES`
+in `constants/settings.ts` (and to `DEFAULT_LOCALE_BY_LANGUAGE` if it is a new
+language), then add a `<locale>.json` to every `locales/` folder and a loader
+entry to every `i18n/index.ts`. The type-check and the parity test list anything
+missed.

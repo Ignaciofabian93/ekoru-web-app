@@ -22,7 +22,7 @@ const items: BusinessRowItem[] = [
 function renderRow(props: { items: BusinessRowItem[]; loading?: boolean }) {
   return render(
     <BusinessRow
-      lang="es"
+      lang="es-CL"
       title="Tiendas"
       scrollPreviousLabel="Anterior"
       scrollNextLabel="Siguiente"
@@ -36,7 +36,7 @@ describe("BusinessRow", () => {
     renderRow({ items });
 
     const link = screen.getByRole("link", { name: /Pacto Pirata/ });
-    expect(link).toHaveAttribute("href", "/es/seller/s1");
+    expect(link).toHaveAttribute("href", "/es-CL/seller/s1");
     expect(link).toHaveTextContent("3 productos");
     expect(screen.getAllByRole("link")).toHaveLength(2);
   });

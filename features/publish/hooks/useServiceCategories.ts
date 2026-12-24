@@ -4,6 +4,7 @@ import { GET_SERVICES_CATALOG } from "@/graphql/services/queries";
 import { useQuery } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useCallback, useMemo, useState } from "react";
+import { apiLanguage } from "@/i18n/locale";
 
 // Shape mirrors ServiceCatalogItemFields (pre-translated by the services
 // subgraph based on the `language` variable).
@@ -37,7 +38,7 @@ export function useServiceCategories({
 }: UseServiceCategoriesParams): ServiceCategoriesState {
   const params = useParams<{ lang?: SupportedLanguage }>();
   const lang = params.lang ?? DEFAULT_LANGUAGE;
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ getServiceCatalog: CatalogServiceCategory[] }>(
     GET_SERVICES_CATALOG,

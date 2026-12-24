@@ -1,0 +1,64 @@
+{
+  "title": "My deals",
+  "subtitle": "Cash purchases and sales, in person. Confirm the handover with a photo.",
+  "blocked": "Your account is temporarily blocked from new deals until {{date}} due to no-shows ({{count}}).",
+  "tabs": {
+    "seller": "Requests on my items",
+    "buyer": "My purchases"
+  },
+  "empty": "You don't have any deals here yet.",
+  "loading": "Loading…",
+  "party": {
+    "buyer": "Buyer",
+    "seller": "Seller",
+    "unknown": "User"
+  },
+  "compensation": "Cash compensation: {{amount}}",
+  "youPay": "(you pay)",
+  "theyPay": "(the other party pays)",
+  "message": {
+    "from": "Message from the other party",
+    "yours": "Your message"
+  },
+  "cash": {
+    "youBring": "Bring {{amount}} in cash to the handover.",
+    "theyBring": "The other party will hand you {{amount}} in cash.",
+    "confirmReceived": "I confirm I received the {{amount}} cash top-up.",
+    "payerHint": "Remember to hand over the agreed {{amount}} — the other party has to confirm it to close the deal.",
+    "settled": "Cash top-up confirmed"
+  },
+  "pointsEarned": "You earned {{points}} eco-points with this deal.",
+  "pointsPending": "Your eco-points for this deal are being credited.",
+  "acceptedBanner": "Request accepted!",
+  "acceptedHint": "Arrange the handover with the other person and confirm once you receive the item.",
+  "contact": "Call {{phone}}",
+  "timeLeft": "{{time}} left",
+  "overdue": "Deadline passed",
+  "photoLabel": "Photo of the item received (required)",
+  "photoRequiredHint": "Attach a photo to enable confirming receipt.",
+  "uploadPhoto": "Upload product photo",
+  "changePhoto": "Change photo",
+  "evidence": {
+    "buyer": "Buyer's photo",
+    "seller": "Seller's photo"
+  },
+  "awaitingOther": "You confirmed — waiting for the other party.",
+  "rejectPrompt": "Why are you rejecting the delivery? (e.g. the item isn't as shown)",
+  "actions": {
+    "accept": "Accept",
+    "decline": "Decline",
+    "cancel": "Cancel",
+    "confirmReceipt": "Confirm receipt",
+    "confirmHandover": "Confirm handover & payment",
+    "reject": "Reject delivery"
+  },
+  "status": {
+    "PROPOSED": "Pending",
+    "ACCEPTED": "Accepted",
+    "COMPLETED": "Completed",
+    "DISPUTED": "Disputed",
+    "EXPIRED": "Expired",
+    "CANCELLED": "Canceled",
+    "DECLINED": "Declined"
+  }
+}

@@ -10,7 +10,7 @@ const state = vi.hoisted(() => ({
   termsVersion: 3 as number | null,
 }));
 
-vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es" }) }));
+vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es-CL" }) }));
 vi.mock("@/hooks/useNavigation", () => ({
   useNavigation: () => ({ replace: state.replace }),
 }));

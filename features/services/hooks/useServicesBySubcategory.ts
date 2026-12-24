@@ -5,6 +5,7 @@ import { useQuery } from "@apollo/client/react";
 import { useState } from "react";
 
 import type { ServiceSubCategoryDetail, ServicesConnection } from "../types";
+import { apiLanguage } from "@/i18n/locale";
 
 const DEFAULT_PAGE_SIZE = 12;
 
@@ -30,7 +31,7 @@ export function useServicesBySubcategory({
   }>(GET_SERVICE_SUB_CATEGORY_SERVICES_BY_SLUG, {
     variables: {
       slug,
-      language: language.toUpperCase(),
+      language: apiLanguage(language),
       page,
       pageSize,
       isActive: true,

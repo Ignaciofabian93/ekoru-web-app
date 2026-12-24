@@ -67,7 +67,7 @@ export default function LanguageSwitcher() {
         id={menuId}
         isOpen={isOpen}
         keepMounted
-        width="min-w-44"
+        width="min-w-60"
         className="top-[calc(100%+10px)]"
       >
         {/* Decorative: the menu's own `aria-label` already names this list. */}

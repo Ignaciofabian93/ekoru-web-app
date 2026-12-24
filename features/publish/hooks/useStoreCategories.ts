@@ -4,6 +4,7 @@ import { GET_STORES_CATALOG } from "@/graphql/stores/queries";
 import { useQuery } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useCallback, useMemo, useState } from "react";
+import { apiLanguage } from "@/i18n/locale";
 
 // Shape mirrors StoreCatalogItemFields (pre-translated by the stores subgraph
 // based on the `language` variable).
@@ -37,7 +38,7 @@ export function useStoreCategories({
 }: UseStoreCategoriesParams): StoreCategoriesState {
   const params = useParams<{ lang?: SupportedLanguage }>();
   const lang = params.lang ?? DEFAULT_LANGUAGE;
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ getStoreCatalog: CatalogStoreCategory[] }>(
     GET_STORES_CATALOG,

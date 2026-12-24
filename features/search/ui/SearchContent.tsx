@@ -4,7 +4,7 @@ import { Pagination, Tabs, type Tab } from "@/components/Patterns";
 import { Modal } from "@/components/Overlays";
 import { Text } from "@/components/Primitives/Text";
 import { Title } from "@/components/Primitives/Title";
-import type { Language } from "@/graphql/enums/enums";
+import type { ApiLanguage as Language } from "@/i18n/locale";
 import { useCountry } from "@/hooks/useCountry";
 import { useFormatPrice } from "@/hooks/useFormatPrice";
 import { useNavigation } from "@/hooks/useNavigation";

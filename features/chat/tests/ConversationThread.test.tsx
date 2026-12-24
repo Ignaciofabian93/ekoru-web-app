@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
 import type { ChatConversation } from "../types";
-import en from "../i18n/locales/en.json";
+import en from "../i18n/locales/en-US.json";
 import { NAMESPACE } from "../i18n";
 import { ConversationThread } from "../ui/ConversationThread";
 
@@ -45,7 +45,7 @@ vi.mock("../hooks/useConversationThread", () => ({
 function renderThread() {
   render(
     <DictionaryProvider dictionary={{ [NAMESPACE]: en }}>
-      <ConversationThread conversationId={7} lang="en" />
+      <ConversationThread conversationId={7} lang="en-US" />
     </DictionaryProvider>,
   );
   const composer = screen.getByRole("textbox", { name: en.composer.label });

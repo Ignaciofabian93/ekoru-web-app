@@ -2,6 +2,8 @@ import { useQuery } from "@apollo/client/react";
 import { useMemo } from "react";
 import { useParams } from "next/navigation";
 import { GET_COMMUNITY_CATALOG } from "@/graphql/community/queries";
+import { apiLanguage } from "@/i18n/locale";
+import { DEFAULT_LANGUAGE } from "@/constants/settings";
 
 type CommunitySubCategoryItem = {
   id: number;
@@ -37,8 +39,8 @@ function mapCatalogToAccordion(items: CommunityCatalogItem[]): L1Item[] {
 // `enabled` should be false until the drawer has been opened at least once.
 export function useDrawerCommunity(enabled: boolean) {
   const params = useParams();
-  const lang = typeof params?.lang === "string" ? params.lang : "es";
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const lang = typeof params?.lang === "string" ? params.lang : DEFAULT_LANGUAGE;
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ getCommunityCatalog: CommunityCatalogItem[] }>(
     GET_COMMUNITY_CATALOG,

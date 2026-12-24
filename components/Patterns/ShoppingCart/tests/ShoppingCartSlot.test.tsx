@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 import { axe } from "@/test/axe";
 import { ShoppingCartSlot } from "../ShoppingCartSlot";
 
-vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es" }) }));
+vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es-CL" }) }));
 vi.mock("@/store/useAuthStore", () => ({ useIsAuthenticated: () => true }));
 vi.mock("@/store/useCartStore", () => ({
   default: (select: (s: { isHydrated: boolean }) => unknown) => select({ isHydrated: true }),

@@ -13,6 +13,7 @@ import {
   shoppingCartIconStroke,
   shoppingCartLabelClass,
 } from "./styles";
+import { DEFAULT_LANGUAGE } from "@/constants/settings";
 
 function Badge({ itemCount }: { itemCount: number }) {
   return (
@@ -44,7 +45,7 @@ export function ShoppingCartButton({
   labelWithItems = "My cart, {{count}} items",
 }: ShoppingCartButtonProps = {}) {
   const params = useParams();
-  const lang = (params?.lang as string) ?? "es";
+  const lang = (params?.lang as string) ?? DEFAULT_LANGUAGE;
   const count = useCartCount();
   const isHydrated = useCartStore((s) => s.isHydrated);
   const isAuthenticated = useIsAuthenticated();

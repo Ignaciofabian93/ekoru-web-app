@@ -1,0 +1,83 @@
+{
+  "page": {
+    "heroLabel": "Sobre nós",
+    "heroTitle": "O que é a EKORU",
+    "heroTagline": "Uma plataforma de economia circular: compre, venda, troque, conserte e recicle em uma só conta, com o impacto medido.",
+    "badges": {
+      "circular": "Economia circular",
+      "origin": "Nasceu no Chile",
+      "languages": "4 idiomas"
+    }
+  },
+  "intro": {
+    "title": "Uma plataforma para que as coisas durem mais",
+    "body": "A EKORU é uma plataforma de economia circular. Reunimos em um só lugar tudo o que hoje está disperso: comprar e vender de segunda mão, trocar objetos, encontrar serviços de conserto, localizar pontos de reciclagem e descobrir lojas que produzem de forma responsável.\\n\\nNão acreditamos que algo precise ser novo para ter valor. A maioria dos objetos descartados continua sendo útil: só falta encontrar a pessoa certa. É isso que fazemos: conectar quem não precisa mais de algo a quem precisa, e medir o impacto que essa decisão gera.\\n\\nA EKORU nasceu no Chile e é daqui que queremos crescer: nossa intenção é expandir para novas regiões e países. A plataforma está disponível em espanhol, inglês, francês e português."
+  },
+  "features": {
+    "title": "O que você pode fazer aqui",
+    "subtitle": "Todas as ações da economia circular, em uma mesma conta.",
+    "marketplace": {
+      "title": "Mercado circular",
+      "description": "Compre e venda produtos de segunda mão por categoria, departamento e proximidade."
+    },
+    "exchange": {
+      "title": "Trocas e negociações",
+      "description": "Proponha uma troca por um objeto que interessa a você e negocie diretamente com quem anunciou."
+    },
+    "stores": {
+      "title": "Lojas sustentáveis",
+      "description": "Descubra negócios locais que produzem de forma responsável e compre direto deles."
+    },
+    "services": {
+      "title": "Serviços circulares",
+      "description": "Encontre conserto, manutenção e recondicionamento em vez de substituir o que quebrou."
+    },
+    "recycle": {
+      "title": "Pontos de reciclagem",
+      "description": "Localize no mapa os ecopontos mais próximos de acordo com o que você precisa reciclar."
+    },
+    "community": {
+      "title": "Comunidade e conteúdo",
+      "description": "Aprenda, compartilhe e participe junto com pessoas que consomem de outro jeito."
+    }
+  },
+  "beliefs": {
+    "title": "No que acreditamos",
+    "repair": "Acreditamos em consertar antes de substituir.",
+    "reuse": "Acreditamos em reutilizar antes de comprar.",
+    "share": "Acreditamos em compartilhar antes de acumular.",
+    "intention": "E acreditamos nas pessoas que escolhem consumir com intenção.",
+    "closing": "A EKORU não é só um aplicativo. É outra forma de se relacionar com as coisas."
+  },
+  "goals": {
+    "title": "Alinhados com os ODS",
+    "subtitle": "Contribuímos para quatro Objetivos de Desenvolvimento Sustentável da ONU.",
+    "sdg11": {
+      "title": "Cidades e comunidades sustentáveis",
+      "description": "Fortalecemos redes locais de troca que incentivam a colaboração entre vizinhos."
+    },
+    "sdg12": {
+      "title": "Consumo e produção responsáveis",
+      "description": "Conectamos produtos sem uso a quem precisa deles e prolongamos sua vida útil."
+    },
+    "sdg13": {
+      "title": "Ação contra a mudança global do clima",
+      "description": "Cada reutilização evita as emissões associadas a fabricar algo novo."
+    },
+    "sdg17": {
+      "title": "Parcerias e meios de implementação",
+      "description": "Colaboramos com organizações e instituições que compartilham essa visão."
+    }
+  },
+  "impact": {
+    "title": "O impacto é medido",
+    "body": "Cada anúncio, compra ou troca conta. A plataforma calcula o impacto ambiental das suas ações para que você pare de estimá-lo e possa vê-lo.",
+    "message": "Uma comunidade conectada gera mais impacto do que milhares de ações isoladas."
+  },
+  "cta": {
+    "title": "Comece por aqui",
+    "subtitle": "Dois caminhos: navegar pelo que foi anunciado ou escrever para nós.",
+    "explore": "Explorar o mercado",
+    "contact": "Fale conosco"
+  }
+}

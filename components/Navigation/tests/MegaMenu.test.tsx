@@ -4,14 +4,14 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
 import { axe } from "@/test/axe";
 import type * as FeaturesModule from "@/constants/features";
-import en from "../i18n/locales/en.json";
+import en from "../i18n/locales/en-US.json";
 import { NAMESPACE, type NavigationSection } from "../i18n";
 import type { CatalogTree } from "../types";
 import SubHeader from "../Subheader";
 
 vi.mock("next/navigation", () => ({
-  useParams: () => ({ lang: "en" }),
-  usePathname: () => "/en",
+  useParams: () => ({ lang: "en-US" }),
+  usePathname: () => "/en-US",
   useRouter: () => ({ push: vi.fn() }),
 }));
 
@@ -119,7 +119,7 @@ describe("SubHeader megamenu", () => {
   it("keeps a plain link per section for small screens", () => {
     renderSubHeader();
 
-    expect(link("Marketplace")).toHaveAttribute("href", "/en/marketplace");
+    expect(link("Marketplace")).toHaveAttribute("href", "/en-US/marketplace");
   });
 
   it("opens with the top layer only", async () => {
@@ -129,7 +129,7 @@ describe("SubHeader megamenu", () => {
     await user.click(button("Marketplace"));
 
     expect(button("Marketplace")).toHaveAttribute("aria-expanded", "true");
-    expect(link("See all in Marketplace")).toHaveAttribute("href", "/en/marketplace");
+    expect(link("See all in Marketplace")).toHaveAttribute("href", "/en-US/marketplace");
     expect(button("Home")).toHaveAttribute("aria-expanded", "false");
     expect(button("Fashion")).toBeInTheDocument();
     expect(screen.queryByText("Furniture")).toBeNull();
@@ -143,18 +143,18 @@ describe("SubHeader megamenu", () => {
     await user.click(button("Home"));
 
     expect(button("Home")).toHaveAttribute("aria-expanded", "true");
-    expect(link("See all in Home")).toHaveAttribute("href", "/en/marketplace/home");
+    expect(link("See all in Home")).toHaveAttribute("href", "/en-US/marketplace/home");
     // Childless entries link straight to their page.
-    expect(link("Decor")).toHaveAttribute("href", "/en/marketplace/home/decor");
+    expect(link("Decor")).toHaveAttribute("href", "/en-US/marketplace/home/decor");
     expect(screen.queryByText("Chairs")).toBeNull();
 
     await user.click(button("Furniture"));
 
     expect(link("See all in Furniture")).toHaveAttribute(
       "href",
-      "/en/marketplace/home/furniture",
+      "/en-US/marketplace/home/furniture",
     );
-    expect(link("Chairs")).toHaveAttribute("href", "/en/marketplace/home/furniture/chairs");
+    expect(link("Chairs")).toHaveAttribute("href", "/en-US/marketplace/home/furniture/chairs");
   });
 
   it("swaps the deeper layers when another entry is opened", async () => {
@@ -191,7 +191,7 @@ describe("SubHeader megamenu", () => {
     await user.click(button("Stores"));
     await user.click(button("Groceries"));
 
-    expect(link("Bulk")).toHaveAttribute("href", "/en/stores/groceries/bulk");
+    expect(link("Bulk")).toHaveAttribute("href", "/en-US/stores/groceries/bulk");
   });
 
   it("moves between layers with the arrow keys", async () => {

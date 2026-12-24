@@ -1,0 +1,133 @@
+{
+  "page": {
+    "tagline": "The marketplace for a sustainable future",
+    "headline": "Sustainability starts here",
+    "loginCta": "Sign in to continue",
+    "loginSubtitle": "Log in to your account",
+    "registerCta": "Create your free account",
+    "registerSubtitle": "Create your account",
+    "forgotSubtitle": "Recover your account",
+    "resetSubtitle": "Choose a new password",
+    "reapplySubtitle": "Apply again with your business"
+  },
+  "form": {
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "firstName": "Name",
+    "firstNamePlaceholder": "Enter your name",
+    "lastName": "Last name(s)",
+    "lastNamePlaceholder": "Enter your last name(s)",
+    "displayName": "Display Name",
+    "displayNamePlaceholder": "Enter the name you want to display",
+    "businessName": "Business Name",
+    "businessNamePlaceholder": "Enter your business name",
+    "accountType": "Account Type",
+    "businessType": "Business Type",
+    "applicationMessage": "Message to EKORU",
+    "applicationMessagePlaceholder": "E.g. We make reusable beeswax food wraps from organic cotton and beeswax from local beekeepers...",
+    "applicationMessageHint": "We review every business before activating its account. Tell us what you do, which products or services you offer and what they are made of.",
+    "applicationMessageCount": "{{count}} / min. {{min}}"
+  },
+  "actions": {
+    "login": "Log In",
+    "register": "Sign Up",
+    "continue": "Continue",
+    "back": "Back",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "or": "or",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "goBackHome": "Go back to home",
+    "forgotPassword": "Forgot your password?",
+    "sendResetLink": "Send recovery link",
+    "updatePassword": "Update password",
+    "termsAcceptLabel": "I have read and accept the",
+    "termsAcceptLink": "Terms and Policies",
+    "reapply": "Send new application",
+    "reapplyLink": "Business not approved? Apply again"
+  },
+  "forgotPassword": {
+    "intro": "Enter the email you signed up with and we'll send you a link to choose a new password.",
+    "sentTitle": "Check your inbox",
+    "sentBody": "If that address has an Ekoru account, a recovery link is on its way. It expires in 30 minutes and can only be used once."
+  },
+  "resetPassword": {
+    "intro": "Choose a new password. You'll be signed out of every device and can sign in again with the new one.",
+    "missingTokenTitle": "This link is incomplete",
+    "missingToken": "Open the link from the email exactly as it was sent, or request a new one."
+  },
+  "twoFactor": {
+    "title": "Two-step verification",
+    "intro": "We emailed you a 6-digit code.",
+    "expiry": "It expires in 10 minutes.",
+    "codeLabel": "Verification code",
+    "verify": "Verify",
+    "back": "Back",
+    "resend": "Send another code",
+    "resendIn": "Send another code in {{seconds}} s"
+  },
+  "accountTypes": {
+    "person": "Person",
+    "startup": "Startup",
+    "company": "Company"
+  },
+  "register": {
+    "step": "Step {{current}} of {{total}}",
+    "accountTypeTitle": "What type of account do you want to create?",
+    "accountTypeSubtitle": "Choose the option that best describes you",
+    "detailsTitle": "Your details",
+    "detailsSubtitle": "Enter your contact information",
+    "securityTitle": "Create your password",
+    "securitySubtitle": "Protect your account with a secure password",
+    "personDesc": "A personal account",
+    "startupDesc": "For growing ventures",
+    "companyDesc": "For established businesses",
+    "applicationSentTitle": "We received your application!",
+    "applicationSentBody": "We'll review your business details and email you at {{email}} once your account is approved. Until then you won't be able to sign in.",
+    "applicationSentAction": "Back to home"
+  },
+  "businessTypes": {
+    "retail": "Retail",
+    "services": "Services",
+    "mixed": "Mixed"
+  },
+  "a11y": {
+    "brandingSection": "Branding",
+    "authSection": "Authentication form",
+    "pageNav": "Page navigation",
+    "logoAlt": "Ekoru logo",
+    "required": "Required",
+    "loading": "Loading, please wait",
+    "formError": "Form contains errors"
+  },
+  "feedback": {
+    "errorTitle": "Error",
+    "successTitle": "Success",
+    "emailError": "Please enter a valid email address",
+    "passwordError": "Password must be at least 8 characters",
+    "confirmPasswordError": "Passwords do not match",
+    "passwordMismatch": "Passwords do not match",
+    "fieldsRequired": "Please enter your email and password",
+    "registerFieldsRequired": "Please fill in all required fields",
+    "invalidCredentials": "Invalid email or password",
+    "userNotFound": "User not found. Please try again.",
+    "networkError": "Network error. Please check your connection and try again.",
+    "registerSuccess": "Account created successfully. Please sign in.",
+    "resetSuccess": "Password updated. Sign in with your new password.",
+    "termsRequired": "You must accept the Terms and Policies to continue",
+    "applicationMessageTooShort": "Tell us a bit more about your business (at least {{min}} characters)"
+  },
+  "reapply": {
+    "intro": "If we reviewed your business and didn't approve it, you can send us a new application. Enter the email and password you signed up with and tell us what changed.",
+    "messagePlaceholder": "E.g.: All our products now use certified organic cotton, and we list the composition of each one...",
+    "messageHint": "Explain how you addressed the reason for the rejection and what products or services you offer.",
+    "sentTitle": "We received your new application!",
+    "sentBody": "We'll review your business again and write to {{email}}. Until then you won't be able to sign in."
+  }
+}

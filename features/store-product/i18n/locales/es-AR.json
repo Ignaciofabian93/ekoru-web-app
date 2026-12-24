@@ -1,0 +1,137 @@
+{
+  "page": {
+    "loading": "Cargando producto…",
+    "notFound": "Producto no encontrado",
+    "notFoundHint": "Es posible que este producto haya sido eliminado o ya no esté disponible.",
+    "error": "No se pudo cargar este producto",
+    "errorHint": "Revisá tu conexión e intentalo nuevamente."
+  },
+  "breadcrumbs": {
+    "stores": "Tiendas",
+    "product": "Producto"
+  },
+  "gallery": {
+    "noImage": "Sin imagen disponible",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "goToImage": "Ir a la imagen",
+    "imageAlt": "Imagen de producto",
+    "thumbnailAlt": "Miniatura"
+  },
+  "actions": {
+    "addToCart": "Agregar al carrito",
+    "added": "Agregado al carrito",
+    "buyNow": "Comprar ahora",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "share": "Compartir",
+    "viewCart": "Ver carrito",
+    "contactSeller": "Contactar al vendedor",
+    "viewSeller": "Ver vendedor",
+    "viewAll": "Ver todos",
+    "ownListing": "Esta es tu publicación — no podés comprar tus propios productos.",
+    "browsingOnly": "Por ahora solo exploración: las compras estarán disponibles pronto.",
+    "sellerNotPayable": "Este negocio todavía no recibe pagos en EKORU. Podés escribirle mientras tanto."
+  },
+  "summary": {
+    "by": "por",
+    "views": "{{count}} reseñas",
+    "viewsPlural": "{{count}} reseñas",
+    "noBrand": "Sin marca",
+    "exchangeable": "Intercambiable"
+  },
+  "trust": {
+    "onlinePayment": "Pago en línea",
+    "onlinePaymentHint": "Pagá con tarjeta o transferencia, tus datos viajan encriptados",
+    "delivery": "Envío",
+    "deliveryHint": "Próximamente",
+    "storeBacked": "Respaldo de la tienda",
+    "storeBackedHint": "Recibís comprobante de compra y la tienda responde por tu pedido"
+  },
+  "description": {
+    "title": "Descripción",
+    "empty": "El vendedor no ha agregado una descripción para este producto."
+  },
+  "details": {
+    "title": "Detalles del producto",
+    "brand": "Marca",
+    "color": "Color",
+    "condition": "Condición",
+    "conditionDescription": "Notas de la condición",
+    "category": "Categoría",
+    "exchangeable": "Intercambiable",
+    "yes": "Sí",
+    "no": "No",
+    "interests": "Intereses",
+    "publishedOn": "Publicado el"
+  },
+  "materials": {
+    "title": "Materiales",
+    "subtitle": "De qué está hecho este producto",
+    "caption": "Composición declarada por la tienda"
+  },
+  "badges": {
+    "POPULAR": "Popular",
+    "DISCOUNTED": "Con descuento",
+    "WOMAN_OWNED": "Mujer emprendedora",
+    "BEST_SELLER": "Más vendido",
+    "TOP_RATED": "Mejor valorado",
+    "COMMUNITY_FAVORITE": "Favorito de la comunidad",
+    "LIMITED_TIME_OFFER": "Oferta por tiempo limitado",
+    "FLASH_SALE": "Oferta flash",
+    "BEST_VALUE": "Mejor precio",
+    "HANDMADE": "Hecho a mano",
+    "SUSTAINABLE": "Sustentable",
+    "SUPPORTS_CAUSE": "Apoya una causa",
+    "FAMILY_BUSINESS": "Negocio familiar",
+    "CHARITY_SUPPORT": "Apoyo a la caridad",
+    "LIMITED_STOCK": "Stock limitado",
+    "SEASONAL": "De temporada",
+    "FREE_SHIPPING": "Envío gratis",
+    "FOR_REPAIR": "Para reparación",
+    "REFURBISHED": "Reacondicionado",
+    "EXCHANGEABLE": "Intercambiable",
+    "LAST_PRICE": "Último precio",
+    "FOR_GIFT": "Ideal para regalo",
+    "OPEN_TO_OFFERS": "Abierto a ofertas",
+    "OPEN_BOX": "Caja abierta",
+    "CRUELTY_FREE": "Libre de crueldad",
+    "DELIVERED_TO_HOME": "Entrega a domicilio"
+  },
+  "seller": {
+    "title": "Sobre el vendedor",
+    "verified": "Verificado",
+    "memberSince": "Miembro desde {{date}}",
+    "location": "Ubicación",
+    "phone": "Teléfono",
+    "noLocation": "Ubicación no informada",
+    "types": {
+      "PERSON": "Persona",
+      "STARTUP": "Emprendimiento",
+      "COMPANY": "Empresa"
+    }
+  },
+  "otherProducts": {
+    "title": "Más productos de este vendedor",
+    "empty": "Este vendedor no tiene otras publicaciones por ahora.",
+    "loading": "Cargando otros productos…"
+  },
+  "reviews": {
+    "title": "Reseñas",
+    "count": "{{count}} reseñas",
+    "verified": "Compra verificada",
+    "empty": "Todavía no hay reseñas. Compralo y contale al resto cómo te fue.",
+    "delete": "Eliminar mi reseña",
+    "submitted": "Gracias — tu reseña fue publicada.",
+    "form": {
+      "title": "Calificá este producto",
+      "placeholder": "¿Cómo te fue? ¿Qué debería saber el próximo comprador?",
+      "rate": "{{count}} estrellas",
+      "gate": "Podés reseñar un producto cuando uno de tus pedidos con él esté pagado.",
+      "submit": "Publicar reseña"
+    },
+    "errors": {
+      "failed": "No pudimos guardar tu reseña. Intentalo nuevamente."
+    }
+  }
+}

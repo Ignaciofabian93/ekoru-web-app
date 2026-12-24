@@ -1,0 +1,137 @@
+{
+  "page": {
+    "loading": "Carregando produto…",
+    "notFound": "Produto não encontrado",
+    "notFoundHint": "Este produto pode ter sido excluído ou não estar mais disponível.",
+    "error": "Não foi possível carregar este produto",
+    "errorHint": "Verifique sua conexão e tente novamente."
+  },
+  "breadcrumbs": {
+    "stores": "Lojas",
+    "product": "Produto"
+  },
+  "gallery": {
+    "noImage": "Nenhuma imagem disponível",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem",
+    "goToImage": "Ir para a imagem",
+    "imageAlt": "Imagem do produto",
+    "thumbnailAlt": "Miniatura"
+  },
+  "actions": {
+    "addToCart": "Adicionar ao carrinho",
+    "added": "Adicionado ao carrinho",
+    "buyNow": "Comprar agora",
+    "save": "Salvar",
+    "saved": "Salvo",
+    "share": "Compartilhar",
+    "viewCart": "Ver carrinho",
+    "contactSeller": "Falar com o vendedor",
+    "viewSeller": "Ver vendedor",
+    "viewAll": "Ver todos",
+    "ownListing": "Este é o seu anúncio — você não pode comprar seus próprios produtos.",
+    "browsingOnly": "Por enquanto só exploração: as compras estarão disponíveis em breve.",
+    "sellerNotPayable": "Este negócio ainda não recebe pagamentos na EKORU. Enquanto isso, você pode mandar uma mensagem."
+  },
+  "summary": {
+    "by": "por",
+    "views": "{{count}} avaliações",
+    "viewsPlural": "{{count}} avaliações",
+    "noBrand": "Sem marca",
+    "exchangeable": "Aceita troca"
+  },
+  "trust": {
+    "onlinePayment": "Pagamento on-line",
+    "onlinePaymentHint": "Pague com cartão ou transferência, seus dados trafegam criptografados",
+    "delivery": "Entrega",
+    "deliveryHint": "Em breve",
+    "storeBacked": "Garantia da loja",
+    "storeBackedHint": "Você recebe o comprovante de compra e a loja responde pelo seu pedido"
+  },
+  "description": {
+    "title": "Descrição",
+    "empty": "O vendedor não adicionou uma descrição para este produto."
+  },
+  "details": {
+    "title": "Detalhes do produto",
+    "brand": "Marca",
+    "color": "Cor",
+    "condition": "Estado",
+    "conditionDescription": "Observações sobre o estado",
+    "category": "Categoria",
+    "exchangeable": "Aceita troca",
+    "yes": "Sim",
+    "no": "Não",
+    "interests": "Interesses",
+    "publishedOn": "Publicado em"
+  },
+  "materials": {
+    "title": "Materiais",
+    "subtitle": "Do que este produto é feito",
+    "caption": "Composição declarada pela loja"
+  },
+  "badges": {
+    "POPULAR": "Popular",
+    "DISCOUNTED": "Com desconto",
+    "WOMAN_OWNED": "Empreendedora",
+    "BEST_SELLER": "Mais vendido",
+    "TOP_RATED": "Mais bem avaliado",
+    "COMMUNITY_FAVORITE": "Favorito da comunidade",
+    "LIMITED_TIME_OFFER": "Oferta por tempo limitado",
+    "FLASH_SALE": "Oferta relâmpago",
+    "BEST_VALUE": "Melhor preço",
+    "HANDMADE": "Feito à mão",
+    "SUSTAINABLE": "Sustentável",
+    "SUPPORTS_CAUSE": "Apoia uma causa",
+    "FAMILY_BUSINESS": "Negócio familiar",
+    "CHARITY_SUPPORT": "Apoio a causas sociais",
+    "LIMITED_STOCK": "Estoque limitado",
+    "SEASONAL": "Da estação",
+    "FREE_SHIPPING": "Frete grátis",
+    "FOR_REPAIR": "Para conserto",
+    "REFURBISHED": "Recondicionado",
+    "EXCHANGEABLE": "Aceita troca",
+    "LAST_PRICE": "Último preço",
+    "FOR_GIFT": "Ideal para presente",
+    "OPEN_TO_OFFERS": "Aberto a ofertas",
+    "OPEN_BOX": "Caixa aberta",
+    "CRUELTY_FREE": "Livre de crueldade",
+    "DELIVERED_TO_HOME": "Entrega em domicílio"
+  },
+  "seller": {
+    "title": "Sobre o vendedor",
+    "verified": "Verificado",
+    "memberSince": "Membro desde {{date}}",
+    "location": "Localização",
+    "phone": "Telefone",
+    "noLocation": "Localização não informada",
+    "types": {
+      "PERSON": "Pessoa",
+      "STARTUP": "Empreendimento",
+      "COMPANY": "Empresa"
+    }
+  },
+  "otherProducts": {
+    "title": "Mais produtos deste vendedor",
+    "empty": "Este vendedor não tem outros anúncios no momento.",
+    "loading": "Carregando outros produtos…"
+  },
+  "reviews": {
+    "title": "Avaliações",
+    "count": "{{count}} avaliações",
+    "verified": "Compra verificada",
+    "empty": "Ainda não há avaliações. Compre e conte aos outros como foi.",
+    "delete": "Excluir minha avaliação",
+    "submitted": "Obrigado — sua avaliação foi publicada.",
+    "form": {
+      "title": "Avalie este produto",
+      "placeholder": "Como foi? O que o próximo comprador deveria saber?",
+      "rate": "{{count}} estrelas",
+      "gate": "Você pode avaliar um produto quando um dos seus pedidos com ele estiver pago.",
+      "submit": "Publicar avaliação"
+    },
+    "errors": {
+      "failed": "Não conseguimos salvar sua avaliação. Tente novamente."
+    }
+  }
+}

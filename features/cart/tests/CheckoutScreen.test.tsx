@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
 import useCartStore, { type CartItem } from "@/store/useCartStore";
 import { axe } from "@/test/axe";
-import es from "../i18n/locales/es.json";
+import es from "../i18n/locales/es-CL.json";
 import { NAMESPACE } from "../i18n";
 import type { CheckoutStep } from "../hooks/useCheckout";
 import { CheckoutScreen } from "../ui/CheckoutScreen";
@@ -88,7 +88,7 @@ describe("CheckoutScreen", () => {
   });
 
   it("puts Continue inside the order summary, held until a method is chosen", async () => {
-    const { rerender } = withDictionary(<CheckoutScreen lang="es" />);
+    const { rerender } = withDictionary(<CheckoutScreen lang="es-CL" />);
 
     const cont = summary().getByRole("button", { name: "Continuar" });
     expect(cont).toBeDisabled();
@@ -98,7 +98,7 @@ describe("CheckoutScreen", () => {
     Object.assign(checkout, { shippingMethod: "IN_HOUSE_PICKUP", isShippingValid: true });
     rerender(
       <DictionaryProvider dictionary={{ [NAMESPACE]: es }}>
-        <CheckoutScreen lang="es" />
+        <CheckoutScreen lang="es-CL" />
       </DictionaryProvider>,
     );
     await userEvent.click(summary().getByRole("button", { name: "Continuar" }));
@@ -107,7 +107,7 @@ describe("CheckoutScreen", () => {
 
   it("steps back from inside the summary once past shipping", async () => {
     Object.assign(checkout, { step: "payment", isShippingValid: true });
-    withDictionary(<CheckoutScreen lang="es" />);
+    withDictionary(<CheckoutScreen lang="es-CL" />);
 
     await userEvent.click(summary().getByRole("button", { name: "Paso anterior" }));
     expect(checkout.goBack).toHaveBeenCalledTimes(1);
@@ -115,7 +115,7 @@ describe("CheckoutScreen", () => {
 
   it("pays from the summary on the review step", () => {
     Object.assign(checkout, { step: "review", isShippingValid: true, isPaymentValid: true });
-    withDictionary(<CheckoutScreen lang="es" />);
+    withDictionary(<CheckoutScreen lang="es-CL" />);
 
     expect(summary().getByRole("button", { name: "Pagar $2000" })).toBeEnabled();
     expect(summary().queryByRole("button", { name: "Continuar" })).toBeNull();
@@ -123,7 +123,7 @@ describe("CheckoutScreen", () => {
 
   it("has no accessibility violations", async () => {
     Object.assign(checkout, { shippingMethod: "IN_MID_POINT_PICKUP" });
-    const { container } = withDictionary(<CheckoutScreen lang="es" />);
+    const { container } = withDictionary(<CheckoutScreen lang="es-CL" />);
 
     expect((await axe(container)).violations).toEqual([]);
   });

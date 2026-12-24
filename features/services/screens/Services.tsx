@@ -6,10 +6,11 @@ import { getServicesDictionary, NAMESPACE } from "../i18n";
 import { ServicesContent } from "../ui/ServicesContent";
 import { PageHero } from "@/components/Patterns/PageHero";
 import { PageLayout } from "@/components/Layout";
+import { apiLanguage } from "@/i18n/locale";
 
 export async function Services({ lang }: { lang: SupportedLanguage }) {
   const dict = await getServicesDictionary(lang);
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   return (
     <DictionaryProvider dictionary={{ [NAMESPACE]: dict }}>

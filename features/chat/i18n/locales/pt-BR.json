@@ -1,0 +1,53 @@
+{
+  "title": "Mensagens",
+  "subtitle": "Converse com compradores, vendedores e prestadores sem sair da EKORU.",
+  "inbox": "Conversas",
+  "empty": {
+    "title": "Você ainda não tem conversas",
+    "description": "Quando você escrever para um vendedor ou alguém escrever para você sobre um anúncio, a conversa aparecerá aqui."
+  },
+  "select": "Escolha uma conversa para ler.",
+  "back": "Voltar às conversas",
+  "you": "Você",
+  "roles": {
+    "BUYER": "Seu interesse",
+    "SELLER": "Seu anúncio"
+  },
+  "itemUnavailable": "Anúncio indisponível",
+  "loadOlder": "Ver mensagens anteriores",
+  "loading": "Carregando mensagens…",
+  "composer": {
+    "label": "Mensagem",
+    "placeholder": "Escreva uma mensagem…",
+    "send": "Enviar",
+    "sending": "Enviando…",
+    "hint": "Enter para enviar · Shift + Enter para uma nova linha"
+  },
+  "contactLocked": "Para sua segurança, e-mails, telefones e links de mensagens ficam ocultos até que exista entre vocês uma troca aceita, um pedido pago ou um agendamento.",
+  "masked": "Ocultamos dados de contato desta mensagem.",
+  "blocked": {
+    "byYou": "Você bloqueou esta conversa. Nenhum dos dois pode enviar mensagens.",
+    "byThem": "Esta conversa está bloqueada."
+  },
+  "actions": {
+    "block": "Bloquear",
+    "unblock": "Desbloquear",
+    "report": "Denunciar",
+    "reportConfirm": "Denunciar esta mensagem? A equipe da EKORU vai analisá-la.",
+    "reportYes": "Sim, denunciar",
+    "cancel": "Cancelar",
+    "blockConfirm": "Bloquear a conversa? Nenhum dos dois poderá enviar mensagens até você desbloqueá-la.",
+    "blockYes": "Sim, bloquear"
+  },
+  "feedback": {
+    "reported": "Mensagem denunciada. Obrigado por nos avisar.",
+    "blocked": "Conversa bloqueada.",
+    "unblocked": "Conversa desbloqueada.",
+    "sendFailed": "Não conseguimos enviar a mensagem.",
+    "loadFailed": "Não conseguimos carregar a conversa."
+  },
+  "a11y": {
+    "unread": "{{count}} não lidas",
+    "thread": "Conversa com {{name}}"
+  }
+}

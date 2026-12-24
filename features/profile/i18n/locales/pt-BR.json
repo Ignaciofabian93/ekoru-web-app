@@ -1,0 +1,835 @@
+{
+  "header": {
+    "sellerType": {
+      "person": "Conta Pessoal",
+      "startup": "Conta Empreendimento",
+      "company": "Conta Empresarial"
+    },
+    "upload": {
+      "changeAvatar": "Trocar foto de perfil",
+      "changeCover": "Trocar foto de capa",
+      "success": "Imagem atualizada",
+      "error": "Não foi possível enviar a imagem"
+    },
+    "points": "{{count}} pts"
+  },
+  "details": {
+    "title": "Detalhes",
+    "subtitle": "Localização e contato",
+    "phone": "Telefone",
+    "address": "Endereço",
+    "county": "Bairro",
+    "city": "Cidade",
+    "region": "Estado",
+    "country": "País"
+  },
+  "dashboard": {
+    "impact": {
+      "title": "Seu impacto",
+      "subtitle": "Um resumo do que você economizou",
+      "co2": "CO₂ economizado",
+      "water": "Água economizada",
+      "products": "Produtos reutilizados",
+      "viewFull": "Ver detalhes",
+      "businessPending": "Medimos a economia dos itens de segunda mão que mudam de dono. A medição para lojas e serviços está a caminho."
+    },
+    "listings": {
+      "title": "Meus anúncios",
+      "subtitle": "Tudo o que você anunciou em um só lugar",
+      "publish": "Novo anúncio",
+      "kinds": {
+        "products": "Produtos",
+        "services": "Serviços"
+      },
+      "status": {
+        "active": "Ativos",
+        "sold": "Vendidos",
+        "drafts": "Rascunhos"
+      },
+      "soldVia": {
+        "sale": "Vendido",
+        "exchange": "Trocado"
+      },
+      "empty": {
+        "title": "Ainda não há nada aqui",
+        "description": "Comece a anunciar para ver todos os seus produtos aqui."
+      },
+      "emptyDrafts": {
+        "title": "Você não tem rascunhos",
+        "description": "Os produtos que você salvar sem publicar aparecerão aqui."
+      },
+      "emptyService": {
+        "title": "Você ainda não oferece serviços",
+        "description": "Comece a anunciar para ver seus serviços aqui."
+      },
+      "emptyServiceDrafts": {
+        "title": "Você não tem rascunhos",
+        "description": "Os serviços que você salvar sem publicar aparecerão aqui."
+      },
+      "actions": {
+        "menu": "Ações do produto",
+        "menuEdit": "Editar ou gerenciar anúncio",
+        "edit": "Edição rápida",
+        "activate": "Publicar",
+        "deactivate": "Mover para rascunhos",
+        "delete": "Excluir",
+        "view": "Ver produto"
+      },
+      "edit": {
+        "title": "Editar",
+        "subtitle": "Atualize todos os detalhes do seu anúncio, incluindo as fotos.",
+        "name": "Nome",
+        "brand": "Marca",
+        "price": "Preço",
+        "stock": "Estoque",
+        "duration": "Duração (min)",
+        "description": "Descrição",
+        "save": "Salvar alterações",
+        "saving": "Salvando",
+        "cancel": "Cancelar",
+        "success": "Produto atualizado",
+        "error": "Não foi possível atualizar o produto",
+        "color": "Cor",
+        "conditionDescription": "Detalhes do estado",
+        "required": "Este campo é obrigatório",
+        "descriptionMin": "Pelo menos {{min}} caracteres",
+        "images": "Fotos",
+        "imagesHint": "A primeira foto é a capa exibida no card.",
+        "addPhoto": "Adicionar foto",
+        "removePhoto": "Remover foto",
+        "cover": "Capa",
+        "makeCover": "Subir",
+        "imagesRequired": "Adicione pelo menos uma foto",
+        "hasOffer": "Em oferta",
+        "offerPrice": "Preço promocional",
+        "offerPriceInvalid": "A oferta deve ser menor que o preço"
+      },
+      "delete": {
+        "title": "Excluir este produto?",
+        "description": "Isso vai excluir \"{{name}}\" dos seus anúncios. Esta ação não pode ser desfeita.",
+        "confirm": "Excluir produto",
+        "cancel": "Manter",
+        "deleting": "Excluindo",
+        "success": "Produto excluído",
+        "error": "Não foi possível excluir o produto"
+      },
+      "toggle": {
+        "activated": "Produto publicado",
+        "deactivated": "Movido para rascunhos",
+        "error": "Não foi possível alterar o status do produto"
+      }
+    }
+  },
+  "account": {
+    "title": "Minha Conta",
+    "subtitle": "Gerencie sua conta e preferências",
+    "editProfile": "Editar Perfil",
+    "changePassword": "Alterar Senha",
+    "orderHistory": "Minhas compras",
+    "sales": "Minhas vendas",
+    "servicesProvided": "Serviços prestados",
+    "quotesReceived": "Orçamentos recebidos",
+    "exchanges": "Trocas",
+    "favorites": "Favoritos",
+    "environmentalImpact": "Impacto Ambiental",
+    "subscription": "Assinatura",
+    "settings": "Configurações",
+    "comingSoon": "Em breve",
+    "bookings": "Meus agendamentos",
+    "quotes": "Meus orçamentos",
+    "messages": "Mensagens",
+    "payouts": "Recebimentos"
+  },
+  "editProfile": {
+    "screenTitle": "Editar Perfil",
+    "screenSubtitle": "Mantenha suas informações atualizadas",
+    "personal": {
+      "title": "Informações Pessoais",
+      "subtitle": "Como você aparece na plataforma",
+      "firstName": "Nome(s)",
+      "firstNamePlaceholder": "Seu(s) nome(s)",
+      "lastName": "Sobrenome(s)",
+      "lastNamePlaceholder": "Seu(s) sobrenome(s)",
+      "displayName": "Nome Público",
+      "displayNamePlaceholder": "Como você quer aparecer",
+      "businessName": "Nome do Negócio",
+      "businessNamePlaceholder": "Nome do seu negócio",
+      "bio": "Biografia",
+      "bioPlaceholder": "Conte um pouco sobre você para a comunidade",
+      "description": "Descrição",
+      "descriptionPlaceholder": "Do que se trata o seu negócio"
+    },
+    "tags": {
+      "title": "Etiquetas do negócio",
+      "subtitle": "Escolha até 3 etiquetas que descrevam seu negócio",
+      "options": {
+        "womanLed": "Liderado por mulheres",
+        "zeroWaste": "Lixo zero",
+        "recycledMaterials": "100% materiais reciclados",
+        "plasticFree": "Sem plástico",
+        "locallyMade": "Feito localmente",
+        "handmade": "Feito à mão",
+        "vegan": "Vegano",
+        "crueltyFree": "Livre de crueldade",
+        "organic": "Orgânico",
+        "fairTrade": "Comércio justo",
+        "carbonNeutral": "Carbono neutro",
+        "upcycled": "Upcycling",
+        "refillable": "Recarregável",
+        "biodegradable": "Biodegradável"
+      }
+    },
+    "contact": {
+      "title": "Contato",
+      "subtitle": "Como podem entrar em contato com você",
+      "phone": "Telefone",
+      "phonePlaceholder": "(11) 91234-5678",
+      "areaCode": "Código de área",
+      "website": "Site",
+      "websitePlaceholder": "https://",
+      "socials": {
+        "title": "Redes sociais",
+        "hint": "Cole o link completo ou só seu nome de usuário.",
+        "facebook": "Facebook",
+        "facebookPlaceholder": "sua-pagina ou link completo",
+        "instagram": "Instagram",
+        "instagramPlaceholder": "@usuario ou link completo",
+        "tiktok": "TikTok",
+        "tiktokPlaceholder": "@usuario ou link completo",
+        "linkedin": "LinkedIn",
+        "linkedinPlaceholder": "seu-perfil ou link completo"
+      }
+    },
+    "locations": {
+      "title": "Endereços do negócio",
+      "subtitle": "Adicione todas as suas filiais, depósitos ou escritórios",
+      "add": "Adicionar endereço",
+      "empty": "Você ainda não adicionou endereços",
+      "label": "Identificação",
+      "labelPlaceholder": "ex.: Matriz, Depósito",
+      "reference": "Referência",
+      "referencePlaceholder": "Ponto de referência (opcional)",
+      "zipCode": "CEP",
+      "zipCodePlaceholder": "Opcional",
+      "phone": "Telefone",
+      "phonePlaceholder": "Telefone deste endereço (opcional)",
+      "primary": "Principal",
+      "setPrimary": "Tornar principal",
+      "makePrimary": "Marcar como endereço principal",
+      "edit": "Editar",
+      "delete": "Excluir",
+      "save": "Salvar endereço",
+      "cancel": "Cancelar",
+      "savedSuccess": "Endereço salvo",
+      "deletedSuccess": "Endereço excluído",
+      "error": "Não foi possível salvar o endereço"
+    },
+    "location": {
+      "title": "Localização",
+      "subtitle": "Ajuda a conectar você com compradores próximos",
+      "country": "País",
+      "countryPlaceholder": "Selecione um país",
+      "region": "Estado",
+      "regionPlaceholder": "Selecione um estado",
+      "city": "Cidade",
+      "cityPlaceholder": "Selecione uma cidade",
+      "county": "Bairro",
+      "countyPlaceholder": "Selecione um bairro",
+      "address": "Endereço",
+      "addressPlaceholder": "Rua, número"
+    },
+    "actions": {
+      "save": "Salvar alterações",
+      "saving": "Salvando",
+      "cancel": "Cancelar"
+    },
+    "feedback": {
+      "success": "Perfil atualizado",
+      "error": "Não foi possível atualizar o perfil",
+      "required": "Este campo é obrigatório"
+    }
+  },
+  "changePassword": {
+    "screenTitle": "Alterar Senha",
+    "screenSubtitle": "Use uma senha segura para proteger sua conta",
+    "currentPassword": "Senha atual",
+    "currentPasswordPlaceholder": "••••••••",
+    "newPassword": "Nova senha",
+    "newPasswordPlaceholder": "Pelo menos 8 caracteres",
+    "confirmPassword": "Confirme a nova senha",
+    "confirmPasswordPlaceholder": "Digite a nova senha novamente",
+    "tips": {
+      "title": "Dicas de senha",
+      "subtitle": "Hábitos simples que mantêm sua conta segura",
+      "length": "Use pelo menos 8 caracteres",
+      "mix": "Combine letras, números e símbolos",
+      "unique": "Evite senhas que você usa em outros sites"
+    },
+    "actions": {
+      "save": "Atualizar senha",
+      "saving": "Atualizando"
+    },
+    "feedback": {
+      "success": "Senha atualizada",
+      "error": "Não foi possível atualizar a senha",
+      "required": "Este campo é obrigatório",
+      "tooShort": "A senha deve ter pelo menos 8 caracteres",
+      "mismatch": "As senhas não coincidem",
+      "sameAsCurrent": "Sua nova senha é igual à atual"
+    }
+  },
+  "orders": {
+    "screenTitle": "Histórico de Pedidos",
+    "screenSubtitle": "Confira todas as suas compras",
+    "filter": {
+      "all": "Todos",
+      "preparing": "Em preparação",
+      "shipped": "Enviado",
+      "delivered": "Entregue",
+      "returned": "Devolvido",
+      "canceled": "Cancelado",
+      "pending": "Pagamento pendente"
+    },
+    "status": {
+      "PREPARING": "Em preparação",
+      "SHIPPED": "Enviado",
+      "DELIVERED": "Entregue",
+      "RETURNED": "Devolvido",
+      "CANCELED": "Cancelado",
+      "PENDING_PAYMENT": "Pagamento pendente"
+    },
+    "card": {
+      "order": "Pedido",
+      "placedOn": "Feito em",
+      "items": "{{count}} produtos",
+      "total": "Total",
+      "viewDetails": "Ver detalhes",
+      "hideDetails": "Ocultar detalhes",
+      "rate": "Avaliar compra",
+      "unavailableItem": "Produto não está mais disponível",
+      "pay": "Pagar {{amount}}",
+      "payHint": "Você paga com Mercado Pago. Se não for pago em uma hora, o pedido é cancelado."
+    },
+    "empty": {
+      "title": "Você ainda não tem pedidos",
+      "description": "Quando você comprar algo, seus pedidos aparecerão aqui.",
+      "action": "Explorar marketplace"
+    },
+    "error": {
+      "title": "Não conseguimos carregar seus pedidos",
+      "description": "Algo falhou do nosso lado. Tente novamente em instantes.",
+      "action": "Tentar novamente"
+    },
+    "pagination": {
+      "label": "Páginas do histórico de pedidos",
+      "previous": "Anterior",
+      "next": "Próxima",
+      "position": "Página {{current}} de {{total}}"
+    },
+    "details": {
+      "method": "Entrega",
+      "tracking": "Rastreamento",
+      "subtotal": "Subtotal",
+      "shipping": "Frete"
+    },
+    "method": {
+      "DELIVERED_TO_HOME": "Entrega em domicílio",
+      "IN_HOUSE_PICKUP": "Retirada na loja",
+      "IN_MID_POINT_PICKUP": "Retirada no ponto de encontro",
+      "CARRIER": "Envio por transportadora"
+    }
+  },
+  "sales": {
+    "title": "Minhas vendas",
+    "subtitle": "Os pedidos que você recebeu. Marque-os como enviados ou entregues para que o comprador saiba em que pé estão.",
+    "stats": {
+      "label": "Resumo do mês",
+      "revenue": "Vendas do mês",
+      "paidOrders": "Pagamentos recebidos",
+      "average": "Venda média",
+      "toShip": "A enviar"
+    },
+    "filter": {
+      "label": "Filtrar vendas",
+      "all": "Todas",
+      "toShip": "A enviar",
+      "shipped": "Enviadas",
+      "delivered": "Entregues",
+      "pending": "Pagamento pendente",
+      "canceled": "Canceladas"
+    },
+    "card": {
+      "receivedOn": "Recebido em"
+    },
+    "details": {
+      "buyer": "Comprador",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "recipient": "Recebe",
+      "address": "Endereço",
+      "reference": "Referência",
+      "zipCode": "CEP"
+    },
+    "actions": {
+      "ship": "Marcar como enviado",
+      "deliver": "Marcar como entregue"
+    },
+    "ship": {
+      "title": "Marcar como enviado",
+      "description": "O comprador receberá um aviso. Se você enviou por transportadora, adicione a empresa e o código de rastreamento.",
+      "trackingLabel": "Rastreamento (opcional)",
+      "trackingPlaceholder": "Ex.: Correios AA123456789BR",
+      "confirm": "Confirmar envio",
+      "cancel": "Cancelar"
+    },
+    "deliver": {
+      "title": "O pedido já foi entregue?",
+      "description": "Confirme só quando o comprador estiver com ele. Isso encerra a venda e avisa o comprador.",
+      "confirm": "Sim, foi entregue"
+    },
+    "empty": {
+      "title": "Você ainda não tem vendas",
+      "filteredTitle": "Não há vendas neste status",
+      "description": "Quando alguém comprar um dos seus produtos, o pedido aparecerá aqui."
+    },
+    "error": {
+      "title": "Não conseguimos carregar suas vendas",
+      "description": "Algo falhou do nosso lado. Tente novamente em instantes."
+    },
+    "pagination": "Páginas de vendas"
+  },
+  "favorites": {
+    "screenTitle": "Favoritos",
+    "screenSubtitle": "Os produtos que você salvou para depois",
+    "tabs": {
+      "products": "Produtos",
+      "stores": "Lojas",
+      "services": "Serviços"
+    },
+    "card": {
+      "remove": "Remover",
+      "view": "Ver"
+    },
+    "serviceCard": {
+      "bookNow": "Agendar",
+      "verified": "Verificado",
+      "priceFrom": "A partir de",
+      "reviews": "avaliações"
+    },
+    "empty": {
+      "title": "Você ainda não tem favoritos",
+      "description": "Toque no coração de qualquer produto, loja ou serviço para salvá-lo aqui.",
+      "action": "Explorar marketplace"
+    }
+  },
+  "environmentalImpact": {
+    "screenTitle": "Seu Impacto Ambiental",
+    "screenSubtitle": "A diferença que você fez comprando de segunda mão",
+    "stats": {
+      "co2": "CO₂ economizado",
+      "water": "Água economizada",
+      "products": "Produtos reutilizados",
+      "waste": "Resíduos evitados"
+    },
+    "equivalences": {
+      "title": "O que isso significa",
+      "subtitle": "Equivalências reais do seu impacto",
+      "carDistance": "quilômetros não rodados de carro",
+      "showers": "banhos",
+      "treeMonths": "meses de uma árvore absorvendo CO₂",
+      "phoneCharges": "cargas de celular"
+    },
+    "breakdown": {
+      "title": "Por material",
+      "subtitle": "De onde vem a sua economia",
+      "weight": "Peso",
+      "co2": "CO₂",
+      "water": "Água"
+    },
+    "level": {
+      "title": "Seu nível eco",
+      "subtitle": "Cada nível desbloqueia benefícios na comunidade",
+      "next": "Próximo nível",
+      "pointsToNext": "{{points}} pts para {{level}}"
+    },
+    "empty": {
+      "title": "Seu impacto está para começar",
+      "description": "Compre ou troque seu primeiro produto para começar a somar.",
+      "action": "Descobrir o marketplace"
+    }
+  },
+  "impact": {
+    "title": "Seu impacto ambiental",
+    "subtitle": "O que você evitou ao comprar e vender de segunda mão.",
+    "loading": "Carregando…",
+    "empty": {
+      "title": "Você ainda não tem impacto registrado",
+      "description": "Quando você concluir sua primeira compra ou troca, verá aqui quanto CO₂ e água ajudou a economizar."
+    },
+    "hero": {
+      "co2": "CO₂ evitado",
+      "water": "Água economizada",
+      "co2Unit": "kg",
+      "waterUnit": "L"
+    },
+    "stats": {
+      "items": "Produtos",
+      "sales": "Compras e vendas",
+      "exchanges": "Trocas"
+    },
+    "categories": {
+      "title": "Por categoria",
+      "subtitle": "CO₂ evitado, do maior para o menor",
+      "unknown": "Sem categoria",
+      "itemsOne": "1 item",
+      "itemsMany": "{{count}} itens"
+    },
+    "topItems": {
+      "title": "Suas maiores economias",
+      "unknownProduct": "Produto",
+      "roleBuyer": "Recebido",
+      "roleSeller": "Entregue",
+      "kindSale": "Compra/venda",
+      "kindExchange": "Troca"
+    },
+    "yearPicker": {
+      "label": "Ano"
+    },
+    "footnote": "Estes números são calculados quando cada negociação é concluída e não mudam depois."
+  },
+  "subscription": {
+    "screenTitle": "Assinatura",
+    "screenSubtitle": "Escolha o plano que cresce com você",
+    "current": {
+      "label": "Plano atual",
+      "renews": "Renova em {{date}}",
+      "free": "Você está no plano gratuito",
+      "until": "Ativo até {{date}}",
+      "oneOff": "Período único — não renova sozinho."
+    },
+    "plans": {
+      "title": "Planos disponíveis",
+      "subtitle": "Você paga um período por vez. Não renova sozinho: quando termina, você decide se continua.",
+      "month": "1 mês",
+      "year": "por ano",
+      "select": "Escolher plano",
+      "active": "Atual",
+      "popular": "Mais popular",
+      "unavailable": "Ainda não disponível no seu país",
+      "perMonths": "{{count}} meses",
+      "termLabel": "Duração",
+      "perMonthEquivalent": "Equivale a {{price}} por mês",
+      "saving": "Economize {{percent}}%",
+      "extend": "Somar {{months}}",
+      "extendHint": "É somado depois de {{date}}.",
+      "upgrade": "Mudar para este plano",
+      "upgradeHint": "Começa hoje, e o que resta do seu plano atual é convertido em dias.",
+      "lowerHint": "Disponível quando seu plano atual terminar.",
+      "noRefunds": "Você paga o período completo adiantado e ele não é reembolsado. Você pode estender ou mudar de plano quando quiser.",
+      "termsLink": "Ver os termos"
+    },
+    "person": {
+      "FREEMIUM": {
+        "name": "Freemium",
+        "tagline": "Conheça a Ekoru",
+        "feature1": "Até 5 anúncios",
+        "feature2": "Acesso à comunidade",
+        "feature3": "Acompanhamento básico de impacto"
+      },
+      "BASIC": {
+        "name": "Básico",
+        "tagline": "Para quem vende com frequência",
+        "feature1": "Até 25 anúncios",
+        "feature2": "Destaque mensal",
+        "feature3": "Relatórios detalhados de impacto"
+      },
+      "ADVANCED": {
+        "name": "Avançado",
+        "tagline": "Power users e revendedores",
+        "feature1": "Anúncios ilimitados",
+        "feature2": "Posição prioritária",
+        "feature3": "Painel de análises completo",
+        "feature4": "Suporte prioritário"
+      }
+    },
+    "business": {
+      "FREEMIUM": {
+        "name": "Freemium",
+        "tagline": "Experimente a Ekoru para negócios",
+        "feature1": "Até 10 anúncios",
+        "feature2": "Perfil de negócio",
+        "feature3": "Análises básicas"
+      },
+      "STARTUP": {
+        "name": "Startup",
+        "tagline": "Valide e cresça",
+        "feature1": "Até 50 anúncios",
+        "feature2": "Loja personalizada",
+        "feature3": "Mensagens com clientes"
+      },
+      "BASIC": {
+        "name": "Básico",
+        "tagline": "Estruture sua loja",
+        "feature1": "Até 200 anúncios",
+        "feature2": "Promoções e cupons",
+        "feature3": "Ferramentas de pedidos"
+      },
+      "ADVANCED": {
+        "name": "Avançado",
+        "tagline": "Escale sua operação",
+        "feature1": "Anúncios ilimitados",
+        "feature2": "Análises avançadas",
+        "feature3": "Acesso multiusuário"
+      },
+      "EXPERT": {
+        "name": "Especialista",
+        "tagline": "Todo o poder",
+        "feature1": "Tudo do Avançado",
+        "feature2": "Gerente de conta dedicado",
+        "feature3": "Acesso à API",
+        "feature4": "Integrações sob medida"
+      }
+    },
+    "feedback": {
+      "changed": "Assinatura atualizada",
+      "error": "Não foi possível atualizar a assinatura"
+    }
+  },
+  "settings": {
+    "comingSoon": "Em breve",
+    "save": "Salvar alterações",
+    "saving": "Salvando...",
+    "savedSuccess": "Preferências salvas",
+    "saveError": "Não foi possível salvar as preferências",
+    "showMySocials": "Mostrar minhas redes sociais",
+    "showMySocialsDescription": "Permite que outras pessoas vejam seus links sociais",
+    "showMyAddress": "Mostrar meu endereço",
+    "showMyAddressDescription": "Mostra sua localização no seu perfil público",
+    "twoFactorAuth": "Autenticação em duas etapas",
+    "twoFactorAuthDescription": "Adiciona uma segunda etapa ao entrar",
+    "deactivateConfirm": "Tem certeza de que quer desativar sua conta? Você poderá reativá-la depois.",
+    "deactivatedSuccess": "Sua conta foi desativada",
+    "deleteConfirm": "Excluir sua conta permanentemente? Seus dados serão apagados e seus anúncios deixarão de estar disponíveis. Esta ação não pode ser desfeita.",
+    "deleting": "Excluindo...",
+    "deletedSuccess": "Sua conta foi excluída",
+    "deleteError": "Não foi possível excluir a conta",
+    "screenTitle": "Configurações",
+    "screenSubtitle": "Configure como a Ekoru funciona para você",
+    "preferences": "Preferências",
+    "preferencesSubtitle": "Defina como o conteúdo é exibido para você",
+    "language": "Idioma",
+    "currency": "Moeda",
+    "theme": "Tema",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "themeSystem": "Sistema",
+    "notifications": "Notificações",
+    "notificationsSubtitle": "Escolha o que enviamos para você",
+    "emailNotifications": "Notificações por e-mail",
+    "emailNotificationsDescription": "Novidades e dicas da Ekoru por e-mail. Os avisos das suas compras, vendas, agendamentos e orçamentos são sempre enviados.",
+    "pushNotifications": "Notificações push",
+    "pushNotificationsDescription": "Alertas em tempo real no seu dispositivo",
+    "marketingEmails": "Promoções e novidades",
+    "marketingEmailsDescription": "Notícias, dicas e seleções de produtos",
+    "weeklySummary": "Resumo semanal",
+    "weeklySummaryDescription": "Um resumo da sua semana na Ekoru",
+    "privacy": "Privacidade",
+    "privacySubtitle": "Controle o que outros usuários podem ver",
+    "publicProfile": "Perfil público",
+    "publicProfileDescription": "Permite que qualquer pessoa veja seu perfil",
+    "showInSearch": "Aparecer nas buscas",
+    "showInSearchDescription": "Fique visível nas buscas de vendedores e lojas",
+    "allowExchanges": "Permitir trocas",
+    "allowExchangesDescription": "Deixe que os compradores proponham trocas",
+    "security": "Segurança",
+    "securitySubtitle": "Camadas extras de proteção",
+    "twoFactor": "Verificação em duas etapas",
+    "twoFactorDescription": "Ao entrar, pediremos um código que enviamos para o seu e-mail",
+    "loginAlerts": "Alertas de login",
+    "loginAlertsDescription": "Avise-me sobre logins em novos dispositivos",
+    "dangerZone": "Zona de Perigo",
+    "dangerZoneSubtitle": "Ações irreversíveis da conta",
+    "deactivateAccount": "Desativar conta",
+    "deactivateAccountDescription": "Oculta temporariamente seu perfil e seus anúncios",
+    "deactivate": "Desativar",
+    "deleteAccount": "Excluir Conta",
+    "deleteAccountDescription": "Exclui permanentemente sua conta e todos os dados associados. Esta ação não pode ser desfeita."
+  },
+  "exchanges": {
+    "title": "Propostas de troca",
+    "subtitle": "Ofertas para trocar itens com outros membros.",
+    "tabs": {
+      "received": "Recebidas",
+      "sent": "Enviadas"
+    },
+    "empty": {
+      "received": "Você ainda não recebeu propostas.",
+      "sent": "Você ainda não enviou propostas."
+    },
+    "loading": "Carregando…"
+  },
+  "logout": "Sair",
+  "back": "Voltar",
+  "bookings": {
+    "screenTitle": "Meus agendamentos",
+    "status": {
+      "PENDING": "A confirmar",
+      "CONFIRMED": "Confirmado",
+      "IN_PROGRESS": "Em andamento",
+      "COMPLETED": "Concluído",
+      "NO_SHOW": "Não compareceu",
+      "CANCELLED": "Cancelado"
+    },
+    "card": {
+      "scheduledFor": "Agendado para",
+      "agreedPrice": "Preço combinado",
+      "cancel": "Cancelar agendamento",
+      "cancelReason": "Motivo",
+      "unknownService": "Serviço indisponível",
+      "payOnSite": "Pago no local, diretamente ao prestador",
+      "client": "Cliente",
+      "clientNotes": "Observações do cliente"
+    },
+    "cancelDialog": {
+      "title": "Cancelar este agendamento?",
+      "description": "Avisaremos o prestador. Você pode agendar de novo mais tarde.",
+      "confirm": "Cancelar agendamento",
+      "cancel": "Manter",
+      "defaultReason": "Cancelado pelo cliente"
+    },
+    "empty": {
+      "title": "Você ainda não tem agendamentos",
+      "description": "Os serviços que você agendar aparecerão aqui com o status."
+    },
+    "error": {
+      "title": "Não conseguimos carregar seus agendamentos",
+      "description": "Algo falhou do nosso lado. Tente novamente em instantes."
+    },
+    "tabs": {
+      "label": "Tipo de agendamento",
+      "made": "Meus agendamentos",
+      "received": "Recebidos"
+    },
+    "received": {
+      "emptyTitle": "Você ainda não recebeu agendamentos",
+      "emptyDescription": "Quando alguém agendar um dos seus serviços, ele aparecerá aqui para você confirmar.",
+      "defaultCancelReason": "Cancelado pelo prestador",
+      "actions": {
+        "CONFIRMED": "Confirmar",
+        "IN_PROGRESS": "Iniciar",
+        "COMPLETED": "Concluir",
+        "NO_SHOW": "Não compareceu",
+        "CANCEL": "Cancelar"
+      },
+      "confirm": {
+        "COMPLETED": {
+          "title": "Marcar o serviço como concluído?",
+          "description": "Encerra o agendamento e avisa o cliente para deixar sua avaliação. Faça isso quando o serviço estiver feito e pago.",
+          "confirm": "Sim, concluído"
+        },
+        "NO_SHOW": {
+          "title": "O cliente não compareceu?",
+          "description": "Encerra o agendamento sem concluí-lo. Não pode ser desfeito.",
+          "confirm": "Marcar como não compareceu"
+        },
+        "CANCEL": {
+          "title": "Cancelar este agendamento?",
+          "description": "Avisaremos o cliente.",
+          "confirm": "Cancelar agendamento"
+        }
+      }
+    }
+  },
+  "quotes": {
+    "screenTitle": "Meus orçamentos",
+    "tabs": {
+      "sent": "Solicitados",
+      "received": "A responder"
+    },
+    "status": {
+      "PENDING": "Pendente",
+      "ACCEPTED": "Aceito",
+      "DECLINED": "Recusado",
+      "COMPLETED": "Concluído",
+      "CANCELLED": "Cancelado",
+      "EXPIRED": "Expirado"
+    },
+    "card": {
+      "quotedPrice": "Preço orçado",
+      "providerNotes": "Observações do prestador",
+      "accept": "Aceitar",
+      "decline": "Recusar",
+      "awaitingProvider": "Aguardando o prestador enviar um preço.",
+      "pay": "Pagar {{amount}}",
+      "payHint": "Você paga com Mercado Pago. O prestador é avisado quando o pagamento é confirmado.",
+      "paid": "Pago",
+      "paidOn": "Pago em {{date}}"
+    },
+    "respond": {
+      "price": "Preço (BRL)",
+      "duration": "Duração (minutos)",
+      "notes": "Condições e observações",
+      "notesPlaceholder": "O que o preço inclui, disponibilidade, condições…",
+      "submit": "Enviar orçamento"
+    },
+    "empty": {
+      "sent": {
+        "title": "Nenhum pedido de orçamento",
+        "description": "Peça um preço a um prestador e ele aparecerá aqui."
+      },
+      "received": {
+        "title": "Nada a responder",
+        "description": "Os pedidos para os seus serviços aparecerão aqui."
+      }
+    },
+    "error": {
+      "title": "Não conseguimos carregar seus orçamentos",
+      "description": "Algo falhou do nosso lado. Tente novamente em instantes."
+    }
+  },
+  "payouts": {
+    "title": "Recebimentos",
+    "subtitle": "A conta do Mercado Pago onde você recebe o dinheiro das suas vendas na EKORU.",
+    "businessOnly": "Os recebimentos são para contas de empresa. As vendas entre pessoas são pagas em dinheiro no encontro.",
+    "account": "Conta Mercado Pago nº {{id}}",
+    "finishing": "Concluindo a conexão com o Mercado Pago…",
+    "status": {
+      "connected": "Conectada",
+      "reconnect": "É preciso reconectar",
+      "disconnected": "Não conectada"
+    },
+    "explain": {
+      "connected": "Seus compradores já podem pagar seus produtos e serviços. O dinheiro cai direto nesta conta.",
+      "reconnect": "A autorização do Mercado Pago expirou ou foi revogada. Enquanto você não renová-la, ninguém poderá pagar você na EKORU.",
+      "disconnected": "Conecte sua conta do Mercado Pago para começar a vender. É grátis. Enquanto você não fizer isso, seus produtos e serviços não podem ser pagos na EKORU."
+    },
+    "fields": {
+      "environment": "Modo",
+      "connectedAt": "Conectada em",
+      "renewsBefore": "Renova antes de"
+    },
+    "environments": {
+      "SANDBOX": "Testes",
+      "PRODUCTION": "Produção"
+    },
+    "actions": {
+      "connect": "Conectar Mercado Pago",
+      "reconnect": "Conectar novamente",
+      "disconnect": "Desconectar"
+    },
+    "disconnectConfirm": "Desconectar esta conta? Seus compradores não poderão pagar você até que você conecte outra. Os reembolsos de vendas já feitas continuam funcionando.",
+    "how": {
+      "title": "Como funciona",
+      "direct": "Seus compradores pagam diretamente na sua conta do Mercado Pago. A EKORU nunca recebe nem retém o dinheiro das suas vendas.",
+      "commission": "A comissão da EKORU ({{percent}} de cada venda) é descontada automaticamente no Mercado Pago no momento do pagamento.",
+      "providerFee": "O Mercado Pago também desconta a própria comissão, de acordo com as condições da sua conta.",
+      "refunds": "Se uma venda for reembolsada, o Mercado Pago devolve o dinheiro ao comprador e a comissão da EKORU é devolvida na mesma proporção."
+    },
+    "feedback": {
+      "connected": "Conta do Mercado Pago conectada",
+      "disconnected": "Conta desconectada",
+      "declined": "A autorização no Mercado Pago não foi concluída",
+      "error": "Não foi possível concluir a ação"
+    }
+  }
+}

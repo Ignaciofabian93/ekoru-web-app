@@ -6,16 +6,10 @@ import { NAMESPACE } from "../i18n";
 import { Title } from "@/components/Primitives/Title";
 import { DataList } from "@/components/Patterns";
 
-const LOCALE_MAP: Record<SupportedLanguage, string> = {
-  es: "es-CL",
-  en: "en-US",
-  fr: "fr-FR",
-};
-
 function formatDate(value: string | undefined, lang: SupportedLanguage) {
   if (!value) return "";
   try {
-    return new Intl.DateTimeFormat(LOCALE_MAP[lang], {
+    return new Intl.DateTimeFormat(lang, {
       day: "2-digit",
       month: "short",
       year: "numeric",

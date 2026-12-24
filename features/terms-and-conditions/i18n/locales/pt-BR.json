@@ -1,0 +1,29 @@
+{
+  "page": {
+    "heroLabel": "Jurídico",
+    "heroTitle": "Termos, Políticas e Condições",
+    "tagline": "As regras para usar a EKORU: o que você aceita, o que fazemos com seus dados e como os conflitos são resolvidos.",
+    "badges": {
+      "clauses": "{{count}} cláusulas",
+      "updated": "Versão {{version}}, em vigor desde {{date}}",
+      "jurisdiction": "Legislação chilena"
+    },
+    "toc": "Nesta página",
+    "questions": {
+      "title": "Dúvidas sobre estes termos?",
+      "subtitle": "Escreva para nós e explicamos.",
+      "cta": "Fale conosco"
+    },
+    "unavailable": "Não conseguimos carregar os Termos e Políticas. Tente novamente em alguns minutos."
+  },
+  "gate": {
+    "title": "Atualizamos os Termos e Políticas",
+    "firstTitle": "Aceite os Termos e Políticas",
+    "body": "Para continuar usando a EKORU, precisamos que você leia e aceite a versão {{version}} dos Termos e Políticas.",
+    "summaryLabel": "O que mudou",
+    "read": "Ler os Termos e Políticas",
+    "accept": "Li e aceito",
+    "error": "Não conseguimos registrar sua aceitação. Tente novamente.",
+    "signOut": "Sair"
+  }
+}

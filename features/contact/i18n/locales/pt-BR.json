@@ -1,0 +1,51 @@
+{
+  "page": {
+    "title": "Vamos conversar como comunidade",
+    "subtitle": "Para ideias que somam, perguntas que inspiram ou mensagens que querem ser ouvidas. Preencha seus dados e prometemos responder com atenção, carinho e circularidade."
+  },
+  "info": {
+    "response": "Respondemos em 24 a 48 horas",
+    "privacy": "Suas informações estão seguras conosco",
+    "community": "Junte-se à comunidade circular"
+  },
+  "form": {
+    "name": "Qual é o seu nome?",
+    "namePlaceholder": "Digite seu nome",
+    "email": "Onde podemos responder você?",
+    "emailPlaceholder": "exemplo@email.com",
+    "subject": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "message": "Conte para nós, lemos tudo com vontade",
+    "messagePlaceholder": "Como podemos ajudar?",
+    "submit": "Enviar mensagem",
+    "sending": "Enviando...",
+    "sendAnother": "Enviar outra mensagem",
+    "footer": "Obrigado por compartilhar. Isso também é circular."
+  },
+  "subjects": {
+    "platformIssues": "Problemas com a plataforma",
+    "accountProblems": "Problemas com a conta",
+    "paymentBilling": "Pagamentos e faturamento",
+    "productInquiry": "Dúvida sobre um produto",
+    "feedback": "Comentários e sugestões",
+    "other": "Outro"
+  },
+  "feedback": {
+    "nameError": "Digite seu nome",
+    "emailError": "Digite um e-mail válido",
+    "subjectError": "Selecione um assunto",
+    "messageError": "Sua mensagem deve ter pelo menos 10 caracteres",
+    "fieldsRequired": "Preencha todos os campos obrigatórios",
+    "success": "Sua mensagem foi enviada. Responderemos em breve.",
+    "successTitle": "Mensagem enviada!",
+    "successDescription": "Obrigado por entrar em contato. Responderemos em breve.",
+    "error": "Algo deu errado. Tente novamente."
+  },
+  "a11y": {
+    "formLabel": "Formulário de contato",
+    "infoListLabel": "Por que entrar em contato",
+    "successAnnouncement": "Mensagem enviada com sucesso. Entraremos em contato em breve.",
+    "validationError": "Corrija os erros do formulário antes de enviar."
+  },
+  "noResults": "Nenhum resultado encontrado"
+}

@@ -4,7 +4,7 @@ import { useCategoryParam } from "./useCategoryParam";
 
 let search = "";
 vi.mock("next/navigation", () => ({
-  usePathname: () => "/es/stores",
+  usePathname: () => "/es-CL/stores",
   useSearchParams: () => new URLSearchParams(search),
 }));
 
@@ -36,7 +36,7 @@ describe("useCategoryParam", () => {
   });
 
   it("writes the slug without a navigation, keeping other params", () => {
-    window.history.pushState(null, "", "/es/stores?ref=home");
+    window.history.pushState(null, "", "/es-CL/stores?ref=home");
     const { result } = renderHook(() => useCategoryParam());
 
     result.current.setCategory("deporte");
@@ -44,16 +44,16 @@ describe("useCategoryParam", () => {
     expect(replaceState).toHaveBeenCalledWith(
       null,
       "",
-      "/es/stores?ref=home&category=deporte",
+      "/es-CL/stores?ref=home&category=deporte",
     );
   });
 
   it("drops the param when cleared", () => {
-    window.history.pushState(null, "", "/es/stores?category=deporte");
+    window.history.pushState(null, "", "/es-CL/stores?category=deporte");
     const { result } = renderHook(() => useCategoryParam());
 
     result.current.setCategory(null);
 
-    expect(replaceState).toHaveBeenCalledWith(null, "", "/es/stores");
+    expect(replaceState).toHaveBeenCalledWith(null, "", "/es-CL/stores");
   });
 });

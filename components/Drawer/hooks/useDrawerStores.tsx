@@ -2,6 +2,8 @@ import { GET_STORES_CATALOG } from "@/graphql/stores/queries";
 import { useQuery } from "@apollo/client/react";
 import { useMemo } from "react";
 import { useParams } from "next/navigation";
+import { apiLanguage } from "@/i18n/locale";
+import { DEFAULT_LANGUAGE } from "@/constants/settings";
 
 // Mirrors the StoreCatalogItem / StoreSubCategoryItem GraphQL types
 type StoreSubCategoryItem = {
@@ -40,8 +42,8 @@ export function mapCatalogToAccordion(items: StoreCatalogItem[]): L1Item[] {
 // always mounted in the layout tree even when hidden.
 export function useDrawerStores(enabled: boolean) {
   const params = useParams();
-  const lang = typeof params?.lang === "string" ? params.lang : "es";
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const lang = typeof params?.lang === "string" ? params.lang : DEFAULT_LANGUAGE;
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ getStoreCatalog: StoreCatalogItem[] }>(GET_STORES_CATALOG, {
     variables: { language },

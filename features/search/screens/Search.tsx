@@ -1,5 +1,4 @@
 import { type SupportedLanguage } from "@/constants/settings";
-import type { Language } from "@/graphql/enums/enums";
 import { DictionaryProvider } from "@/i18n/context";
 import {
   getMarketplaceDictionary,
@@ -8,6 +7,7 @@ import {
 import { getSearchDictionary, NAMESPACE } from "../i18n";
 import { SearchContent } from "../ui/SearchContent";
 import { PageLayout } from "@/components/Layout";
+import { apiLanguage } from "@/i18n/locale";
 
 export async function Search({
   lang,
@@ -22,7 +22,7 @@ export async function Search({
     getSearchDictionary(lang),
     getMarketplaceDictionary(lang),
   ]);
-  const language = lang.toUpperCase() as Language;
+  const language = apiLanguage(lang);
 
   return (
     <DictionaryProvider

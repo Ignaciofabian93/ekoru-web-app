@@ -5,10 +5,11 @@ import { getStoresDictionary, NAMESPACE } from "../i18n";
 import { PageHero } from "@/components/Patterns/PageHero";
 import { StoresContent } from "../ui/StoresContent";
 import { PageLayout } from "@/components/Layout";
+import { apiLanguage } from "@/i18n/locale";
 
 export async function Stores({ lang }: { lang: SupportedLanguage }) {
   const dict = await getStoresDictionary(lang);
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   return (
     <DictionaryProvider dictionary={{ [NAMESPACE]: dict }}>

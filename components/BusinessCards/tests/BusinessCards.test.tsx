@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
 import { axe } from "@/test/axe";
 import type { Seller } from "@/types/user";
-import es from "../i18n/locales/es.json";
+import es from "../i18n/locales/es-CL.json";
 import { NAMESPACE } from "../i18n";
 import ServiceProviderCard from "../ServiceProviderCard";
 import StoreCard from "../StoreCard";
@@ -31,17 +31,17 @@ function withDictionary(ui: React.ReactNode) {
 
 describe("BusinessCards", () => {
   it("is one link to the business, named for it", () => {
-    withDictionary(<StoreCard store={seller()} lang="es" />);
+    withDictionary(<StoreCard store={seller()} lang="es-CL" />);
 
     expect(screen.getByRole("link", { name: "Brote Estudio" })).toHaveAttribute(
       "href",
-      "/es/seller/s1",
+      "/es-CL/seller/s1",
     );
     expect(screen.getAllByRole("link")).toHaveLength(1);
   });
 
   it("shows the blurb, the location and the way in", () => {
-    withDictionary(<StoreCard store={seller()} lang="es" />);
+    withDictionary(<StoreCard store={seller()} lang="es-CL" />);
 
     expect(
       screen.getByText("Objetos simples, hechos para acompañarte por años."),
@@ -51,14 +51,14 @@ describe("BusinessCards", () => {
   });
 
   it("counts what the business lists, agreeing in number", () => {
-    const { unmount } = withDictionary(<StoreCard store={seller()} lang="es" productCount={2} />);
+    const { unmount } = withDictionary(<StoreCard store={seller()} lang="es-CL" productCount={2} />);
     expect(screen.getByText("2 productos")).toBeInTheDocument();
     unmount();
 
     withDictionary(
       <ServiceProviderCard
         provider={seller({ businessName: "Taller Vuelta" }, { id: "p1" })}
-        lang="es"
+        lang="es-CL"
         serviceCount={1}
       />,
     );
@@ -67,24 +67,24 @@ describe("BusinessCards", () => {
   });
 
   it("claims no count when the source has none", () => {
-    withDictionary(<StoreCard store={seller()} lang="es" />);
+    withDictionary(<StoreCard store={seller()} lang="es-CL" />);
 
     expect(screen.queryByText(/productos?$/)).not.toBeInTheDocument();
   });
 
   it("labels a known tag and ignores one it has no copy for", () => {
     const { unmount } = withDictionary(
-      <StoreCard store={seller({ tags: ["handmade"] })} lang="es" />,
+      <StoreCard store={seller({ tags: ["handmade"] })} lang="es-CL" />,
     );
     expect(screen.getByText("Hecho a mano")).toBeInTheDocument();
     unmount();
 
-    withDictionary(<StoreCard store={seller({ tags: ["notInTheCatalogYet"] })} lang="es" />);
+    withDictionary(<StoreCard store={seller({ tags: ["notInTheCatalogYet"] })} lang="es-CL" />);
     expect(screen.queryByText(/businessTag\./)).not.toBeInTheDocument();
   });
 
   it("falls back to initials and a placeholder name", () => {
-    withDictionary(<StoreCard store={seller({ businessName: "" })} lang="es" />);
+    withDictionary(<StoreCard store={seller({ businessName: "" })} lang="es-CL" />);
 
     expect(screen.getByRole("link", { name: "Tienda sin nombre" })).toBeInTheDocument();
     expect(screen.getByText("TS")).toBeInTheDocument();
@@ -94,7 +94,7 @@ describe("BusinessCards", () => {
     const { container } = withDictionary(
       <StoreCard
         store={seller({ tags: ["zeroWaste"] }, { isVerified: true })}
-        lang="es"
+        lang="es-CL"
         productCount={3}
       />,
     );

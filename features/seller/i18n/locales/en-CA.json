@@ -1,0 +1,110 @@
+{
+  "page": {
+    "loading": "Loading seller…",
+    "notFound": "Seller not found",
+    "notFoundHint": "This seller profile is not available right now.",
+    "error": "Could not load this seller",
+    "errorHint": "Please check your connection and try again.",
+    "authRequired": "Sign in to view this seller",
+    "authRequiredHint": "Seller profiles are only visible to members. Sign in or create a free account to browse their listings.",
+    "signIn": "Sign in",
+    "createAccount": "Create account"
+  },
+  "breadcrumbs": {
+    "marketplace": "Marketplace",
+    "seller": "Seller"
+  },
+  "hero": {
+    "memberSince": "Member since {{date}}",
+    "verified": "Verified seller",
+    "share": "Share profile",
+    "shareCopied": "Link copied",
+    "follow": "Follow",
+    "following": "Following",
+    "message": "Message",
+    "noLocation": "Location not provided",
+    "verifiedProvider": "Verified provider"
+  },
+  "stats": {
+    "products": "Listings",
+    "categories": "Categories",
+    "memberFor": "Member for"
+  },
+  "memberFor": {
+    "days": "{{count}} day",
+    "daysPlural": "{{count}} days",
+    "months": "{{count}} month",
+    "monthsPlural": "{{count}} months",
+    "years": "{{count}} year",
+    "yearsPlural": "{{count}} years"
+  },
+  "about": {
+    "title": "About",
+    "empty": "This seller has not added a bio yet."
+  },
+  "details": {
+    "title": "Seller details",
+    "sellerType": "Account type",
+    "businessType": "Business type",
+    "location": "Location",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "socials": "Find them on"
+  },
+  "sellerTypes": {
+    "PERSON": "Person",
+    "STARTUP": "Startup",
+    "COMPANY": "Company"
+  },
+  "businessTypes": {
+    "RETAIL": "Retail",
+    "SERVICES": "Services",
+    "MIXED": "Mixed"
+  },
+  "catalog": {
+    "title": "Listings",
+    "subtitle": "Products organized by category",
+    "all": "All",
+    "empty": "This seller has no listings yet.",
+    "emptyHint": "Check back later for new products.",
+    "loading": "Loading products…",
+    "categoryCount": "{{count}} product",
+    "categoryCountPlural": "{{count}} products",
+    "uncategorized": "Other"
+  },
+  "storeCatalog": {
+    "title": "Products",
+    "subtitle": "Browse this store's catalogue",
+    "empty": "This store has no products yet.",
+    "emptyHint": "Check back later for new products."
+  },
+  "businessInfo": {
+    "policiesTitle": "Buying from this store",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "serviceTitle": "Services",
+    "serviceArea": "Service area",
+    "travelRadius": "Travel radius",
+    "travelRadiusValue": "{{km}} km",
+    "experience": "Experience",
+    "experienceValue": "{{years}} years",
+    "certifications": "Certifications",
+    "hoursTitle": "Business hours",
+    "closed": "Closed"
+  },
+  "card": {
+    "addToCart": "Add to cart",
+    "added": "Added!",
+    "view": "View product",
+    "noImage": "No image"
+  },
+  "serviceCatalog": {
+    "title": "Services",
+    "subtitle": "What this provider offers",
+    "stat": "Services",
+    "empty": "This provider has no services listed yet.",
+    "emptyHint": "Check back later for new services."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "page": {
+    "title": "Marketplace",
+    "subtitle": "Comprá y vendé artículos de segunda mano para una economía circular",
+    "departmentTitle": "{{name}}",
+    "departmentSubtitle": "Explorá todas las categorías de {{name}}",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Descubrí productos en {{name}}"
+  },
+  "sections": {
+    "departments": "Departamentos",
+    "categories": "Categorías",
+    "productCategories": "Tipos de producto",
+    "products": "Productos",
+    "allDepartments": "Todos los departamentos",
+    "allCategories": "Todas las categorías"
+  },
+  "filters": {
+    "title": "Filtros",
+    "search": "Buscar",
+    "sortBy": "Ordenar por",
+    "minPrice": "Precio mínimo",
+    "maxPrice": "Precio máximo",
+    "priceRange": "Rango de precio",
+    "condition": "Condición",
+    "anyCondition": "Cualquier condición",
+    "exchangeableOnly": "Solo intercambiables",
+    "exchangeableHint": "Mostrar solo productos disponibles para intercambio",
+    "filtersActive": "{{count}} activos",
+    "apply": "Aplicar",
+    "clear": "Limpiar",
+    "open": "Abrir filtros",
+    "close": "Cerrar",
+    "perPage": "Por página"
+  },
+  "sort": {
+    "newest": "Más recientes",
+    "oldest": "Más antiguos",
+    "priceAsc": "Precio: menor a mayor",
+    "priceDesc": "Precio: mayor a menor",
+    "popular": "Más vistos"
+  },
+  "product": {
+    "addToCart": "Agregar al carrito",
+    "favorite": "Guardar en favoritos",
+    "added": "¡Agregado!",
+    "exchangeable": "Intercambiable",
+    "noImage": "Sin imagen",
+    "noBrand": "Sin marca"
+  },
+  "card": {
+    "flipToDetails": "Ver detalles",
+    "flipToFront": "Volver al producto",
+    "environmentalImpact": "Impacto ambiental",
+    "water": "Agua",
+    "materials": "Materiales",
+    "viewFullImpact": "Impacto completo",
+    "seller": "Vendedor",
+    "noExtraInfo": "Sin información adicional."
+  },
+  "sellerTypes": {
+    "PERSON": "Persona",
+    "STARTUP": "Emprendimiento",
+    "COMPANY": "Empresa"
+  },
+  "results": {
+    "count": "{{count}} producto",
+    "countPlural": "{{count}} productos",
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}",
+    "empty": "No se encontraron productos",
+    "emptyHint": "Probá ajustando los filtros",
+    "loading": "Cargando productos..."
+  },
+  "breadcrumbs": {
+    "marketplace": "Marketplace"
+  },
+  "feedback": {
+    "loadError": "No se pudo cargar el marketplace",
+    "notFound": "No pudimos encontrar esa página"
+  },
+  "actions": {
+    "viewAll": "Ver todo",
+    "goBack": "Volver"
+  },
+  "scroll": {
+    "previous": "Desplazar a la izquierda",
+    "next": "Desplazar a la derecha"
+  }
+}

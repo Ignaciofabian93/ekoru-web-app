@@ -1,18 +1,11 @@
-import {
-  DEFAULT_COUNTRY,
-  DEFAULT_LANGUAGE,
-  SUPPORTED_LANGUAGES,
-  type SupportedLanguage,
-} from "./settings";
-
 /**
  * Native / official languages per country (ISO 3166-1 alpha-2 → ISO 639-1).
  *
  * This is the source of truth for which languages are *culturally consistent*
  * with a country — it is intentionally geographic and NOT limited to the
- * languages the app UI ships. Most of these codes aren't served yet; use
- * {@link getLanguagesForCountry} to get the options the language switcher may
- * actually show for a given location.
+ * languages the app UI ships. Most of these codes aren't served yet; locale
+ * negotiation (`i18n/locale.ts`) only falls back on this table when nothing in
+ * the visitor's own language preferences is shipped.
  *
  * When a country has several official languages, the most widely used one is
  * listed first.
@@ -238,26 +231,3 @@ export const LANGUAGES_BY_COUNTRY: Record<string, string[]> = {
   TV: ["en"], // Tuvalu
   VU: ["bi", "en", "fr"], // Vanuatu
 };
-
-const isSupportedLanguage = (code: string): code is SupportedLanguage =>
-  (SUPPORTED_LANGUAGES as readonly string[]).includes(code);
-
-/**
- * App-supported UI languages that are consistent with the given country, so the
- * language switcher only offers choices that match the selected location — e.g.
- * Brazil never offers German or French.
- *
- * Resolution order:
- *  1. The country's native languages that the app actually ships.
- *  2. If none are shipped (e.g. Brazil → `pt`, which the UI doesn't have yet),
- *     fall back to English + the default language so the switcher is never empty.
- *  3. Unknown countries fall back to the default country's languages.
- */
-export function getLanguagesForCountry(country: string): SupportedLanguage[] {
-  const native = LANGUAGES_BY_COUNTRY[country] ?? LANGUAGES_BY_COUNTRY[DEFAULT_COUNTRY] ?? [];
-  const consistent = native.filter(isSupportedLanguage);
-  if (consistent.length > 0) return consistent;
-
-  const fallback = ["en", DEFAULT_LANGUAGE].filter(isSupportedLanguage);
-  return fallback.length > 0 ? Array.from(new Set(fallback)) : [DEFAULT_LANGUAGE];
-}

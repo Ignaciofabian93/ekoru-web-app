@@ -9,6 +9,7 @@ import { useTranslation } from "@/i18n/context";
 import { useNavigation } from "@/hooks/useNavigation";
 import { useToast } from "@/hooks/useToast";
 import { isMinLength } from "@/utils/inputValidations";
+import { apiLanguage } from "@/i18n/locale";
 
 /**
  * Step two: set the new password with the token from the emailed link.
@@ -46,7 +47,7 @@ export function useResetPassword() {
         variables: {
           token,
           newPassword: password,
-          language: lang.toUpperCase(),
+          language: apiLanguage(lang),
         },
       });
       toast.success(t("feedback.resetSuccess"));

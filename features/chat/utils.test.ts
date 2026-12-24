@@ -20,22 +20,22 @@ describe("conversationItem", () => {
     expect(
       conversationItem(
         { itemType: "PRODUCT", product: item, storeProduct: null, service: null },
-        "es",
+        "es-CL",
       ),
-    ).toMatchObject({ name: "Bicicleta", href: "/es/product/12" });
+    ).toMatchObject({ name: "Bicicleta", href: "/es-CL/product/12" });
     expect(
       conversationItem(
         { itemType: "SERVICE", product: null, storeProduct: null, service: item },
-        "en",
+        "en-US",
       ),
-    ).toMatchObject({ href: "/en/service/12" });
+    ).toMatchObject({ href: "/en-US/service/12" });
   });
 
   it("is null when the item is gone", () => {
     expect(
       conversationItem(
         { itemType: "STORE_PRODUCT", product: null, storeProduct: null, service: null },
-        "es",
+        "es-CL",
       ),
     ).toBeNull();
   });
@@ -62,10 +62,13 @@ describe("startsNewDay", () => {
 describe("message notifications", () => {
   it("open their own thread", () => {
     expect(
-      notificationHref({ type: "MESSAGE_RECEIVED", relatedId: "conversation:7" }, "es"),
-    ).toBe("/es/profile/messages?c=7");
-    expect(notificationHref({ type: "MESSAGE_RECEIVED", relatedId: null }, "es")).toBe(
-      "/es/profile/messages",
+      notificationHref(
+        { type: "MESSAGE_RECEIVED", relatedId: "conversation:7" },
+        "es-CL",
+      ),
+    ).toBe("/es-CL/profile/messages?c=7");
+    expect(notificationHref({ type: "MESSAGE_RECEIVED", relatedId: null }, "es-CL")).toBe(
+      "/es-CL/profile/messages",
     );
   });
 });

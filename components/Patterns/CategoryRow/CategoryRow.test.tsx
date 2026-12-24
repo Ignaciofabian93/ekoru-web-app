@@ -20,11 +20,11 @@ const items: CategoryRowItem[] = [
   {
     id: 1,
     name: "Vida sustentable",
-    href: "/es/blog/vida-sustentable",
+    href: "/es-CL/blog/vida-sustentable",
     Icon: Leaf,
     caption: "2 artículos",
   },
-  { id: 5, name: "Comunidad", href: "/es/blog/comunidad", Icon: Users },
+  { id: 5, name: "Comunidad", href: "/es-CL/blog/comunidad", Icon: Users },
 ];
 
 function renderRow(props: { items: CategoryRowItem[]; loading?: boolean }) {
@@ -43,7 +43,7 @@ describe("CategoryRow", () => {
     const { container } = renderRow({ items });
 
     const link = screen.getByRole("link", { name: /Vida sustentable/ });
-    expect(link).toHaveAttribute("href", "/es/blog/vida-sustentable");
+    expect(link).toHaveAttribute("href", "/es-CL/blog/vida-sustentable");
     expect(link).toHaveTextContent("2 artículos");
     expect(
       screen.getByRole("region", { name: "Explora por categoría" }),

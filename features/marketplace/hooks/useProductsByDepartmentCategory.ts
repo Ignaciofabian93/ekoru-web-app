@@ -5,6 +5,7 @@ import { useQuery } from "@apollo/client/react";
 
 import type { PageInfo } from "../types";
 import { useProductFilters } from "./useProductFilters";
+import { apiLanguage } from "@/i18n/locale";
 
 export function useProductsByDepartmentCategory({
   slug,
@@ -39,7 +40,7 @@ export function useProductsByDepartmentCategory({
   }>(GET_DEPARTMENT_CATEGORY_PRODUCTS_BY_SLUG, {
     variables: {
       slug,
-      language: language.toUpperCase(),
+      language: apiLanguage(language),
       page,
       pageSize,
       filter: filterInput,

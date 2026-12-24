@@ -1,0 +1,91 @@
+{
+  "heading": "Resultados para \"{{query}}\"",
+  "count": "{{count}} resultado",
+  "countPlural": "{{count}} resultados",
+  "timing": "encontrados em {{ms}} ms",
+  "emptyQuery": {
+    "title": "O que você está procurando?",
+    "hint": "Digite um produto ou serviço na barra de busca."
+  },
+  "suggestions": {
+    "label": "Buscas relacionadas"
+  },
+  "corrected": {
+    "prefix": "Você quis dizer",
+    "suffix": "?"
+  },
+  "tabs": {
+    "ALL": "Tudo",
+    "PRODUCTS": "Produtos",
+    "SERVICES": "Serviços"
+  },
+  "filters": {
+    "title": "Filtros",
+    "clear": "Limpar",
+    "clearAll": "Limpar tudo",
+    "open": "Filtros",
+    "close": "Fechar",
+    "apply": "Ver resultados",
+    "remove": "Remover filtro",
+    "categories": "Categorias",
+    "price": "Preço",
+    "min": "Mín.",
+    "max": "Máx.",
+    "priceFrom": "A partir de {{min}}",
+    "priceTo": "Até {{max}}",
+    "priceBetween": "{{min}} – {{max}}",
+    "tags": "Etiquetas",
+    "offers": "Ofertas",
+    "onlyOffers": "Só ofertas",
+    "onlyOffersHint": "Anúncios com desconto ativo",
+    "source": "Origem",
+    "sources": {
+      "MARKETPLACE": "Marketplace",
+      "STORE": "Lojas"
+    },
+    "condition": "Estado",
+    "conditionDisabled": "Os anúncios de lojas não têm estado."
+  },
+  "sort": {
+    "label": "Ordenar por",
+    "RELEVANCE": "Mais relevantes",
+    "PRICE_ASC": "Preço: menor para maior",
+    "PRICE_DESC": "Preço: maior para menor",
+    "RATING": "Mais bem avaliados"
+  },
+  "results": {
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}",
+    "empty": "Nenhum resultado encontrado",
+    "emptyHint": "Tente palavras diferentes ou mais gerais.",
+    "emptyFiltered": "Nenhum resultado com estes filtros",
+    "emptyFilteredHint": "Remova algum dos filtros ativos para ver mais anúncios.",
+    "narrowed": "Mostrando {{count}} de {{page}} nesta página"
+  },
+  "zero": {
+    "title": "Nenhum resultado encontrado",
+    "description": "Nada no marketplace, nas lojas ou nos serviços corresponde ao que você buscou.",
+    "tipSpelling": "Confira a ortografia das palavras.",
+    "tipFewer": "Use menos palavras ou termos mais gerais.",
+    "tipCategory": "Tente buscar pela categoria em vez da marca.",
+    "otherSearches": "Outras pessoas buscaram",
+    "browseTitle": "Explore por seção",
+    "marketplace": "Marketplace",
+    "marketplaceHint": "Itens de segunda mão entre pessoas",
+    "stores": "Lojas",
+    "storesHint": "Marcas e negócios sustentáveis",
+    "services": "Serviços",
+    "servicesHint": "Consertos, manutenção e mais"
+  },
+  "error": {
+    "title": "Algo deu errado",
+    "hint": "Não conseguimos fazer sua busca. Tente novamente."
+  },
+  "types": {
+    "PRODUCT": "Produto",
+    "STORE_PRODUCT": "Loja",
+    "SERVICE": "Serviço"
+  },
+  "card": {
+    "noImage": "Sem imagem"
+  }
+}

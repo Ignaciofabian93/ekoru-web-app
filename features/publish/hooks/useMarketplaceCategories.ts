@@ -4,6 +4,7 @@ import { GET_MARKETPLACE_CATALOG } from "@/graphql/marketplace/queries";
 import { useQuery } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useCallback, useMemo, useState } from "react";
+import { apiLanguage } from "@/i18n/locale";
 
 // Shape mirrors CATALOG_ITEM_FIELDS_FRAGMENT (already pre-translated by the
 // marketplace subgraph based on the `language` variable).
@@ -53,7 +54,7 @@ export function useMarketplaceCategories({
 }: UseMarketplaceCategoriesParams): MarketplaceCategoriesState {
   const params = useParams<{ lang?: SupportedLanguage }>();
   const lang = params.lang ?? DEFAULT_LANGUAGE;
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ getMarketplaceCatalog: CatalogDepartment[] }>(
     GET_MARKETPLACE_CATALOG,

@@ -4,6 +4,7 @@ import { GET_MATERIALS } from "@/graphql/stores/queries";
 import { useQuery } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useMemo } from "react";
+import { apiLanguage } from "@/i18n/locale";
 
 // Shape mirrors the `materials` query (label is pre-translated by the stores
 // subgraph based on the `language` variable).
@@ -22,7 +23,7 @@ export interface MaterialsState {
 export function useMaterials(enabled: boolean): MaterialsState {
   const params = useParams<{ lang?: SupportedLanguage }>();
   const lang = params.lang ?? DEFAULT_LANGUAGE;
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ materials: Material[] }>(GET_MATERIALS, {
     variables: { language },

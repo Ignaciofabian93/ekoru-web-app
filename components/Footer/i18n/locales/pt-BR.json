@@ -1,0 +1,122 @@
+{
+  "slogan": "Uma nova forma de se relacionar com as coisas e construir comunidade.",
+  "platform": {
+    "title": "Plataforma",
+    "howItWorks": "Como funciona?",
+    "forPeople": "Para pessoas",
+    "forShops": "Para lojas",
+    "forCompanies": "Para empresas",
+    "ourImpact": "Nosso impacto"
+  },
+  "resources": {
+    "title": "Recursos",
+    "blog": "Blog",
+    "guides": "Guias",
+    "faq": "Perguntas frequentes",
+    "helpCenter": "Central de ajuda",
+    "community": "Comunidade"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "description": "Receba novidades sobre economia circular e sobre a EKORU",
+    "placeholder": "Seu e-mail"
+  },
+  "contact": {
+    "location": "Santiago, Chile",
+    "email": "contacto@ekoru.cl"
+  },
+  "legal": {
+    "copyright": "© 2026 EKORU. Todos os direitos reservados.",
+    "termsAndPolicies": "Termos, políticas e condições",
+    "cookiePreferences": "Preferências de cookies"
+  },
+  "a11y": {
+    "footerLabel": "Rodapé do site",
+    "logoAlt": "EKORU",
+    "closeModal": "Fechar",
+    "instagram": "Visite a Ekoru no Instagram",
+    "linkedin": "Visite a Ekoru no LinkedIn",
+    "emailInputLabel": "Digite seu e-mail para a newsletter",
+    "subscribeLabel": "Assinar a newsletter",
+    "locationLabel": "Localização do escritório",
+    "emailContactLabel": "Envie-nos um e-mail"
+  },
+  "modal": {
+    "cta": {
+      "downloadLabel": "Baixe o app na",
+      "ios": "App Store",
+      "android": "Google Play",
+      "web": "Continuar na web"
+    },
+    "howItWorks": {
+      "title": "Como a EKORU funciona",
+      "description": "A EKORU é uma plataforma de economia circular que conecta pessoas, lojas e empresas para dar uma segunda vida aos produtos.",
+      "point1": "Anuncie ou encontre itens perto de você",
+      "point2": "Combine trocas, compras ou doações",
+      "point3": "Reduza resíduos e fortaleça sua comunidade"
+    },
+    "forPeople": {
+      "title": "EKORU para pessoas",
+      "description": "Encontre itens únicos de segunda mão ou dê um novo lar ao que você não usa mais.",
+      "point1": "Compre e venda itens na sua comunidade",
+      "point2": "Economize dinheiro e reduza sua pegada ambiental",
+      "point3": "Conecte-se com pessoas que compartilham seus valores"
+    },
+    "forShops": {
+      "title": "EKORU para lojas",
+      "description": "Amplie sua base de clientes e destaque-se com sustentabilidade de verdade.",
+      "point1": "Anuncie estoque de segunda mão ou excedente",
+      "point2": "Atraia clientes com consciência ecológica",
+      "point3": "Fortaleça sua marca com os valores da economia circular"
+    },
+    "forCompanies": {
+      "title": "EKORU para empresas",
+      "description": "Transforme seus compromissos de sustentabilidade em impacto mensurável.",
+      "point1": "Gerencie e redistribua ativos corporativos",
+      "point2": "Ofereça benefícios de economia circular aos seus colaboradores",
+      "point3": "Meça seu impacto ESG com dados reais"
+    },
+    "ourImpact": {
+      "title": "Nosso impacto",
+      "description": "Cada transação na EKORU é um passo rumo a um mundo mais sustentável.",
+      "point1": "Milhares de itens com uma segunda vida",
+      "point2": "Emissões de CO₂ reduzidas por meio do consumo compartilhado",
+      "point3": "Uma comunidade crescente comprometida com a circularidade"
+    },
+    "blog": {
+      "title": "Blog da EKORU",
+      "description": "Explore artigos sobre economia circular, dicas de sustentabilidade e histórias da comunidade.",
+      "point1": "Ideias para viver de forma mais sustentável",
+      "point2": "Notícias e atualizações da plataforma EKORU",
+      "point3": "Histórias de sucesso da nossa comunidade"
+    },
+    "guides": {
+      "title": "Guias",
+      "description": "Aprenda a aproveitar ao máximo a EKORU com guias passo a passo.",
+      "point1": "Primeiros passos na EKORU",
+      "point2": "Como anunciar seu primeiro item",
+      "point3": "Dicas para transações seguras e tranquilas"
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "description": "Encontre respostas rápidas para as dúvidas mais comuns sobre a EKORU.",
+      "point1": "Como criar e gerenciar sua conta",
+      "point2": "Pagamentos, entregas e devoluções explicados",
+      "point3": "Como relatar um problema ou disputa"
+    },
+    "helpCenter": {
+      "title": "Central de ajuda",
+      "description": "Nossa equipe de suporte está aqui para ajudar você em cada etapa.",
+      "point1": "Explore artigos e guias práticos",
+      "point2": "Converse com nossa equipe de suporte",
+      "point3": "Relate um problema ou compartilhe sua opinião"
+    },
+    "community": {
+      "title": "Comunidade EKORU",
+      "description": "Junte-se a milhares de pessoas construindo uma economia mais circular.",
+      "point1": "Compartilhe dicas, experiências e achados",
+      "point2": "Participe de eventos locais de sustentabilidade",
+      "point3": "Conecte-se com pessoas que se importam com o planeta"
+    }
+  }
+}

@@ -6,10 +6,11 @@ import { getCommunityDictionary, NAMESPACE } from "../i18n";
 import { CommunityContent } from "../ui/CommunityContent";
 import { PageHero } from "@/components/Patterns/PageHero";
 import { PageLayout } from "@/components/Layout";
+import { apiLanguage } from "@/i18n/locale";
 
 export async function Community({ lang }: { lang: SupportedLanguage }) {
   const dict = await getCommunityDictionary(lang);
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   return (
     <DictionaryProvider dictionary={{ [NAMESPACE]: dict }}>

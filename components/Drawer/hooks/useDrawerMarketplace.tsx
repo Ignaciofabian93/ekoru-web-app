@@ -2,6 +2,8 @@ import { GET_MARKETPLACE_CATALOG } from "@/graphql/marketplace/queries";
 import { useQuery } from "@apollo/client/react";
 import { useMemo } from "react";
 import { useParams } from "next/navigation";
+import { apiLanguage } from "@/i18n/locale";
+import { DEFAULT_LANGUAGE } from "@/constants/settings";
 
 // Mirrors the MarketplaceCatalogItem GraphQL type from CATALOG_ITEM_FIELDS_FRAGMENT
 type CatalogProductCategory = {
@@ -58,8 +60,8 @@ export function mapCatalogToAccordion(items: CatalogItem[]): L1Item[] {
 // always mounted in the layout tree even when hidden.
 export function useDrawerMarketplace(enabled: boolean) {
   const params = useParams();
-  const lang = typeof params?.lang === "string" ? params.lang : "es";
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const lang = typeof params?.lang === "string" ? params.lang : DEFAULT_LANGUAGE;
+  const language = apiLanguage(lang);
 
   const { data, loading } = useQuery<{ getMarketplaceCatalog: CatalogItem[] }>(
     GET_MARKETPLACE_CATALOG,

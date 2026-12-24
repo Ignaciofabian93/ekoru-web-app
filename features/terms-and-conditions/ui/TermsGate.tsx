@@ -12,6 +12,7 @@ import { useMutation, useQuery } from "@apollo/client/react";
 import { ExternalLink } from "lucide-react";
 import { useParams, usePathname } from "next/navigation";
 import { NAMESPACE } from "../i18n";
+import { apiLanguage } from "@/i18n/locale";
 
 interface TermsStatus {
   currentVersion: number | null;
@@ -36,7 +37,7 @@ export function TermsGate() {
   const seller = useAuthStore((s) => s.seller);
   const { handleLogout, loading: leaving } = useLogout();
 
-  const variables = { language: lang.toUpperCase() };
+  const variables = { language: apiLanguage(lang) };
   const { data, refetch } = useQuery<{ myTermsStatus: TermsStatus }>(MY_TERMS_STATUS, {
     variables,
     skip: !seller,

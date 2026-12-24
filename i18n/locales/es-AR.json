@@ -1,0 +1,267 @@
+{
+  "storeCard": {
+    "noImage": "Sin imagen",
+    "noBrand": "Sin marca",
+    "addToCart": "Agregar al carrito",
+    "outOfStock": "Sin stock",
+    "decreaseQuantity": "Disminuir cantidad",
+    "increaseQuantity": "Aumentar cantidad"
+  },
+  "metadata": {
+    "title": "Ekoru — Plataforma Sostenible",
+    "description": "Compra, vende y recicla de forma sostenible. Ekoru es el marketplace circular que conecta personas y comunidades con el medioambiente."
+  },
+  "nav": {
+    "home": "Inicio",
+    "marketplace": "Mercado",
+    "stores": "Tiendas",
+    "publish": "Publicar",
+    "services": "Servicios",
+    "community": "Comunidad",
+    "blog": "Blog",
+    "recycle": "Reciclar",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "profile": "Perfil",
+    "cart": "Carrito",
+    "notifications": "Notificaciones",
+    "logout": "Cerrar sesión"
+  },
+  "tabs": {
+    "home": "Inicio",
+    "marketplace": "Mercado",
+    "stores": "Tiendas",
+    "publish": "Publicar",
+    "services": "Servicios",
+    "education": "Educación",
+    "notifications": "Alertas",
+    "recycle": "Reciclar",
+    "profile": "Perfil"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "noAccount": "¿No tenés cuenta?",
+    "haveAccount": "¿Ya tenés cuenta?",
+    "loginError": "Correo o contraseña incorrectos",
+    "registerSuccess": "Cuenta creada. ¡Bienvenido a Ekoru!",
+    "passwordMismatch": "Las contraseñas no coinciden",
+    "termsAccept": "Acepto los términos y condiciones"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "loginRequired": "Iniciá sesión para continuar",
+    "retry": "Reintentar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sortBy": "Ordenar por",
+    "seeAll": "Ver todo",
+    "viewMore": "Ver más",
+    "close": "Cerrar",
+    "add": "Agregar",
+    "remove": "Quitar",
+    "share": "Compartir",
+    "report": "Reportar",
+    "noResults": "Sin resultados",
+    "required": "Campo obligatorio",
+    "scrollPrevious": "Desplazar a la izquierda",
+    "scrollNext": "Desplazar a la derecha",
+    "optional": "Opcional",
+    "imageUpload": {
+      "format": "No podemos leer este formato de imagen (por ejemplo, HEIC). Elegí una foto JPG, PNG o WebP.",
+      "tooHeavy": "La imagen pesa más de 10 MB. Elegí una más liviana.",
+      "tooLarge": "La imagen es demasiado grande: máximo 10.000 píxeles por lado.",
+      "unreadable": "No pudimos leer esta imagen; puede estar dañada. Probá con otra.",
+      "session": "Tu sesión expiró. Volvé a iniciar sesión y subí la imagen otra vez.",
+      "failed": "No pudimos subir la imagen. Revisá tu conexión e intentalo de nuevo en unos minutos."
+    }
+  },
+  "profile": {
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "editProfile": "Editar Perfil",
+    "changePassword": "Cambiar Contraseña",
+    "orderHistory": "Historial de Pedidos",
+    "orders": "Pedidos",
+    "favorites": "Favoritos",
+    "environmentalImpact": "Impacto Ambiental",
+    "subscription": "Suscripción",
+    "menu": "Menú",
+    "language": "Idioma",
+    "notifications": "Notificaciones",
+    "privacy": "Privacidad",
+    "help": "Ayuda",
+    "about": "Acerca de",
+    "logout": "Cerrar sesión"
+  },
+  "screens": {
+    "profile": {
+      "index": "Perfil",
+      "settings": "Configuración",
+      "editProfile": "Editar Perfil",
+      "changePassword": "Cambiar Contraseña",
+      "orderHistory": "Historial de Pedidos",
+      "favorites": "Favoritos",
+      "environmentalImpact": "Impacto Ambiental",
+      "subscription": "Suscripción"
+    },
+    "legal": {
+      "termsAndPolicies": "Términos y Políticas"
+    },
+    "contact": {
+      "title": "Contactanos"
+    }
+  },
+  "home": {
+    "hero": "El marketplace para un futuro sostenible",
+    "heroCta": "Explorar productos",
+    "featuredProducts": "Productos destacados",
+    "featuredStores": "Tiendas destacadas",
+    "categories": "Categorías",
+    "trending": "Tendencias",
+    "newArrivals": "Nuevos productos",
+    "impact": "Tu impacto ambiental"
+  },
+  "marketplace": {
+    "title": "Mercado",
+    "search": "Buscar productos...",
+    "departments": "Departamentos",
+    "categories": "Categorías",
+    "filters": "Filtros",
+    "price": "Precio",
+    "condition": "Condición",
+    "new": "Nuevo",
+    "used": "Usado",
+    "refurbished": "Reacondicionado",
+    "addToCart": "Agregar al carrito",
+    "buyNow": "Comprar ahora",
+    "outOfStock": "Sin stock",
+    "freeShipping": "Envío gratis",
+    "seller": "Vendedor",
+    "reviews": "Reseñas",
+    "relatedProducts": "Productos relacionados"
+  },
+  "cart": {
+    "title": "Carrito",
+    "empty": "Tu carrito está vacío",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "checkout": "Proceder al pago",
+    "continueShopping": "Seguir comprando",
+    "remove": "Eliminar",
+    "quantity": "Cantidad",
+    "orderSummary": "Resumen del pedido",
+    "placeOrder": "Realizar pedido",
+    "orderConfirmed": "¡Pedido confirmado!",
+    "thankYou": "Gracias por tu compra",
+    "inCart": "En el carrito",
+    "toast": {
+      "added": "Agregado al carrito",
+      "loginRequired": "Iniciá sesión para agregar productos al carrito",
+      "alreadyInCart": "Este producto ya está en tu carrito",
+      "outOfStock": "Este producto está sin stock"
+    }
+  },
+  "publish": {
+    "title": "Publicar producto",
+    "name": "Nombre del producto",
+    "description": "Descripción",
+    "price": "Precio",
+    "category": "Categoría",
+    "condition": "Condición",
+    "images": "Imágenes",
+    "addImages": "Agregar imágenes",
+    "publish": "Publicar",
+    "draft": "Guardar borrador",
+    "preview": "Vista previa"
+  },
+  "location": {
+    "detectedTitle": "Encontramos tu ubicación",
+    "detectedSubtitle": "Usaremos esto para mostrar productos cercanos y configurar tu idioma. Podés cambiarlo en cualquier momento en ajustes.",
+    "confirm": "Sí, es correcta",
+    "notMyLocation": "Esta no es mi ubicación"
+  },
+  "impact": {
+    "flipToDetails": "Ver impacto",
+    "flipToFront": "Volver al producto",
+    "environmentalImpact": "Impacto ambiental",
+    "co2": "CO₂",
+    "water": "Agua",
+    "materials": "Materiales",
+    "viewFullImpact": "Impacto completo",
+    "seller": "Vendedor",
+    "noExtraInfo": "No hay información adicional disponible.",
+    "sellerTypes": {
+      "PERSON": "Persona",
+      "STARTUP": "Emprendimiento",
+      "COMPANY": "Empresa"
+    },
+    "modal": {
+      "title": "Impacto ambiental detallado",
+      "co2Savings": "Ahorro de CO₂",
+      "waterSavings": "Ahorro de agua",
+      "amount": "Cantidad",
+      "co2Saved": "CO₂ ahorrado",
+      "waterSaved": "Agua ahorrada",
+      "materialBreakdown": "Desglose de materiales",
+      "equivalentTo": "Equivale a",
+      "carDistance": " en auto",
+      "showerCount": " duchas",
+      "info": "Estos valores son estimaciones basadas en el ahorro generado al reutilizar productos en lugar de fabricar nuevos.",
+      "benefitsTitle": "Por qué importa",
+      "benefit1": "Cada producto reutilizado evita que los materiales terminen en vertederos.",
+      "benefit2": "Comprar de segunda mano reduce la demanda de nueva fabricación y sus emisiones.",
+      "benefit3": "Las pequeñas decisiones conscientes suman un impacto real para el planeta."
+    }
+  },
+  "errorPage": {
+    "title": "Algo salió mal",
+    "body": "No pudimos cargar esta página. Puede ser un problema momentáneo de conexión; volvé a intentarlo en unos segundos.",
+    "retry": "Reintentar",
+    "home": "Ir al inicio",
+    "code": "Código del error: {{code}}"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "body": "La página que buscás no existe o ya no está disponible.",
+    "home": "Ir al inicio"
+  },
+  "locationNotice": {
+    "title": "Completá tu ubicación para aparecer en la búsqueda",
+    "body": "Mientras no indiques tu país, provincia, ciudad y localidad, tus productos y servicios no aparecen en los resultados de búsqueda.",
+    "action": "Completar ubicación"
+  },
+  "consent": {
+    "title": "Tu privacidad",
+    "body": "Usamos cookies necesarias para que EKORU funcione y, si aceptás, otras para medir cómo se usa el sitio.",
+    "privacy": "Más información",
+    "accept": "Aceptar",
+    "reject": "Rechazar"
+  },
+  "chatActions": {
+    "contactSeller": "Escribir al vendedor",
+    "contactBusiness": "Escribir a la tienda",
+    "contactProvider": "Escribir al proveedor",
+    "message": "Escribir",
+    "opening": "Abriendo…",
+    "startFailed": "No pudimos abrir la conversación.",
+    "navLabel": "Mensajes",
+    "navUnread": "Mensajes, {{count}} sin leer"
+  }
+}

@@ -3,12 +3,13 @@ import { useMutation } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useState } from "react";
 
-import { DEFAULT_LANGUAGE, type SupportedLanguage } from "@/constants/settings";
+import { type SupportedLanguage } from "@/constants/settings";
 import { REAPPLY_BUSINESS } from "@/graphql/auth/profile";
 import { useTranslation } from "@/i18n/context";
 import { useToast } from "@/hooks/useToast";
 import { isValidEmail } from "@/utils/inputValidations";
 import { APPLICATION_MESSAGE_MIN } from "./useRegister";
+import { apiLanguage } from "@/i18n/locale";
 
 /**
  * A business EKORU rejected sends a new application (USR-5). It cannot sign in
@@ -60,7 +61,7 @@ export function useReapplyBusiness() {
             password,
             applicationMessage: applicationMessage.trim(),
           },
-          language: (params.lang ?? DEFAULT_LANGUAGE).toUpperCase(),
+          language: apiLanguage(params.lang),
         },
       });
       setPassword("");

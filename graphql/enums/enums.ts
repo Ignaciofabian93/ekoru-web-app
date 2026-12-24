@@ -2,6 +2,7 @@ export enum Language {
   ES = "ES",
   EN = "EN",
   FR = "FR",
+  PT = "PT",
 }
 
 export enum Badge {

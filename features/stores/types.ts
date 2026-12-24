@@ -1,7 +1,8 @@
 import type { StoreProductMaterialComposition } from "@/types/product";
 import type { Seller } from "@/types/user";
 
-export type Language = "ES" | "EN" | "FR";
+/** The API's `Language` enum — see `apiLanguage` for turning a route locale into one. */
+export type { ApiLanguage as Language } from "@/i18n/locale";
 
 export type StoreCatalogSubItem = {
   id: number;

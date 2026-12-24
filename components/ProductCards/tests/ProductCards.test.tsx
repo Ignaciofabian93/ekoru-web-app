@@ -1,7 +1,7 @@
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
-import en from "../i18n/locales/en.json";
+import en from "../i18n/locales/en-US.json";
 import { NAMESPACE } from "../i18n";
 import { DictionaryProvider } from "@/i18n/context";
 import { axe } from "@/test/axe";
@@ -42,10 +42,10 @@ function withDictionary(ui: React.ReactNode) {
 
 describe("ProductCards", () => {
   it("links the whole card through its title", async () => {
-    const { container } = withDictionary(<MarketplaceCard product={product(1, "Bike")} lang="es" />);
+    const { container } = withDictionary(<MarketplaceCard product={product(1, "Bike")} lang="es-CL" />);
 
     expect(screen.getByRole("article")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Bike" })).toHaveAttribute("href", "/es/product/1");
+    expect(screen.getByRole("link", { name: "Bike" })).toHaveAttribute("href", "/es-CL/product/1");
     expect((await axe(container)).violations).toEqual([]);
   });
 
@@ -53,8 +53,8 @@ describe("ProductCards", () => {
     const user = userEvent.setup();
     withDictionary(
       <>
-        <MarketplaceCard product={product(1, "Bike")} lang="es" />
-        <MarketplaceCard product={product(2, "Lamp")} lang="es" />
+        <MarketplaceCard product={product(1, "Bike")} lang="es-CL" />
+        <MarketplaceCard product={product(2, "Lamp")} lang="es-CL" />
       </>,
     );
     expect(screen.queryByText(en.impact.saved)).not.toBeInTheDocument();
@@ -77,7 +77,7 @@ describe("ProductCards", () => {
       averageRating: 4.5,
       reviewsNumber: 12,
     } as unknown as StoreProduct;
-    withDictionary(<ProductCard product={storeProduct} lang="es" />);
+    withDictionary(<ProductCard product={storeProduct} lang="es-CL" />);
 
     expect(screen.getByText(en.badges.discount.replace("{{value}}", "25"))).toBeInTheDocument();
     expect(screen.getByText(en.badges.soldOut)).toBeInTheDocument();
@@ -97,7 +97,7 @@ describe("ProductCards", () => {
       providerName: "Taller Vuelta",
       providerLocation: "Ñuñoa",
     };
-    withDictionary(<ServiceCard service={service} lang="es" />);
+    withDictionary(<ServiceCard service={service} lang="es-CL" />);
 
     expect(screen.getByText(en.price.from)).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: en.actions.showDetails }));
@@ -111,7 +111,7 @@ describe("ProductCards", () => {
     const { container } = withDictionary(
       <MarketplaceCard
         product={product(5, "Chair")}
-        lang="es"
+        lang="es-CL"
         actions={<button type="button">Menu</button>}
       />,
     );
@@ -142,7 +142,7 @@ describe("ProductCards", () => {
         { id: 2, materialTypeId: 2, materialType: "GLAZE", label: "Glaze", percentage: 10 },
       ],
     };
-    withDictionary(<ProductCard product={storeProduct} lang="es" />);
+    withDictionary(<ProductCard product={storeProduct} lang="es-CL" />);
 
     expect(screen.getByText(en.stock.lowStock.replace("{{value}}", "2"))).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: en.actions.showImpact }));

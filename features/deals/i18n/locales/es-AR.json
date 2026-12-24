@@ -1,0 +1,64 @@
+{
+  "title": "Mis tratos",
+  "subtitle": "Compras y ventas en efectivo, en persona. Confirmá la entrega con una foto.",
+  "blocked": "Tu cuenta está temporalmente bloqueada para nuevos tratos hasta {{date}} por incumplimientos ({{count}}).",
+  "tabs": {
+    "seller": "Solicitudes a mis productos",
+    "buyer": "Mis compras"
+  },
+  "empty": "Todavía no tenés tratos acá.",
+  "loading": "Cargando…",
+  "party": {
+    "buyer": "Comprador",
+    "seller": "Vendedor",
+    "unknown": "Usuario"
+  },
+  "compensation": "Compensación en efectivo: {{amount}}",
+  "youPay": "(pagás vos)",
+  "theyPay": "(paga la otra parte)",
+  "message": {
+    "from": "Mensaje de la otra parte",
+    "yours": "Tu mensaje"
+  },
+  "cash": {
+    "youBring": "Llevá {{amount}} en efectivo a la entrega.",
+    "theyBring": "La otra parte te entregará {{amount}} en efectivo.",
+    "confirmReceived": "Confirmo que recibí los {{amount}} de compensación en efectivo.",
+    "payerHint": "Recordá entregar los {{amount}} acordados: la otra parte debe confirmarlo para cerrar el trato.",
+    "settled": "Compensación en efectivo confirmada"
+  },
+  "pointsEarned": "Ganaste {{points}} eco-puntos con este trato.",
+  "pointsPending": "Tus eco-puntos de este trato se están acreditando.",
+  "acceptedBanner": "¡Solicitud aceptada!",
+  "acceptedHint": "Ponete de acuerdo con la otra persona para la entrega y confirmá cuando recibas el producto.",
+  "contact": "Llamar al {{phone}}",
+  "timeLeft": "Quedan {{time}}",
+  "overdue": "Plazo vencido",
+  "photoLabel": "Foto del producto recibido (obligatoria)",
+  "photoRequiredHint": "Adjuntá una foto para poder confirmar la recepción.",
+  "uploadPhoto": "Subir foto del producto",
+  "changePhoto": "Cambiar foto",
+  "evidence": {
+    "buyer": "Foto del comprador",
+    "seller": "Foto del vendedor"
+  },
+  "awaitingOther": "Confirmaste — esperando a la otra parte.",
+  "rejectPrompt": "¿Por qué rechazás la entrega? (ej.: el producto no está como se mostró)",
+  "actions": {
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "cancel": "Cancelar",
+    "confirmReceipt": "Confirmar recepción",
+    "confirmHandover": "Confirmar entrega y pago",
+    "reject": "Rechazar entrega"
+  },
+  "status": {
+    "PROPOSED": "Pendiente",
+    "ACCEPTED": "Aceptado",
+    "COMPLETED": "Completado",
+    "DISPUTED": "En disputa",
+    "EXPIRED": "Expirado",
+    "CANCELLED": "Cancelado",
+    "DECLINED": "Rechazado"
+  }
+}

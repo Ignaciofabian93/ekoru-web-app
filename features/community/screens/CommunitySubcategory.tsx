@@ -4,6 +4,7 @@ import { DictionaryProvider } from "@/i18n/context";
 import { getCommunityDictionary, NAMESPACE } from "../i18n";
 import { CommunitySubcategoryContent } from "../ui/CommunitySubcategoryContent";
 import { PageLayout } from "@/components/Layout";
+import { apiLanguage } from "@/i18n/locale";
 
 export async function CommunitySubcategory({
   lang,
@@ -15,7 +16,7 @@ export async function CommunitySubcategory({
   slug: string;
 }) {
   const dict = await getCommunityDictionary(lang);
-  const language = lang.toUpperCase() as "ES" | "EN" | "FR";
+  const language = apiLanguage(lang);
 
   return (
     <DictionaryProvider dictionary={{ [NAMESPACE]: dict }}>

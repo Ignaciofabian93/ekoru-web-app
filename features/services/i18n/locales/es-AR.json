@@ -1,0 +1,50 @@
+{
+  "page": {
+    "title": "Servicios",
+    "subtitle": "Encontrá proveedores de confianza para todo lo que necesitás, de forma sostenible",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Descubrí servicios en {{name}}"
+  },
+  "breadcrumbs": {
+    "services": "Servicios"
+  },
+  "sections": {
+    "categories": "Categorías",
+    "allCategories": "Todas las categorías",
+    "services": "Todos los servicios",
+    "servicesIn": "Servicios en {{name}}",
+    "providers": "Proveedores",
+    "providersIn": "Proveedores en {{name}}",
+    "unnamedProvider": "Proveedor",
+    "serviceCount": "{{count}} servicio",
+    "serviceCountPlural": "{{count}} servicios"
+  },
+  "scroll": {
+    "previous": "Desplazar a la izquierda",
+    "next": "Desplazar a la derecha"
+  },
+  "category": {
+    "explore": "Explorar",
+    "subcategories": "Subcategorías"
+  },
+  "detail": {
+    "backToList": "Servicios",
+    "subcategoriesTitle": "Subcategorías",
+    "noSubcategories": "Todavía no hay subcategorías en esta categoría",
+    "servicesTitle": "Servicios",
+    "noServices": "Todavía no hay servicios",
+    "noServicesHint": "Volvé pronto: nuevos proveedores se unen constantemente",
+    "notFound": "No encontrado",
+    "notFoundHint": "Es posible que esta página se haya movido o eliminado"
+  },
+  "card": {
+    "bookNow": "Reservar",
+    "verified": "Verificado",
+    "priceFrom": "Desde",
+    "reviews": "reseñas"
+  },
+  "results": {
+    "empty": "Todavía no hay categorías disponibles",
+    "emptyHint": "Volvé pronto para descubrir nuevos servicios"
+  }
+}

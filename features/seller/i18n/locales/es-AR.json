@@ -1,0 +1,110 @@
+{
+  "page": {
+    "loading": "Cargando vendedor…",
+    "notFound": "Vendedor no encontrado",
+    "notFoundHint": "Este perfil de vendedor no está disponible por el momento.",
+    "error": "No se pudo cargar este vendedor",
+    "errorHint": "Revisá tu conexión e intentalo nuevamente.",
+    "authRequired": "Iniciá sesión para ver este vendedor",
+    "authRequiredHint": "Los perfiles de vendedores solo están visibles para miembros. Iniciá sesión o creá una cuenta gratis para ver sus publicaciones.",
+    "signIn": "Iniciar sesión",
+    "createAccount": "Crear cuenta"
+  },
+  "breadcrumbs": {
+    "marketplace": "Marketplace",
+    "seller": "Vendedor"
+  },
+  "hero": {
+    "memberSince": "Miembro desde {{date}}",
+    "verified": "Vendedor verificado",
+    "share": "Compartir perfil",
+    "shareCopied": "Enlace copiado",
+    "follow": "Seguir",
+    "following": "Siguiendo",
+    "message": "Mensaje",
+    "noLocation": "Ubicación no informada",
+    "verifiedProvider": "Proveedor verificado"
+  },
+  "stats": {
+    "products": "Publicaciones",
+    "categories": "Categorías",
+    "memberFor": "Miembro hace"
+  },
+  "memberFor": {
+    "days": "{{count}} día",
+    "daysPlural": "{{count}} días",
+    "months": "{{count}} mes",
+    "monthsPlural": "{{count}} meses",
+    "years": "{{count}} año",
+    "yearsPlural": "{{count}} años"
+  },
+  "about": {
+    "title": "Acerca de",
+    "empty": "Este vendedor todavía no ha agregado una biografía."
+  },
+  "details": {
+    "title": "Detalles del vendedor",
+    "sellerType": "Tipo de cuenta",
+    "businessType": "Tipo de negocio",
+    "location": "Ubicación",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "website": "Sitio web",
+    "socials": "Encontralo en"
+  },
+  "sellerTypes": {
+    "PERSON": "Persona",
+    "STARTUP": "Emprendimiento",
+    "COMPANY": "Empresa"
+  },
+  "businessTypes": {
+    "RETAIL": "Retail",
+    "SERVICES": "Servicios",
+    "MIXED": "Mixto"
+  },
+  "catalog": {
+    "title": "Publicaciones",
+    "subtitle": "Productos organizados por categoría",
+    "all": "Todos",
+    "empty": "Este vendedor no tiene publicaciones por ahora.",
+    "emptyHint": "Volvé más tarde para ver nuevos productos.",
+    "loading": "Cargando productos…",
+    "categoryCount": "{{count}} producto",
+    "categoryCountPlural": "{{count}} productos",
+    "uncategorized": "Otros"
+  },
+  "storeCatalog": {
+    "title": "Productos",
+    "subtitle": "Explorá el catálogo de esta tienda",
+    "empty": "Esta tienda todavía no tiene productos.",
+    "emptyHint": "Volvé más tarde para ver nuevos productos."
+  },
+  "businessInfo": {
+    "policiesTitle": "Comprar en esta tienda",
+    "shipping": "Envíos",
+    "returns": "Devoluciones",
+    "serviceTitle": "Servicios",
+    "serviceArea": "Área de servicio",
+    "travelRadius": "Radio de desplazamiento",
+    "travelRadiusValue": "{{km}} km",
+    "experience": "Experiencia",
+    "experienceValue": "{{years}} años",
+    "certifications": "Certificaciones",
+    "hoursTitle": "Horario de atención",
+    "closed": "Cerrado"
+  },
+  "card": {
+    "addToCart": "Agregar al carrito",
+    "added": "¡Agregado!",
+    "view": "Ver producto",
+    "noImage": "Sin imagen"
+  },
+  "serviceCatalog": {
+    "title": "Servicios",
+    "subtitle": "Lo que ofrece este proveedor",
+    "stat": "Servicios",
+    "empty": "Este proveedor todavía no tiene servicios publicados.",
+    "emptyHint": "Volvé más tarde para ver nuevos servicios."
+  }
+}

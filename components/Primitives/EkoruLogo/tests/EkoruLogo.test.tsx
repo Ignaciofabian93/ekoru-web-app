@@ -5,7 +5,7 @@ import { axe } from "@/test/axe";
 import { EkoruLogo } from "../EkoruLogo";
 
 vi.mock("@/hooks/useLanguage", () => ({
-  useLanguage: () => ["es", vi.fn()],
+  useLanguage: () => ["es-CL", vi.fn()],
 }));
 
 // jsdom loads no CSS, so these assert the Tailwind classes, not computed styles.
@@ -26,7 +26,7 @@ describe("EkoruLogo", () => {
       render(<EkoruLogo label="Go to home" />);
 
       const link = screen.getByRole("link", { name: "Go to home" });
-      expect(link).toHaveAttribute("href", "/es");
+      expect(link).toHaveAttribute("href", "/es-CL");
       expect(link).toContainElement(getLogo());
     });
 

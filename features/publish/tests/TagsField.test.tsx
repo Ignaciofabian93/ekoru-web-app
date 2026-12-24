@@ -1,7 +1,7 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
-import en from "../i18n/locales/en.json";
+import en from "../i18n/locales/en-US.json";
 import { NAMESPACE } from "../i18n";
 import { TagsField } from "../ui/fields/TagsField";
 

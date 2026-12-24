@@ -1,12 +1,12 @@
 "use client";
 import { useQuery } from "@apollo/client/react";
 import { SEARCH } from "@/graphql/search/queries";
-import type { Language } from "@/graphql/enums/enums";
+import type { ApiLanguage as Language } from "@/i18n/locale";
 import type { SearchFilters, SearchResponse } from "../types";
 
 interface Params {
   query: string;
-  /** GraphQL Language enum value (ES | EN | FR) — the user's selected locale. */
+  /** GraphQL Language enum value for the route locale (see `apiLanguage`). */
   language: Language;
   /** ISO country code (e.g. "CL", "CA") — the user's selected market. */
   country: string;

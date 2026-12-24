@@ -1,0 +1,140 @@
+{
+  "page": {
+    "title": "Comunidade",
+    "subtitle": "Conecte-se, compartilhe e cresça com pessoas que constroem um mundo mais sustentável",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Explore temas e conversas sobre {{name}}"
+  },
+  "breadcrumbs": {
+    "community": "Comunidade"
+  },
+  "sections": {
+    "categories": "Categorias",
+    "allCategories": "Todas as categorias",
+    "browse": "Explore por categoria",
+    "eventCount": "{{count}} evento",
+    "eventCountPlural": "{{count}} eventos",
+    "eventCountNone": "Sem eventos"
+  },
+  "scroll": {
+    "previous": "Rolar para a esquerda",
+    "next": "Rolar para a direita"
+  },
+  "category": {
+    "explore": "Explorar",
+    "topicOne": "1 tema",
+    "topicOther": "{{count}} temas",
+    "moreTopics": "+{{count}} mais"
+  },
+  "detail": {
+    "backToList": "Comunidade",
+    "subcategoriesTitle": "Temas",
+    "noSubcategories": "Ainda não há temas nesta categoria",
+    "postsTitle": "Publicações",
+    "noPosts": "Ainda não há publicações",
+    "noPostsHint": "Seja o primeiro a iniciar uma conversa aqui",
+    "notFound": "Não encontrado",
+    "notFoundHint": "É possível que esta página tenha sido movida ou removida"
+  },
+  "results": {
+    "empty": "Ainda não há categorias disponíveis",
+    "emptyHint": "Volte em breve para descobrir novos conteúdos",
+    "loading": "Carregando categorias..."
+  },
+  "feedback": {
+    "loadError": "Não foi possível carregar a comunidade"
+  },
+  "events": {
+    "title": "Eventos e oficinas",
+    "subtitle": "Organizados por empresas da Ekoru. Reserve sua vaga — é grátis.",
+    "empty": "Não há eventos próximos por enquanto. Volte em breve.",
+    "places": "Restam {{left}} de {{total}} vagas",
+    "unlimited": "{{count}} pessoas vão participar",
+    "reserve": "Reservar vaga",
+    "full": "Vagas esgotadas",
+    "youAreIn": "Sua vaga está reservada",
+    "cancel": "Cancelar minha vaga",
+    "reserveIntro": "O organizador precisa de um nome e um e-mail para receber você.",
+    "registered": "Sua vaga foi reservada.",
+    "cancelled": "Liberamos sua vaga.",
+    "created": "Seu evento foi publicado.",
+    "form": {
+      "name": "Nome completo",
+      "email": "E-mail",
+      "confirm": "Confirmar reserva"
+    },
+    "create": {
+      "open": "Publicar evento",
+      "title": "Publicar um evento",
+      "name": "Nome do evento",
+      "description": "Sobre o que é?",
+      "startDate": "Data de início",
+      "endDate": "Data de término (opcional)",
+      "capacity": "Vagas (opcional)",
+      "cover": "URL da imagem de capa (opcional)",
+      "hint": "Deixe as vagas em branco se o evento não tiver limite.",
+      "submit": "Publicar",
+      "category": "Categoria",
+      "subcategory": "Tipo de evento"
+    },
+    "errors": {
+      "register": "Não conseguimos reservar sua vaga. Tente novamente.",
+      "cancel": "Não conseguimos cancelar sua vaga.",
+      "create": "Não conseguimos publicar o evento.",
+      "incomplete": "Adicione um nome e descreva o evento.",
+      "cancelEvent": "Não conseguimos cancelar o evento.",
+      "report": "Não conseguimos enviar a denúncia.",
+      "attendance": "Não conseguimos salvar a presença."
+    },
+    "location": {
+      "mode": "Formato",
+      "modes": {
+        "IN_PERSON": "Presencial",
+        "ONLINE": "On-line",
+        "HYBRID": "Híbrido"
+      },
+      "region": "Estado",
+      "city": "Cidade",
+      "county": "Bairro",
+      "address": "Endereço",
+      "addressPlaceholder": "Rua, número e referências",
+      "onlineUrl": "Link para participar",
+      "join": "Participar on-line",
+      "online": "On-line"
+    },
+    "organizer": {
+      "cancel": "Cancelar evento",
+      "cancelTitle": "Cancelar o evento",
+      "cancelIntro": "Avisaremos por e-mail as {{count}} pessoas inscritas em «{{title}}». O evento deixará de aparecer na comunidade.",
+      "cancelReason": "Motivo (opcional, incluído no aviso)",
+      "cancelConfirm": "Cancelar e avisar",
+      "cancelled": "Cancelamos o evento e avisamos os inscritos.",
+      "attendance": "Registrar presença",
+      "attendanceTitle": "Presença",
+      "attendanceIntro": "Marque quem participou de «{{title}}». Cada pessoa confirmada com conta na Ekoru ganha eco-pontos, e você também, como organizador.",
+      "attendanceLoading": "Carregando inscritos…",
+      "attendanceEmpty": "Ninguém se inscreveu neste evento.",
+      "attendanceCount": "{{confirmed}} de {{total}} confirmados",
+      "guestNoPoints": "sem conta, não soma pontos",
+      "attendedLabel": "{{name}} participou",
+      "showMine": "Meus eventos",
+      "showAll": "Todos os eventos"
+    },
+    "report": {
+      "open": "Denunciar",
+      "title": "Denunciar evento",
+      "intro": "Conte o que está acontecendo com «{{title}}». A equipe da Ekoru vai analisar.",
+      "reason": "Motivo",
+      "details": "Detalhes (opcional)",
+      "submit": "Enviar denúncia",
+      "sent": "Obrigado, vamos analisar o evento.",
+      "reasons": {
+        "SPAM": "Spam ou publicidade",
+        "SCAM": "Possível golpe",
+        "INAPPROPRIATE": "Conteúdo impróprio",
+        "MISLEADING": "Informação falsa ou enganosa",
+        "OTHER": "Outro"
+      }
+    }
+  }
+}

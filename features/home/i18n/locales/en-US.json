@@ -1,0 +1,157 @@
+{
+  "hero": {
+    "slides": {
+      "marketplace": {
+        "label": "Marketplace",
+        "title": "Shop sustainably",
+        "subtitle": "Discover pre-loved products that care for the planet",
+        "cta": "Explore now"
+      },
+      "stores": {
+        "label": "Sustainable Stores",
+        "title": "Local, verified commerce",
+        "subtitle": "Shop from sustainable businesses in your community",
+        "cta": "Find stores"
+      },
+      "services": {
+        "label": "Services",
+        "title": "Repair your belongings",
+        "subtitle": "Give a longer life to the things you use every day",
+        "cta": "Find services"
+      },
+      "recycle": {
+        "label": "Recycle",
+        "title": "Know your recycling points",
+        "subtitle": "Check the map and find nearby places to recycle",
+        "cta": "View map"
+      },
+      "community": {
+        "label": "Community",
+        "title": "Let's all be a little more sustainable",
+        "subtitle": "Events, talks, tutorials and more",
+        "cta": "Learn more"
+      },
+      "blog": {
+        "label": "Blog",
+        "title": "Insights and shared experiences",
+        "subtitle": "We help each other by sharing tips and advice",
+        "cta": "Browse topics"
+      }
+    }
+  },
+  "nearby": {
+    "title": "Near you",
+    "subtitle": "What's within {{radius}} km of {{county}}.",
+    "refresh": "Update location",
+    "radiusLabel": "Distance",
+    "radiusOption": "{{km}} km",
+    "prompt": {
+      "title": "Discover what's near you",
+      "text": "Share your location to see products, stores and services in your area.",
+      "useLocation": "Use my location"
+    },
+    "rails": {
+      "marketplaceSale": "Second-hand for sale",
+      "marketplaceExchange": "Open to swaps",
+      "stores": "Stores",
+      "storeProducts": "Store products",
+      "services": "Services"
+    },
+    "railEmpty": "Nothing within {{radius}} km yet.",
+    "empty": {
+      "title": "Nothing within {{radius}} km of {{county}} yet",
+      "text": "Try a larger distance to see more.",
+      "textAtMax": "Check back soon: new products, stores and services join every day.",
+      "widen": "Widen to {{radius}} km"
+    },
+    "error": "We couldn't load what's near you. Please try again later."
+  },
+  "stats": {
+    "title": "This is already happening",
+    "subtitle": "An active community changing the way we consume.",
+    "caption": "Products, stores, and services already part of the circular economy.",
+    "items": {
+      "activeUsers": "Active Users",
+      "productsListed": "Products Listed",
+      "ecoStores": "Eco Stores",
+      "ecoServices": "Eco Services",
+      "activeInitiatives": "Active Initiatives"
+    }
+  },
+  "stores": {
+    "title": "Eco Stores",
+    "subtitle": "Verified sustainable shops",
+    "seeAll": "See all",
+    "noStores": "No stores available",
+    "seeStore": "See store",
+    "verified": "Verified"
+  },
+  "storeProducts": {
+    "title": "Sustainable Products",
+    "subtitle": "Sustainable, quality items",
+    "seeAll": "See all",
+    "addToCart": "Add to cart",
+    "outOfStock": "Out of stock",
+    "noProducts": "No products available"
+  },
+  "services": {
+    "title": "Eco Services",
+    "subtitle": "Repair, rent & swap providers",
+    "seeAll": "See all",
+    "noServices": "No services available"
+  },
+  "marketplace": {
+    "exchange": {
+      "title": "Ready to Swap",
+      "subtitle": "Trade items and give them a second life",
+      "empty": "No items are open to a swap right now."
+    },
+    "forSale": {
+      "title": "Second-hand Finds",
+      "subtitle": "Pre-loved items listed for sale near you",
+      "empty": "No second-hand items are listed for sale right now."
+    },
+    "seeAll": "See all"
+  },
+  "blog": {
+    "title": "From the blog",
+    "subtitle": "Topics to learn, share and live more sustainably",
+    "seeAll": "See all",
+    "explore": "Read articles",
+    "noTopics": "No topics available",
+    "scrollPrevious": "Scroll left",
+    "scrollNext": "Scroll right"
+  },
+  "adSections": {
+    "marketplace": {
+      "title": "Join the circular economy",
+      "description": "Buy, sell and swap sustainably and responsibly.",
+      "cta": "Explore now"
+    },
+    "stores": {
+      "title": "Meet the local makers",
+      "description": "Support the artisans and entrepreneurs in your community.",
+      "cta": "See stores"
+    },
+    "services": {
+      "title": "Repair and reuse",
+      "description": "Give your things a second life with repair and recycling services.",
+      "cta": "See services"
+    },
+    "community": {
+      "title": "Swap and share",
+      "description": "Take part in the collaborative economy and reduce waste.",
+      "cta": "See swaps"
+    },
+    "blog": {
+      "title": "Ideas worth sharing",
+      "description": "Practical guides and tips for a more sustainable everyday life.",
+      "cta": "Read the blog"
+    },
+    "recycle": {
+      "title": "Where can you recycle nearby?",
+      "description": "Find the recycling points around you on the map, and which materials each one takes.",
+      "cta": "View recycling map"
+    }
+  }
+}

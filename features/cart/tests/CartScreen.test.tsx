@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { DictionaryProvider } from "@/i18n/context";
 import useCartStore, { type CartItem } from "@/store/useCartStore";
 import { axe } from "@/test/axe";
-import es from "../i18n/locales/es.json";
+import es from "../i18n/locales/es-CL.json";
 import { NAMESPACE } from "../i18n";
 import { CartScreen } from "../ui/CartScreen";
 
@@ -36,7 +36,7 @@ function renderCart(items: CartItem[]) {
   useCartStore.setState({ items, isHydrated: true });
   return render(
     <DictionaryProvider dictionary={{ [NAMESPACE]: es }}>
-      <CartScreen lang="es" />
+      <CartScreen lang="es-CL" />
     </DictionaryProvider>,
   );
 }
@@ -59,8 +59,8 @@ describe("CartScreen", () => {
 
     const payLinks = screen.getAllByRole("link", { name: /^Pagar/ });
     expect(payLinks.map((a) => a.getAttribute("href"))).toEqual([
-      "/es/cart/checkout?g=store%3As1",
-      "/es/cart/checkout?g=store%3As2",
+      "/es-CL/cart/checkout?g=store%3As1",
+      "/es-CL/cart/checkout?g=store%3As2",
     ]);
 
     const greda = within(sellerBlock("Greda Viva"));
@@ -70,7 +70,7 @@ describe("CartScreen", () => {
     expect(greda.getByText("Se elige en el pago")).toBeInTheDocument();
     expect(greda.getByRole("link", { name: "Ver tienda" })).toHaveAttribute(
       "href",
-      "/es/seller/s1",
+      "/es-CL/seller/s1",
     );
   });
 

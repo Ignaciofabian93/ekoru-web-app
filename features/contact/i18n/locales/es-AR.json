@@ -1,0 +1,51 @@
+{
+  "page": {
+    "title": "Hablemos como comunidad",
+    "subtitle": "Para ideas que suman, preguntas que inspiran o mensajes que quieren ser escuchados. Completá tus datos y prometemos responderte con atención, cariño y circularidad."
+  },
+  "info": {
+    "response": "Respondemos en 24-48 horas",
+    "privacy": "Tu información está segura con nosotros",
+    "community": "Unite a la comunidad circular"
+  },
+  "form": {
+    "name": "¿Cuál es tu nombre?",
+    "namePlaceholder": "Ingresá tu nombre",
+    "email": "¿Dónde podemos contestarte?",
+    "emailPlaceholder": "ejemplo@correo.com",
+    "subject": "Asunto",
+    "subjectPlaceholder": "Seleccioná un asunto",
+    "message": "Contanos, lo que escribas lo leemos con ganas",
+    "messagePlaceholder": "¿En qué podemos ayudarte?",
+    "submit": "Enviar mensaje",
+    "sending": "Enviando...",
+    "sendAnother": "Enviar otro mensaje",
+    "footer": "Gracias por compartir. Esto también es circular."
+  },
+  "subjects": {
+    "platformIssues": "Problemas con la plataforma",
+    "accountProblems": "Problemas con la cuenta",
+    "paymentBilling": "Pagos y facturación",
+    "productInquiry": "Consulta sobre un producto",
+    "feedback": "Comentarios y sugerencias",
+    "other": "Otro"
+  },
+  "feedback": {
+    "nameError": "Por favor ingresá tu nombre",
+    "emailError": "Por favor ingresá un correo electrónico válido",
+    "subjectError": "Por favor seleccioná un asunto",
+    "messageError": "Tu mensaje debe tener al menos 10 caracteres",
+    "fieldsRequired": "Por favor completá todos los campos requeridos",
+    "success": "Tu mensaje ha sido enviado. Te responderemos pronto.",
+    "successTitle": "¡Mensaje enviado!",
+    "successDescription": "Gracias por contactarnos. Te responderemos pronto.",
+    "error": "Algo salió mal. Por favor intentá de nuevo."
+  },
+  "a11y": {
+    "formLabel": "Formulario de contacto",
+    "infoListLabel": "Por qué contactarnos",
+    "successAnnouncement": "Mensaje enviado con éxito. Nos pondremos en contacto pronto.",
+    "validationError": "Por favor corregí los errores en el formulario antes de enviar."
+  },
+  "noResults": "No se encontraron resultados"
+}

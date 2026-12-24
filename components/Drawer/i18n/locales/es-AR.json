@@ -1,0 +1,39 @@
+{
+  "header": "Menú",
+  "sections": {
+    "account": "Cuenta",
+    "explore": "Explorar",
+    "support": "Soporte",
+    "empty": "Todavía no hay nada disponible"
+  },
+  "home": "Inicio",
+  "marketplace": "Marketplace",
+  "stores": "Tiendas",
+  "services": "Servicios",
+  "community": "Comunidad",
+  "blog": "Blog",
+  "upload": "Publicar",
+  "help": "Ayuda",
+  "contact": "Contacto",
+  "termsAndConditions": "Términos y Condiciones",
+  "aboutEKORU": "Sobre EKORU",
+  "profile": "Perfil",
+  "settings": "Configuración",
+  "orders": "Compras",
+  "sales": "Ventas",
+  "environmentalImpact": "Impacto Ambiental",
+  "comingSoon": "Próximamente",
+  "logOut": "Cerrar Sesión",
+  "logIn": "Iniciar Sesión",
+  "a11y": {
+    "close": "Cerrar el menú"
+  },
+  "sellerType": {
+    "PERSON": "Cuenta Personal",
+    "STARTUP": "Startup",
+    "COMPANY": "Empresa"
+  },
+  "notifications": "Notificaciones",
+  "deals": "Mis tratos",
+  "messages": "Mensajes"
+}

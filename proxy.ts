@@ -1,12 +1,17 @@
 import { NextResponse, type NextRequest } from "next/server";
 import {
   COUNTRY_COOKIE,
-  DEFAULT_LANGUAGE,
   hasCountry,
+  hasLocale,
   LANGUAGE_COOKIE,
-  SUPPORTED_LANGUAGES,
+  type SupportedLanguage,
 } from "@/constants/settings";
-import { getLanguagesForCountry } from "@/constants/language-data";
+import {
+  languageOf,
+  negotiateLocale,
+  parseAcceptLanguage,
+  resolveLocale,
+} from "@/i18n/locale";
 import { FEATURES } from "@/constants/features";
 import { COOKIE_MAX_AGE_SECONDS, SESSION_COOKIES } from "@/utils/cookies";
 
@@ -36,7 +41,12 @@ const PROTECTED_PATTERNS: RegExp[] = [
   /^\/publish(\/|$)/,
 ];
 
-const SUPPORTED = SUPPORTED_LANGUAGES as readonly string[];
+/**
+ * A leading segment that is a language tag but not a shipped locale as
+ * written: a link from before locales carried a region (`/es/...`), the wrong
+ * case (`/es-cl/...`), or a variant we don't ship (`/es-MX/...`).
+ */
+const LANGUAGE_TAG_SEGMENT = /^[a-z]{2}([-_][a-z]{2})?$/i;
 
 /**
  * Headers carrying the visitor's ISO country, in priority order. Which one (if
@@ -96,64 +106,75 @@ function seedCountry(
   return response;
 }
 
-/** Base language codes from Accept-Language, most preferred first. */
-function getAcceptedLanguages(request: NextRequest): string[] {
-  return (request.headers.get("Accept-Language") ?? "")
-    .split(",")
-    .map((part) => {
-      const [tag, ...params] = part.split(";");
-      const quality = Number(
-        params.find((p) => p.trim().startsWith("q="))?.split("=")[1] ?? 1,
-      );
-      return {
-        code: tag.split("-")[0].trim().toLowerCase(),
-        quality: Number.isNaN(quality) ? 0 : quality,
-      };
-    })
-    .filter((entry) => entry.code && entry.code !== "*")
-    .sort((a, b) => b.quality - a.quality)
-    .map((entry) => entry.code);
+/** The locale the visitor saved, read leniently: cookies set before locales carried a region hold a bare language (`es`). */
+function getSavedLocale(
+  request: NextRequest,
+  country: string | null,
+): SupportedLanguage | null {
+  return resolveLocale(request.cookies.get(LANGUAGE_COOKIE)?.value ?? "", country);
 }
 
-function getLocale(request: NextRequest, country: string | null): string {
+function getLocale(request: NextRequest, country: string | null): SupportedLanguage {
   // An explicit choice always wins over anything we infer.
-  const cookieLang = request.cookies.get(LANGUAGE_COOKIE)?.value ?? "";
-  if (SUPPORTED.includes(cookieLang)) return cookieLang;
+  const saved = getSavedLocale(request, country);
+  if (saved) return saved;
 
-  const accepted = getAcceptedLanguages(request);
+  // The browser's own preference decides the language; where the visitor is
+  // only picks the variant when the browser doesn't (`es` in Argentina is
+  // `es-AR`), and the language when it names nothing we ship.
+  return negotiateLocale(
+    parseAcceptLanguage(request.headers.get("Accept-Language")),
+    country,
+  );
+}
 
-  // With a known origin, only languages consistent with that market are on the
-  // table (US → en/es, CA → en/fr, CL → es). The browser preference picks among
-  // them, so a Spanish speaker visiting from the US still lands on `es` while
-  // everyone else there gets `en`.
-  if (country) {
-    const allowed = getLanguagesForCountry(country) as readonly string[];
-    return (
-      accepted.find((code) => allowed.includes(code)) ?? allowed[0] ?? DEFAULT_LANGUAGE
-    );
-  }
+/**
+ * The locale an outdated prefix stands for, or `null` when the segment isn't a
+ * language we ship. The prefix keeps its language; for the region, a saved
+ * choice in that language wins (`/es/...` with `es-AR` saved stays Argentine).
+ */
+function getLocaleForPrefix(
+  request: NextRequest,
+  segment: string,
+  country: string | null,
+): SupportedLanguage | null {
+  if (!LANGUAGE_TAG_SEGMENT.test(segment)) return null;
+  const resolved = resolveLocale(segment, country);
+  if (!resolved) return null;
+  if (resolved.toLowerCase() === segment.replace("_", "-").toLowerCase()) return resolved;
 
-  return accepted.find((code) => SUPPORTED.includes(code)) ?? DEFAULT_LANGUAGE;
+  const saved = getSavedLocale(request, country);
+  return saved && languageOf(saved) === languageOf(resolved) ? saved : resolved;
+}
+
+/** Redirect headers: the target depends on who's asking, so an edge cache must not replay it for the next visitor. */
+function varyByVisitor(response: NextResponse): NextResponse {
+  response.headers.set("Vary", "Cookie, Accept-Language, CF-IPCountry");
+  return response;
 }
 
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
   // Resolved once and threaded through: every branch seeds the market cookie,
-  // since plenty of visitors land straight on `/en/...` from search or a shared
+  // since plenty of visitors land straight on `/en-US/...` from search or a shared
   // link and never pass through the redirect below.
   const country = getCountry(request);
 
   const segments = pathname.split("/");
   const maybeLang = segments[1] ?? "";
-  const hasLangPrefix = SUPPORTED.includes(maybeLang);
+  const hasLangPrefix = hasLocale(maybeLang);
 
   if (!hasLangPrefix) {
-    const locale = getLocale(request, country);
-    request.nextUrl.pathname = `/${locale}${pathname}`;
-    const redirect = NextResponse.redirect(request.nextUrl);
-    // This redirect now depends on the visitor, so an edge cache must never
-    // replay one country's `/en` hop for the next country's request.
-    redirect.headers.set("Vary", "Cookie, Accept-Language, CF-IPCountry");
+    // An outdated prefix is swapped rather than prefixed, so old links and
+    // bookmarks still open the page they point at (`/es/stores` → `/es-CL/stores`).
+    const replacement = getLocaleForPrefix(request, maybeLang, country);
+    if (replacement) {
+      segments[1] = replacement;
+      request.nextUrl.pathname = segments.join("/");
+    } else {
+      request.nextUrl.pathname = `/${getLocale(request, country)}${pathname}`;
+    }
+    const redirect = varyByVisitor(NextResponse.redirect(request.nextUrl));
     return seedCountry(request, redirect, country);
   }
 

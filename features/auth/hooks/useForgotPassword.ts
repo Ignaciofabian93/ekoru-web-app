@@ -3,11 +3,12 @@ import { useMutation } from "@apollo/client/react";
 import { useParams } from "next/navigation";
 import { useState } from "react";
 
-import { DEFAULT_LANGUAGE, type SupportedLanguage } from "@/constants/settings";
+import { type SupportedLanguage } from "@/constants/settings";
 import { REQUEST_PASSWORD_RESET } from "@/graphql/auth/profile";
 import { useTranslation } from "@/i18n/context";
 import { useToast } from "@/hooks/useToast";
 import { isValidEmail } from "@/utils/inputValidations";
+import { apiLanguage } from "@/i18n/locale";
 
 /**
  * Step one of account recovery: ask for the reset link.
@@ -37,7 +38,7 @@ export function useForgotPassword() {
       await requestReset({
         variables: {
           email: address,
-          language: (params.lang ?? DEFAULT_LANGUAGE).toUpperCase(),
+          language: apiLanguage(params.lang),
         },
       });
       setSent(true);

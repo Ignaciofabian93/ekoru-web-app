@@ -1,0 +1,154 @@
+{
+  "page": {
+    "loading": "Cargando producto…",
+    "notFound": "Producto no encontrado",
+    "notFoundHint": "Es posible que este producto haya sido eliminado o ya no esté disponible.",
+    "error": "No se pudo cargar este producto",
+    "errorHint": "Revisá tu conexión e intentalo nuevamente."
+  },
+  "breadcrumbs": {
+    "marketplace": "Marketplace",
+    "product": "Producto"
+  },
+  "gallery": {
+    "noImage": "Sin imagen disponible",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "goToImage": "Ir a la imagen {{index}}",
+    "imageAlt": "{{name}} – imagen {{index}} de {{total}}",
+    "thumbnailAlt": "Miniatura {{index}}"
+  },
+  "actions": {
+    "addToCart": "Agregar al carrito",
+    "added": "Agregado al carrito",
+    "buyNow": "Comprar ahora",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "share": "Compartir",
+    "viewCart": "Ver carrito",
+    "contactSeller": "Contactar al vendedor",
+    "viewSeller": "Ver vendedor",
+    "viewAll": "Ver todos",
+    "ownListing": "Esta es tu publicación — no podés comprar tus propios productos.",
+    "requestToBuy": "Solicitar compra",
+    "requesting": "Enviando…",
+    "requested": "Solicitud enviada",
+    "loginToBuy": "Iniciá sesión para comprar",
+    "loginToExchange": "Iniciá sesión para intercambiar",
+    "viewDeals": "Ver mis tratos",
+    "cashHint": "Pago en efectivo, en persona. Coordinás la entrega y confirman ambos."
+  },
+  "summary": {
+    "by": "por",
+    "views": "{{count}} visualización",
+    "viewsPlural": "{{count}} visualizaciones",
+    "noBrand": "Sin marca",
+    "exchangeable": "Intercambiable"
+  },
+  "trust": {
+    "inPersonPayment": "Pago en persona",
+    "inPersonPaymentHint": "Acordás el monto y pagás directamente al vendedor en la entrega",
+    "meetup": "Entrega coordinada",
+    "meetupHint": "Definan juntos día, hora y un lugar público para encontrarse",
+    "inspect": "Revisá antes de pagar",
+    "inspectHint": "Comprobá el estado del producto antes de cerrar el trato"
+  },
+  "description": {
+    "title": "Descripción",
+    "empty": "El vendedor no ha agregado una descripción para este producto."
+  },
+  "details": {
+    "title": "Detalles del producto",
+    "brand": "Marca",
+    "color": "Color",
+    "condition": "Condición",
+    "conditionDescription": "Notas de la condición",
+    "category": "Categoría",
+    "exchangeable": "Intercambiable",
+    "yes": "Sí",
+    "no": "No",
+    "interests": "Intereses",
+    "publishedOn": "Publicado el"
+  },
+  "impact": {
+    "title": "Impacto ambiental",
+    "subtitle": "Al darle una segunda vida a este producto ahorrás",
+    "co2": "CO₂ ahorrado",
+    "water": "Agua ahorrada",
+    "materials": "Desglose por material",
+    "kg": "kg",
+    "liters": "L"
+  },
+  "badges": {
+    "POPULAR": "Popular",
+    "DISCOUNTED": "Con descuento",
+    "WOMAN_OWNED": "Mujer emprendedora",
+    "BEST_SELLER": "Más vendido",
+    "TOP_RATED": "Mejor valorado",
+    "COMMUNITY_FAVORITE": "Favorito de la comunidad",
+    "LIMITED_TIME_OFFER": "Oferta por tiempo limitado",
+    "FLASH_SALE": "Oferta flash",
+    "BEST_VALUE": "Mejor precio",
+    "HANDMADE": "Hecho a mano",
+    "SUSTAINABLE": "Sustentable",
+    "SUPPORTS_CAUSE": "Apoya una causa",
+    "FAMILY_BUSINESS": "Negocio familiar",
+    "CHARITY_SUPPORT": "Apoyo a la caridad",
+    "LIMITED_STOCK": "Stock limitado",
+    "SEASONAL": "De temporada",
+    "FREE_SHIPPING": "Envío gratis",
+    "FOR_REPAIR": "Para reparación",
+    "REFURBISHED": "Reacondicionado",
+    "EXCHANGEABLE": "Intercambiable",
+    "LAST_PRICE": "Último precio",
+    "FOR_GIFT": "Ideal para regalo",
+    "OPEN_TO_OFFERS": "Abierto a ofertas",
+    "OPEN_BOX": "Caja abierta",
+    "CRUELTY_FREE": "Libre de crueldad",
+    "DELIVERED_TO_HOME": "Entrega a domicilio"
+  },
+  "seller": {
+    "title": "Sobre el vendedor",
+    "verified": "Verificado",
+    "memberSince": "Miembro desde {{date}}",
+    "location": "Ubicación",
+    "phone": "Teléfono",
+    "noLocation": "Ubicación no informada",
+    "types": {
+      "PERSON": "Persona",
+      "STARTUP": "Emprendimiento",
+      "COMPANY": "Empresa"
+    }
+  },
+  "otherProducts": {
+    "title": "Más productos de este vendedor",
+    "empty": "Este vendedor no tiene otras publicaciones por ahora.",
+    "loading": "Cargando otros productos…"
+  },
+  "exchange": {
+    "title": "Proponer un intercambio",
+    "receive": "Vos recibís",
+    "yourOffer": "Tu oferta",
+    "noProducts": "Todavía no tenés publicaciones activas para ofrecer.",
+    "theirValue": "Su artículo",
+    "yourValue": "Tu artículo",
+    "even": "Intercambio parejo — sin diferencia",
+    "noCompensation": "La diferencia es menor a {{threshold}}: no se requiere compensación en efectivo.",
+    "youAdd": "Agregarías {{amount}} para equilibrarlo",
+    "theyAdd": "Agregarían {{amount}} para equilibrarlo",
+    "notesLabel": "Mensaje (opcional)",
+    "notesPlaceholder": "Agregá una nota para el vendedor…",
+    "notesHint": "El vendedor lo verá en la notificación y en el detalle del trato.",
+    "pointsHint": "Al completar el intercambio, cada uno gana al menos {{points}} eco-puntos, más puntos por el CO₂ y el agua que ahorra el artículo que recibe.",
+    "send": "Enviar propuesta",
+    "sending": "Enviando…",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "done": "Listo",
+    "sent": "Propuesta enviada",
+    "sentHint": "El vendedor será notificado y podrá aceptar o rechazar tu oferta.",
+    "loginRequired": "Iniciá sesión para proponer un intercambio.",
+    "loginCta": "Iniciar sesión",
+    "ownProduct": "Esta es tu propia publicación."
+  }
+}

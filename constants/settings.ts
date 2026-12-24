@@ -1,7 +1,40 @@
-export const SUPPORTED_LANGUAGES = ["es", "en", "fr"] as const;
+/**
+ * UI locales the app ships, as BCP 47 `language-REGION` tags. The `[lang]`
+ * route segment is always one of these, and every dictionary keeps one file per
+ * locale (`locales/es-CL.json`, `locales/es-AR.json`, …) so wording can follow
+ * the country, not just the language: Chile and Argentina both read Spanish,
+ * but not the same Spanish.
+ *
+ * Adding one: append it here and to {@link LOCALE_NAMES}, then give every
+ * `locales/` folder its file. The loaders' `satisfies` checks fail the build on
+ * a missing loader, and `i18n/locales.test.ts` on a missing file or key.
+ */
+export const SUPPORTED_LANGUAGES = [
+  "es-CL",
+  "es-AR",
+  "en-US",
+  "en-CA",
+  "fr-CA",
+  "pt-BR",
+] as const;
 export type SupportedLanguage = (typeof SUPPORTED_LANGUAGES)[number];
 
-export const DEFAULT_LANGUAGE: SupportedLanguage = "es";
+export const DEFAULT_LANGUAGE: SupportedLanguage = "es-CL";
+
+/** The language half of a locale tag: `es` for `es-CL` and `es-AR` alike. */
+export type BaseLanguage = SupportedLanguage extends `${infer L}-${string}` ? L : never;
+
+/**
+ * Where a language lands when nothing says which variant to use: a bare `es`
+ * from the browser, or a region we don't ship yet such as `es-MX`.
+ */
+export const DEFAULT_LOCALE_BY_LANGUAGE: Record<BaseLanguage, SupportedLanguage> = {
+  es: "es-CL",
+  en: "en-US",
+  fr: "fr-CA",
+  pt: "pt-BR",
+};
+
 export const LANGUAGE_STORAGE_KEY = "app_language";
 /** Cookie that persists the user's locale choice so middleware can read it server-side. */
 export const LANGUAGE_COOKIE = "NEXT_LOCALE";
@@ -9,17 +42,19 @@ export const LANGUAGE_COOKIE = "NEXT_LOCALE";
 export const hasLocale = (locale: string): locale is SupportedLanguage =>
   (SUPPORTED_LANGUAGES as readonly string[]).includes(locale);
 
-const ALL_LANGUAGE_NAMES: Record<string, string> = {
-  es: "Español",
-  en: "English",
-  fr: "Français",
-  de: "Deutsch",
-  pt: "Português",
+/** Each locale named in itself, as the language switcher lists it. */
+const LOCALE_NAMES: Record<SupportedLanguage, string> = {
+  "es-CL": "Español (Chile)",
+  "es-AR": "Español (Argentina)",
+  "en-US": "English (US)",
+  "en-CA": "English (Canada)",
+  "fr-CA": "Français (Canada)",
+  "pt-BR": "Português (Brasil)",
 };
 
 export const LANGUAGES_AVAILABLE = SUPPORTED_LANGUAGES.map((code) => ({
   code,
-  name: ALL_LANGUAGE_NAMES[code],
+  name: LOCALE_NAMES[code],
 }));
 
 export const CURRENCIES_SUPPORTED = [

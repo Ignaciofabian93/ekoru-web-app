@@ -1,0 +1,158 @@
+{
+  "page": {
+    "loading": "Cargando servicio…",
+    "notFound": "Servicio no encontrado",
+    "notFoundHint": "Es posible que este servicio haya sido eliminado o ya no esté disponible.",
+    "error": "No se pudo cargar este servicio",
+    "errorHint": "Revisá tu conexión e intentalo nuevamente."
+  },
+  "breadcrumbs": {
+    "services": "Servicios"
+  },
+  "gallery": {
+    "noImage": "Sin imagen disponible",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "goToImage": "Ir a la imagen {{index}}",
+    "imageAlt": "{{name}} — imagen {{index}} de {{total}}",
+    "thumbnailAlt": "Miniatura {{index}}"
+  },
+  "actions": {
+    "viewProvider": "Ver prestador",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "share": "Compartir",
+    "viewAll": "Ver todos",
+    "ownListing": "Este es tu servicio — no podés contratarte a vos mismo.",
+    "book": "Reservar este servicio",
+    "requestQuote": "Pedir presupuesto"
+  },
+  "summary": {
+    "noCategory": "Servicio",
+    "from": "Desde",
+    "perHour": "por hora",
+    "onQuotation": "A convenir",
+    "onQuotationHint": "El prestador te entrega un presupuesto según el trabajo",
+    "noPrice": "Precio a consultar",
+    "reviews": "{{count}} reseñas",
+    "noReviews": "Sin reseñas todavía",
+    "available": "Disponible ahora",
+    "unavailable": "No disponible por ahora"
+  },
+  "trust": {
+    "scheduling": "Agendá con el prestador",
+    "schedulingHint": "Coordinen fecha, lugar y alcance del servicio antes de comenzar",
+    "quote": "Precio referencial",
+    "quoteHint": "El valor final puede variar según el trabajo que necesites",
+    "reputation": "Revisá su reputación",
+    "reputationHint": "Mirá el perfil y las valoraciones de otros clientes antes de contratar"
+  },
+  "description": {
+    "title": "Sobre este servicio",
+    "empty": "El prestador no ha agregado una descripción para este servicio."
+  },
+  "details": {
+    "title": "Detalles del servicio",
+    "category": "Categoría",
+    "pricingType": "Modalidad de cobro",
+    "priceRange": "Rango de precio",
+    "duration": "Duración estimada",
+    "coverage": "Cobertura",
+    "remote": "Servicio a distancia",
+    "radius": "Radio de atención",
+    "radiusValue": "{{km}} km",
+    "locations": "Zonas de atención",
+    "advanceBooking": "Reserva con anticipación",
+    "advanceBookingValue": "{{days}} días",
+    "publishedOn": "Publicado el",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "pricingTypes": {
+    "FIXED": "Precio fijo",
+    "QUOTATION": "Con presupuesto",
+    "HOURLY": "Por hora",
+    "PACKAGE": "Por paquete"
+  },
+  "tags": {
+    "title": "Etiquetas"
+  },
+  "provider": {
+    "title": "Sobre el prestador",
+    "verified": "Verificado",
+    "types": {
+      "PERSON": "Persona",
+      "STARTUP": "Emprendimiento",
+      "COMPANY": "Empresa"
+    }
+  },
+  "otherServices": {
+    "title": "Más servicios de este prestador",
+    "empty": "Este prestador no tiene otros servicios publicados por ahora."
+  },
+  "booking": {
+    "title": "Reservar este servicio",
+    "intro": "Elegí cuándo necesitás «{{service}}». El proveedor confirma la reserva.",
+    "date": "Fecha preferida",
+    "timeSlot": "Horario preferido (opcional)",
+    "timeSlotPlaceholder": "Ej. 10:00 – 12:00",
+    "notes": "Notas para el proveedor (opcional)",
+    "notesPlaceholder": "Algo que deba saber antes de llegar",
+    "disclaimer": "No pagás nada en EKORU: pagás directamente al proveedor, en el lugar del servicio.",
+    "submit": "Enviar solicitud",
+    "cancel": "Cancelar",
+    "close": "Listo",
+    "sentTitle": "Reserva solicitada",
+    "sentBody": "El proveedor confirmará pronto. Podés seguirla en Perfil → Reservas.",
+    "errors": {
+      "missingDate": "Elegí una fecha para la reserva",
+      "failed": "No pudimos enviar la reserva. Intentalo nuevamente."
+    }
+  },
+  "quote": {
+    "title": "Pedir presupuesto",
+    "intro": "Contale al proveedor qué necesitás de «{{service}}» y te responderá con un precio.",
+    "subject": "Asunto",
+    "subjectPlaceholder": "Ej. Mudanza de un departamento de 3 ambientes",
+    "description": "¿Qué necesitás?",
+    "descriptionPlaceholder": "Describí el trabajo, el lugar y si tenés un plazo",
+    "notes": "Notas adicionales (opcional)",
+    "notesPlaceholder": "Acceso, estacionamiento, horario de contacto…",
+    "disclaimer": "Pedir un presupuesto no te compromete. Decidís cuando el proveedor responda.",
+    "submit": "Enviar solicitud",
+    "cancel": "Cancelar",
+    "close": "Listo",
+    "sentTitle": "Solicitud enviada",
+    "sentBody": "Te vamos a avisar cuando el proveedor responda. Seguilo en Perfil → Presupuestos.",
+    "errors": {
+      "incomplete": "Agregá un asunto y describí lo que necesitás",
+      "failed": "No pudimos enviar la solicitud. Intentalo nuevamente."
+    }
+  },
+  "reviews": {
+    "title": "Reseñas",
+    "count": "{{count}} reseñas",
+    "verified": "Reserva verificada",
+    "empty": "Todavía no hay reseñas. Sé el primero cuando termine tu reserva.",
+    "delete": "Eliminar mi reseña",
+    "submitted": "Gracias — tu reseña fue publicada.",
+    "form": {
+      "title": "Calificá este servicio",
+      "placeholder": "¿Cómo te fue? ¿Qué debería saber el próximo cliente?",
+      "rate": "{{count}} estrellas",
+      "gate": "Podés reseñar un servicio cuando una de tus reservas con este proveedor esté completada.",
+      "submit": "Publicar reseña"
+    },
+    "errors": {
+      "failed": "No pudimos guardar tu reseña. Intentalo nuevamente."
+    }
+  },
+  "packages": {
+    "title": "Paquetes de este proveedor",
+    "validity": "Válido por {{count}} días",
+    "unnamedItem": "Servicio incluido"
+  },
+  "faqs": {
+    "title": "Preguntas frecuentes"
+  }
+}

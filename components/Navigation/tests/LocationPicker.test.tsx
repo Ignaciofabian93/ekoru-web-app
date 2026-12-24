@@ -6,7 +6,7 @@ import { ExploreLocationSeedProvider } from "@/context/ExploreLocationContext";
 import { DictionaryProvider } from "@/i18n/context";
 import { axe } from "@/test/axe";
 import { EXPLORE_LOCATION_COOKIE } from "@/constants/settings";
-import en from "../i18n/locales/en.json";
+import en from "../i18n/locales/en-US.json";
 import { NAMESPACE } from "../i18n";
 import { LocationPicker } from "../LocationPicker";
 
@@ -24,7 +24,7 @@ vi.mock("@/hooks/useToast", () => ({
   useToast: () => ({ warning: state.warning }),
 }));
 vi.mock("@/hooks/useLanguage", () => ({
-  useLanguage: () => ["en", vi.fn()],
+  useLanguage: () => ["en-US", vi.fn()],
 }));
 
 function renderPicker() {

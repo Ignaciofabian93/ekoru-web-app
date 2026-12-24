@@ -1,0 +1,61 @@
+{
+  "page": {
+    "title": "Tiendas",
+    "subtitle": "Productos nuevos de negocios sostenibles y comprometidos",
+    "categoryTitle": "{{name}}",
+    "categorySubtitle": "Descubrí productos en {{name}}"
+  },
+  "sections": {
+    "categories": "Categorías",
+    "subcategories": "Subcategorías",
+    "products": "Productos",
+    "allCategories": "Todas las categorías",
+    "stores": "Tiendas",
+    "storesIn": "Tiendas en {{name}}",
+    "unnamedStore": "Tienda"
+  },
+  "filters": {
+    "title": "Filtros",
+    "search": "Buscar",
+    "searchPlaceholder": "Buscar productos...",
+    "sortBy": "Ordenar por",
+    "priceRange": "Rango de precio",
+    "minPrice": "Precio mínimo",
+    "maxPrice": "Precio máximo",
+    "onOfferOnly": "Solo en oferta",
+    "clear": "Limpiar",
+    "apply": "Aplicar",
+    "perPage": "Por página"
+  },
+  "sort": {
+    "newest": "Más recientes",
+    "oldest": "Más antiguos",
+    "priceAsc": "Precio: menor a mayor",
+    "priceDesc": "Precio: mayor a menor"
+  },
+  "product": {
+    "offer": "Oferta",
+    "noImage": "Sin imagen",
+    "addToCart": "Agregar al carrito",
+    "added": "Agregado",
+    "outOfStock": "Sin stock",
+    "favorite": "Agregar a favoritos"
+  },
+  "results": {
+    "count": "{{count}} producto",
+    "countPlural": "{{count}} productos",
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}",
+    "empty": "No se encontraron productos",
+    "emptyHint": "Probá ajustando los filtros"
+  },
+  "breadcrumbs": {
+    "stores": "Tiendas"
+  },
+  "feedback": {
+    "loadError": "No se pudieron cargar las tiendas"
+  },
+  "scroll": {
+    "previous": "Desplazar a la izquierda",
+    "next": "Desplazar a la derecha"
+  }
+}

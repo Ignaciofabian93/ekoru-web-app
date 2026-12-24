@@ -8,10 +8,10 @@ import {
 } from "@/context/ExploreLocationContext";
 import { DictionaryProvider } from "@/i18n/context";
 import { axe } from "@/test/axe";
-import navigationEn from "@/components/Navigation/i18n/locales/en.json";
+import navigationEn from "@/components/Navigation/i18n/locales/en-US.json";
 import { NAMESPACE as NAVIGATION_NAMESPACE } from "@/components/Navigation/i18n";
 import { EXPLORE_LOCATION_COOKIE, EXPLORE_RADIUS_COOKIE } from "@/constants/settings";
-import en from "../i18n/locales/en.json";
+import en from "../i18n/locales/en-US.json";
 import { NAMESPACE } from "../i18n";
 import { NearbySection } from "../ui/NearbySection";
 
@@ -110,7 +110,7 @@ function renderSection() {
     <DictionaryProvider
       dictionary={{ [NAMESPACE]: en, [NAVIGATION_NAMESPACE]: navigationEn }}
     >
-      <NearbySection lang="en" />
+      <NearbySection lang="en-US" />
     </DictionaryProvider>,
   );
 }
@@ -253,7 +253,7 @@ function renderOnServer(seed?: ExploreLocationSeed) {
     <DictionaryProvider
       dictionary={{ [NAMESPACE]: en, [NAVIGATION_NAMESPACE]: navigationEn }}
     >
-      <NearbySection lang="en" />
+      <NearbySection lang="en-US" />
     </DictionaryProvider>
   );
   const container = document.body.appendChild(document.createElement("div"));

@@ -1,0 +1,176 @@
+{
+  "cart": {
+    "title": "Tu carrito",
+    "itemCount": "{{count}} producto",
+    "itemCountPlural": "{{count}} productos",
+    "sellerCount": "{{count}} vendedor",
+    "sellerCountPlural": "{{count}} vendedores",
+    "splitNotice": "Tu carrito tiene productos de {{count}} vendedores. Cada vendedor se paga por separado, con su propio botón de pago.",
+    "empty": {
+      "title": "Tu carrito está vacío",
+      "subtitle": "Explorá el marketplace y agregá productos para comenzar.",
+      "cta": "Ir al marketplace"
+    },
+    "item": {
+      "remove": "Eliminar",
+      "quantity": "Cantidad",
+      "unitPrice": "Precio unitario",
+      "increase": "Aumentar cantidad",
+      "decrease": "Disminuir cantidad",
+      "singleUnit": "Artículo único",
+      "each": "{{price}} c/u",
+      "maxStock": "Máximo disponible"
+    },
+    "actions": {
+      "clear": "Vaciar carrito",
+      "proceed": "Continuar al pago",
+      "continueShopping": "Seguir comprando"
+    },
+    "toast": {
+      "added": "Agregado al carrito",
+      "loginRequired": "Iniciá sesión para agregar productos al carrito",
+      "alreadyInCart": "Este producto ya está en tu carrito",
+      "outOfStock": "Este producto está sin stock"
+    },
+    "inCart": "En el carrito"
+  },
+  "group": {
+    "store": "Tienda",
+    "marketplace": "Marketplace",
+    "checkout": "Pagar",
+    "checkoutSeller": "Pagar · {{seller}}",
+    "viewStore": "Ver tienda",
+    "viewSeller": "Ver vendedor"
+  },
+  "checkout": {
+    "title": "Pago",
+    "subtitle": "Confirmá tu envío y elegí cómo pagar.",
+    "sellerSubtitle": "Pagando a {{seller}}. Confirmá tu envío y elegí cómo pagar.",
+    "back": "Volver al carrito",
+    "steps": {
+      "shipping": "Envío",
+      "payment": "Pago",
+      "review": "Revisar"
+    },
+    "shipping": {
+      "sectionTitle": "Datos de envío",
+      "methodTitle": "Método de envío",
+      "addressTitle": "Dirección de entrega",
+      "methods": {
+        "DELIVERED_TO_HOME": "Envío a domicilio",
+        "DELIVERED_TO_HOME_desc": "Recibí tu pedido en tu dirección.",
+        "IN_HOUSE_PICKUP": "Retiro en local",
+        "IN_HOUSE_PICKUP_desc": "Retirá gratis en la dirección del vendedor.",
+        "IN_MID_POINT_PICKUP": "Punto intermedio",
+        "IN_MID_POINT_PICKUP_desc": "Coordiná con el vendedor un punto de encuentro.",
+        "CARRIER": "Courier (Chilexpress / Starken)",
+        "CARRIER_desc": "Cotización por courier según tu dirección.",
+        "carrierUnavailable": "Cotización de courier no disponible por ahora."
+      },
+      "form": {
+        "country": "País",
+        "region": "Provincia",
+        "city": "Ciudad",
+        "county": "Localidad",
+        "address": "Dirección",
+        "addressPlaceholder": "Calle y número, depto./casa",
+        "addressReference": "Referencia (opcional)",
+        "addressReferencePlaceholder": "Torre, piso, indicaciones para el repartidor",
+        "zipCode": "Código postal",
+        "phone": "Teléfono de contacto",
+        "phonePlaceholder": "+54 9 ...",
+        "recipientName": "Nombre del destinatario"
+      },
+      "midPoint": {
+        "note": "Al elegir punto intermedio, coordinarás los detalles directamente con el vendedor por mensaje. Por ahora se omite el pago hasta confirmar el encuentro.",
+        "cta": "Contactar al vendedor"
+      },
+      "estimatedCost": "Costo estimado",
+      "free": "Gratis",
+      "calculating": "Calculando..."
+    },
+    "payment": {
+      "sectionTitle": "Método de pago",
+      "providerLabel": "Seleccioná un proveedor",
+      "providers": {
+        "WEBPAY": "Webpay Plus",
+        "WEBPAY_desc": "Tarjetas de crédito, débito y prepago. Procesado por Transbank.",
+        "KHIPU": "Khipu",
+        "KHIPU_desc": "Transferencia bancaria desde tu banco chileno.",
+        "MERCADOPAGO": "MercadoPago",
+        "MERCADOPAGO_desc": "Tarjetas y billetera digital."
+      },
+      "redirectNotice": "Serás redirigido a {{provider}} para completar el pago de forma segura. Tus datos de tarjeta nunca pasan por Ekoru.",
+      "secureBadge": "Pago seguro",
+      "currency": "Moneda"
+    },
+    "summary": {
+      "title": "Resumen del pedido",
+      "subtotal": "Subtotal",
+      "shipping": "Envío",
+      "shippingAtCheckout": "Se elige en el pago",
+      "tax": "Impuestos",
+      "total": "Total",
+      "item": "1 producto en tu pedido",
+      "items": "{{count}} productos en tu pedido"
+    },
+    "actions": {
+      "pay": "Pagar {{amount}}",
+      "paying": "Procesando...",
+      "continue": "Continuar",
+      "previous": "Paso anterior"
+    },
+    "errors": {
+      "missingAddress": "Completá la dirección antes de continuar.",
+      "missingShipping": "Seleccioná un método de envío.",
+      "missingPayment": "Seleccioná un método de pago.",
+      "createOrderFailed": "No pudimos crear tu pedido. Intentá nuevamente.",
+      "createPaymentFailed": "No pudimos iniciar el pago. Intentá nuevamente.",
+      "midPointUnavailable": "El método de punto intermedio se coordina por mensaje, no por pago en línea."
+    }
+  },
+  "confirmation": {
+    "title": "Confirmación de pago",
+    "checking": {
+      "title": "Confirmando tu pago",
+      "subtitle": "Estamos verificando la respuesta de {{provider}}. Esto puede tomar unos segundos."
+    },
+    "success": {
+      "title": "¡Pago confirmado!",
+      "subtitle": "Tu pedido #{{orderId}} fue confirmado. Recibirás un correo con los detalles.",
+      "viewOrder": "Ver mi pedido",
+      "continueShopping": "Seguir comprando"
+    },
+    "pending": {
+      "title": "Pago pendiente",
+      "subtitle": "Todavía estamos esperando la confirmación de {{provider}}. Te avisaremos por correo en cuanto se acredite.",
+      "viewOrder": "Ver mi pedido"
+    },
+    "failed": {
+      "title": "El pago no se completó",
+      "subtitle": "{{provider}} rechazó la transacción o fue cancelada. Podés intentar con otro método.",
+      "retry": "Intentar de nuevo",
+      "backToCart": "Volver al carrito"
+    },
+    "quotation": {
+      "success": "Pagaste el presupuesto #{{quotationId}}. Le avisamos al proveedor y vas a recibir un correo con el detalle.",
+      "viewQuotes": "Ver mis presupuestos",
+      "retry": "Volver a mis presupuestos"
+    },
+    "membership": {
+      "success": "Tu plan ya está activo. Podés ver hasta cuándo dura en tu suscripción.",
+      "viewPlan": "Ver mi suscripción",
+      "retry": "Volver a los planes"
+    },
+    "missingPayment": "No encontramos la información del pago. Si creés que es un error, contactanos.",
+    "supportLink": "Necesito ayuda"
+  },
+  "a11y": {
+    "cartSection": "Productos en el carrito",
+    "summarySection": "Resumen del pedido",
+    "sellerSummary": "Resumen del pedido de {{seller}}",
+    "checkoutForm": "Formulario de pago",
+    "checkoutSteps": "Pasos del pago",
+    "loading": "Cargando, por favor esperá"
+  }
+}

@@ -5,7 +5,7 @@ import { ShoppingCartButton } from "../ShoppingCart";
 
 const state = vi.hoisted(() => ({ count: 0, signedIn: true }));
 
-vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es" }) }));
+vi.mock("next/navigation", () => ({ useParams: () => ({ lang: "es-CL" }) }));
 vi.mock("@/store/useAuthStore", () => ({ useIsAuthenticated: () => state.signedIn }));
 vi.mock("@/store/useCartStore", () => ({
   default: (select: (s: { isHydrated: boolean }) => unknown) =>
@@ -30,7 +30,7 @@ describe("ShoppingCartButton", () => {
     const { container } = render(<ShoppingCartButton {...copy} />);
 
     const link = screen.getByRole("link", { name: "Mi carro, vacío" });
-    expect(link).toHaveAttribute("href", "/es/cart");
+    expect(link).toHaveAttribute("href", "/es-CL/cart");
     expect(link).toHaveClass("btn", "btn-secondary");
     expect(link).toHaveTextContent("Mi carro");
     expect((await axe(container)).violations).toEqual([]);
@@ -42,7 +42,7 @@ describe("ShoppingCartButton", () => {
 
     expect(screen.getByRole("link", { name: "Mi carro, vacío" })).toHaveAttribute(
       "href",
-      "/es/login?redirectTo=%2Fes%2Fcart",
+      "/es-CL/login?redirectTo=%2Fes-CL%2Fcart",
     );
   });
 

@@ -7,6 +7,7 @@ import { GET_SERVICE_PROVIDER_COUNTS } from "@/graphql/services/queries";
 import type { Seller } from "@/types/user";
 import { BusinessType } from "@/graphql/enums/enums";
 import type { SupportedLanguage } from "@/constants/settings";
+import { apiLanguage } from "@/i18n/locale";
 
 export function useServicesHomeData({
   language,
@@ -22,7 +23,7 @@ export function useServicesHomeData({
     getSellers: { nodes: Seller[]; pageInfo: PageInfo };
   }>(GET_SELLERS, {
     variables: {
-      language: language.toUpperCase(),
+      language: apiLanguage(language),
       page: 1,
       pageSize: 20,
       isActive: true,

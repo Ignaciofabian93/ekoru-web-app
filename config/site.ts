@@ -1,5 +1,9 @@
 import { FEATURES } from "@/constants/features";
-import { SUPPORTED_LANGUAGES, DEFAULT_LANGUAGE } from "@/constants/settings";
+import {
+  DEFAULT_LANGUAGE,
+  DEFAULT_LOCALE_BY_LANGUAGE,
+  SUPPORTED_LANGUAGES,
+} from "@/constants/settings";
 
 import { ENVIRONMENT } from "./environment";
 
@@ -21,18 +25,11 @@ export const SITE_URL = (
 
 export const SITE_NAME = "Ekoru";
 
-/** BCP-47 locale tags used for hreflang / OpenGraph, keyed by app language code. */
-export const HREFLANG: Record<string, string> = {
-  es: "es-CL",
-  en: "en-US",
-  fr: "fr-FR",
-};
-
-export const OG_LOCALE: Record<string, string> = {
-  es: "es_ES",
-  en: "en_US",
-  fr: "fr_FR",
-};
+/**
+ * OpenGraph's `language_TERRITORY` form of a locale (`es_CL`). The locale itself
+ * is already the BCP 47 tag hreflang and `<html lang>` want.
+ */
+export const ogLocale = (locale: string): string => locale.replace("-", "_");
 
 /**
  * Public, indexable routes (relative to `/{lang}`). The empty string is the
@@ -63,11 +60,18 @@ export const localizedUrl = (lang: string, path = ""): string => {
   return `${SITE_URL}/${lang}${suffix}`;
 };
 
-/** hreflang alternates map (incl. x-default) for a relative path. */
+/**
+ * hreflang alternates for a relative path: one per locale, plus a bare
+ * language entry (`es` → `es-CL`) so a Spanish speaker in a country we don't
+ * ship a variant for is still pointed at Spanish, and x-default.
+ */
 export const buildLanguageAlternates = (path = ""): Record<string, string> => {
   const languages: Record<string, string> = {};
   for (const lang of SUPPORTED_LANGUAGES) {
-    languages[HREFLANG[lang] ?? lang] = localizedUrl(lang, path);
+    languages[lang] = localizedUrl(lang, path);
+  }
+  for (const [language, locale] of Object.entries(DEFAULT_LOCALE_BY_LANGUAGE)) {
+    languages[language] = localizedUrl(locale, path);
   }
   languages["x-default"] = localizedUrl(DEFAULT_LANGUAGE, path);
   return languages;

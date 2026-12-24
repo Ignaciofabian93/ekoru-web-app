@@ -6,6 +6,7 @@ import type { SupportedLanguage } from "@/constants/settings";
 import { GET_SELLER } from "@/graphql/users/queries";
 import { isUnauthorizedError } from "@/lib/apollo/errors";
 import type { Seller } from "@/types/user";
+import { apiLanguage } from "@/i18n/locale";
 
 interface Params {
   sellerId: string | undefined;
@@ -24,7 +25,7 @@ interface Params {
  */
 export function useSellerProfile({ sellerId, lang }: Params) {
   const { data, loading, error } = useQuery<{ getSeller: Seller | null }>(GET_SELLER, {
-    variables: { id: sellerId ?? "", language: lang.toUpperCase() },
+    variables: { id: sellerId ?? "", language: apiLanguage(lang) },
     skip: !sellerId,
     fetchPolicy: "cache-and-network",
     notifyOnNetworkStatusChange: true,

@@ -1,0 +1,38 @@
+{
+  "badges": {
+    "verified": "Verificado"
+  },
+  "meta": {
+    "noBusinessName": "Loja sem nome"
+  },
+  "count": {
+    "productsOne": "{{value}} produto",
+    "productsOther": "{{value}} produtos",
+    "servicesOne": "{{value}} serviço",
+    "servicesOther": "{{value}} serviços"
+  },
+  "businessTag": {
+    "womanLed": "Liderado por mulheres",
+    "zeroWaste": "Lixo zero",
+    "recycledMaterials": "100% materiais reciclados",
+    "plasticFree": "Sem plástico",
+    "locallyMade": "Feito localmente",
+    "handmade": "Feito à mão",
+    "vegan": "Vegano",
+    "crueltyFree": "Livre de crueldade",
+    "organic": "Orgânico",
+    "fairTrade": "Comércio justo",
+    "carbonNeutral": "Carbono neutro",
+    "upcycled": "Upcycling",
+    "refillable": "Recarregável",
+    "biodegradable": "Biodegradável"
+  },
+  "cta": {
+    "store": "Explorar loja",
+    "provider": "Ver prestador"
+  },
+  "scroller": {
+    "previous": "Ver anteriores",
+    "next": "Ver mais"
+  }
+}
